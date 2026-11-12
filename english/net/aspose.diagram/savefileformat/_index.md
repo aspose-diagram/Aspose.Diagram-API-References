@@ -43,6 +43,7 @@ public enum SaveFileFormat
 | Vss | `23` | MS Visio Vss binary format. |
 | Vst | `24` | MS Visio Vst binary format. |
 | Drawio | `25` | Drawio format. |
+| Dxf | `26` | Dxf format |
 
 ### See Also
 
