@@ -1,14 +1,13 @@
 ---
-title: ScrollBarActiveXControl
-second_title: Aspose.Diagram لمرجع .NET API
-description: يمثل عنصر تحكم شريط التمرير.
+title: "الفئة ScrollBarActiveXControl"
+second_title: "Aspose.Diagram لـ .NET مرجع API"
+description: "الفئة Aspose.Diagram.ActiveXControls.ScrollBarActiveXControl. تمثل عنصر التحكم ScrollBar."
 type: docs
-weight: 290
 url: /ar/net/aspose.diagram.activexcontrols/scrollbaractivexcontrol/
 ---
 ## ScrollBarActiveXControl class
 
-يمثل عنصر تحكم شريط التمرير.
+يمثل التحكم ScrollBar.
 
 ```csharp
 public class ScrollBarActiveXControl : SpinButtonActiveXControl
@@ -16,32 +15,32 @@ public class ScrollBarActiveXControl : SpinButtonActiveXControl
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | الحصول على لون أول للخلفية وتعيينه. |
-| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | الحصول على البيانات الثنائية لعنصر التحكم وتعيينها. |
-| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | الحصول على لون الأولي للمقدمة وتعيينه. |
-| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | الحصول على ارتفاع عنصر التحكم وضبطه بوحدة النقاط. |
-| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | الحصول على وتعيين وضع وقت التشغيل الافتراضي لمحرر أسلوب الإدخال لعنصر التحكم أثناء تلقيه التركيز. |
-| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | يشير إلى ما إذا كان سيتم تغيير حجم عنصر التحكم تلقائيًا لعرض محتوياته بالكامل. |
-| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | يشير إلى ما إذا كان عنصر التحكم يمكنه تلقي التركيز والاستجابة للأحداث التي ينشئها المستخدم. |
-| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | يشير إلى ما إذا كانت البيانات الموجودة في عنصر التحكم مؤمنة للتحرير. |
-| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | يشير إلى ما إذا كان عنصر التحكم شفافًا . |
-| [LargeChange](../../aspose.diagram.activexcontrols/scrollbaractivexcontrol/largechange/) { get; set; } | الحصول على وتعيين المقدار الذي تتغير به خاصية الموضع |
-| [Max](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/max/) { get; set; } | الحصول على الحد الأقصى للقيمة المقبولة وتعيينها. |
-| [Min](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/min/) { get; set; } | الحصول على الحد الأدنى للقيمة المقبولة وتعيينها. |
-| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | الحصول على رمز مخصص وتعيينه لعرضه كمؤشر الماوس لعنصر التحكم. |
-| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | الحصول على نوع الرمز المعروض كمؤشر الماوس لعنصر التحكم وتعيينه. |
-| [Orientation](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/orientation/) { get; set; } | الحصول على وتحديد ما إذا كان SpinButton أو ScrollBar موجهًا رأسيًا أو أفقيًا. |
-| [Position](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/position/) { get; set; } | الحصول على القيمة وتعيينها. |
-| [SmallChange](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/smallchange/) { get; set; } | الحصول على وتعيين المقدار الذي تتغير به خاصية الموضع |
-| override [Type](../../aspose.diagram.activexcontrols/scrollbaractivexcontrol/type/) { get; } | يحصل على نوع عنصر تحكم ActiveX. |
-| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | الحصول على عرض عنصر التحكم في وحدة النقطة وتعيينه. |
+| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | يحصل ويضبط لون OLE للخلفية. |
+| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | يحصل ويضبط البيانات الثنائية للعنصر. |
+| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | يحصل ويضبط لون OLE للأمام. |
+| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | يحصل ويضبط ارتفاع العنصر بوحدة النقاط. |
+| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | يحصل ويضبط وضع التشغيل الافتراضي لمحرر طريقة الإدخال للعنصر عند استلامه للتركيز. |
+| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | يشير إلى ما إذا كان العنصر سيعيد حجمه تلقائيًا لعرض محتوياته بالكامل. |
+| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | يشير إلى ما إذا كان العنصر يمكنه استلام التركيز والاستجابة للأحداث التي يولدها المستخدم. |
+| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | يشير إلى ما إذا كانت البيانات في العنصر مقفلة للتعديل. |
+| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | يشير إلى ما إذا كان العنصر شفافًا. |
+| [LargeChange](../../aspose.diagram.activexcontrols/scrollbaractivexcontrol/largechange/) { get; set; } | يحصل على ويضبط مقدار التغيير في الخاصية Position |
+| [Max](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/max/) { get; set; } | يحصل على ويضبط القيمة القصوى المقبولة. |
+| [Min](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/min/) { get; set; } | يحصل على ويضبط القيمة الدنيا المقبولة. |
+| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | يحصل على ويضبط أيقونة مخصصة لتُعرض كمؤشر الفأرة للعنصر. |
+| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | يحصل على ويضبط نوع الأيقونة المعروضة كمؤشر الفأرة للعنصر. |
+| [Orientation](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/orientation/) { get; set; } | يحصل على ويضبط ما إذا كان SpinButton أو ScrollBar موجهًا عموديًا أو أفقيًا. |
+| [Position](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/position/) { get; set; } | يحصل على ويضبط القيمة. |
+| [SmallChange](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/smallchange/) { get; set; } | يحصل على ويضبط مقدار التغيير في الخاصية Position |
+| override [Type](../../aspose.diagram.activexcontrols/scrollbaractivexcontrol/type/) { get; } | يحصل على نوع عنصر ActiveX. |
+| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | يحصل على ويضبط عرض العنصر بوحدة النقطة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
 * class [SpinButtonActiveXControl](../spinbuttonactivexcontrol/)
-* مساحة الاسم [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
-* المجسم [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

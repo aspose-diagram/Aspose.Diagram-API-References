@@ -1,132 +1,131 @@
 ---
-title: AddMaster
-second_title: Aspose.Diagram لمرجع .NET API
-description: يضيف رئيسي إلى الرسم التخطيطي من الرسم التخطيطي المصدر بواسطة اسم أو اسم السيد U.
+title: "Diagram.AddMaster"
+second_title: "Aspose.Diagram لـ .NET مرجع API"
+description: "طريقة Diagram. تضيف master إلى المخطط من مخطط المصدر باستخدام اسم الـ master أو NameU"
 type: docs
-weight: 310
 url: /ar/net/aspose.diagram/diagram/addmaster/
 ---
 ## AddMaster(Diagram, string) {#addmaster}
 
-يضيف رئيسي إلى الرسم التخطيطي من الرسم التخطيطي المصدر بواسطة اسم أو اسم السيد U.
+تضيف master إلى المخطط من مخطط المصدر باستخدام اسم الـ master أو NameU.
 
 ```csharp
 public int AddMaster(Diagram srcDiagram, string masterName)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| srcDiagram | Diagram | مخطط المصدر. |
-| masterName | String | اسم الماجستير أو NameU. |
+| srcDiagram | مخطط | مخطط المصدر. |
+| masterName | String | اسم الـ Master أو NameU. |
 
 ### قيمة الإرجاع
 
-المعرف الفريد للسيد ضمن المجموعة الرئيسية في هذا الرسم التخطيطي.
+المعرّف الفريد للـ master داخل مجموعة الـ masters في هذا المخطط.
 
-### أنظر أيضا
+### انظر أيضًا
 
 * class [Diagram](../)
-* مساحة الاسم [Aspose.Diagram](../../diagram/)
-* المجسم [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(Stream, string) {#addmaster_2}
 
-يضيف رئيسي إلى الرسم التخطيطي من قالب تيار حسب اسم السيد أو الاسم U.
+تضيف master إلى المخطط من تدفق القالب باستخدام اسم الـ master أو NameU.
 
 ```csharp
 public int AddMaster(Stream templateStream, string masterName)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| templateStream | Stream | تيار القالب. |
-| masterName | String | اسم الماجستير أو NameU. |
+| templateStream | Stream | تدفق القالب. |
+| masterName | String | اسم الـ Master أو NameU. |
 
 ### قيمة الإرجاع
 
-المعرف الفريد للسيد ضمن المجموعة الرئيسية في هذا الرسم التخطيطي.
+المعرّف الفريد للـ master داخل مجموعة الـ masters في هذا المخطط.
 
-### أنظر أيضا
+### انظر أيضًا
 
 * class [Diagram](../)
-* مساحة الاسم [Aspose.Diagram](../../diagram/)
-* المجسم [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(Stream, int) {#addmaster_1}
 
-يضيف الرئيسي إلى الرسم التخطيطي من دفق القالب بواسطة معرف السيد .
+تضيف master إلى المخطط من تدفق القالب باستخدام معرّف الـ master.
 
 ```csharp
 public int AddMaster(Stream templateStream, int masterID)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| templateStream | Stream | تيار القالب. |
-| masterID | Int32 | المعرف الفريد للسيد داخل المجموعة الرئيسية في القالب. |
+| templateStream | Stream | تدفق القالب. |
+| masterID | Int32 | المعرّف الفريد للـ master داخل مجموعة الـ masters في القالب. |
 
 ### قيمة الإرجاع
 
-المعرف الفريد للسيد ضمن المجموعة الرئيسية في هذا الرسم التخطيطي.
+المعرّف الفريد للـ master داخل مجموعة الـ masters في هذا المخطط.
 
-### أنظر أيضا
+### انظر أيضًا
 
 * class [Diagram](../)
-* مساحة الاسم [Aspose.Diagram](../../diagram/)
-* المجسم [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(string, string) {#addmaster_4}
 
-إضافة رئيسي إلى رسم تخطيطي من ملف قالب بواسطة اسم أو اسم السيد U.
+تضيف master إلى المخطط من ملف القالب باستخدام اسم الـ master أو NameU.
 
 ```csharp
 public int AddMaster(string templateFilePath, string masterName)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| templateFilePath | String | مسار ملف القالب (يمكن أن يكون تنسيق vdx أو vst أو vsd). |
-| masterName | String | اسم الماجستير أو NameU. |
+| templateFilePath | String | مسار ملف القالب (يمكن أن يكون بصيغة vdx أو vst أو vsd). |
+| masterName | String | اسم الـ Master أو NameU. |
 
 ### قيمة الإرجاع
 
-المعرف الفريد للسيد ضمن المجموعة الرئيسية في هذا الرسم التخطيطي.
+المعرّف الفريد للـ master داخل مجموعة الـ masters في هذا المخطط.
 
-### أنظر أيضا
+### انظر أيضًا
 
 * class [Diagram](../)
-* مساحة الاسم [Aspose.Diagram](../../diagram/)
-* المجسم [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(string, int) {#addmaster_3}
 
-يضيف الرئيسي إلى الرسم التخطيطي من ملف القالب بواسطة معرف السيد .
+يضيف master إلى المخطط من ملف القالب باستخدام معرف master.
 
 ```csharp
 public int AddMaster(string templateFilePath, int masterID)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| templateFilePath | String | مسار ملف القالب (يمكن أن يكون تنسيق vdx أو vst أو vsd). |
-| masterID | Int32 | المعرف الفريد للسيد داخل المجموعة الرئيسية في القالب. |
+| templateFilePath | String | مسار ملف القالب (يمكن أن يكون بصيغة vdx أو vst أو vsd). |
+| masterID | Int32 | المعرّف الفريد للـ master داخل مجموعة الـ masters في القالب. |
 
 ### قيمة الإرجاع
 
-المعرف الفريد للسيد ضمن المجموعة الرئيسية في هذا الرسم التخطيطي.
+المعرّف الفريد للـ master داخل مجموعة الـ masters في هذا المخطط.
 
-### أنظر أيضا
+### انظر أيضًا
 
 * class [Diagram](../)
-* مساحة الاسم [Aspose.Diagram](../../diagram/)
-* المجسم [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

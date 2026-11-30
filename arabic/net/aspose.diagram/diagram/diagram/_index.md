@@ -1,151 +1,150 @@
 ---
-title: Diagram
-second_title: Aspose.Diagram لمرجع .NET API
-description: Default_Constructor
+title: "Diagram.Diagram"
+second_title: "Aspose.Diagram لـ .NET مرجع API"
+description: "منشئ Diagram. المنشئ الافتراضي"
 type: docs
-weight: 10
 url: /ar/net/aspose.diagram/diagram/diagram/
 ---
 ## Diagram() {#constructor}
 
-Default_Constructor
+المنشئ الافتراضي.
 
 ```csharp
 public Diagram()
 ```
 
-### أنظر أيضا
+### انظر أيضًا
 
 * class [Diagram](../)
-* مساحة الاسم [Aspose.Diagram](../../diagram/)
-* المجسم [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string) {#constructor_4}
 
-مُنشئ الفئة العامة ، يقوم بتحميل الرسم التخطيطي من الملف.
+منشئ الفئة العامة، يحمل المخطط من الملف.
 
 ```csharp
 public Diagram(string filename)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | String | اسم الملف. |
 
-### أنظر أيضا
+### انظر أيضًا
 
 * class [Diagram](../)
-* مساحة الاسم [Aspose.Diagram](../../diagram/)
-* المجسم [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream) {#constructor_1}
 
-مُنشئ الفئة العامة ، يقوم بتحميل الرسم التخطيطي من الدفق.
+منشئ الفئة العامة، يحمل المخطط من الدفق.
 
 ```csharp
 public Diagram(Stream stream)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | دفق البيانات. |
+| تدفق | Stream | دفق البيانات. |
 
-### أنظر أيضا
+### انظر أيضًا
 
 * class [Diagram](../)
-* مساحة الاسم [Aspose.Diagram](../../diagram/)
-* المجسم [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadFileFormat) {#constructor_5}
 
-مُنشئ الفئة العامة ، يقوم بتحميل الرسم التخطيطي من الملف باستخدام تنسيق محدد مسبقًا.
+منشئ الفئة العامة، يحمل المخطط من الملف باستخدام تنسيق محدد مسبقًا.
 
 ```csharp
 public Diagram(string filename, LoadFileFormat format)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | String | اسم الملف. |
-| format | LoadFileFormat | تنسيق الملف. |
+| التنسيق | LoadFileFormat | تنسيق الملف. |
 
-### أنظر أيضا
+### انظر أيضًا
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* مساحة الاسم [Aspose.Diagram](../../diagram/)
-* المجسم [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadFileFormat) {#constructor_2}
 
-مُنشئ الفئة العامة ، يقوم بتحميل الرسم التخطيطي من الدفق باستخدام تنسيق محدد مسبقًا.
+منشئ الفئة العامة، يحمل المخطط من الدفق باستخدام تنسيق محدد مسبقًا.
 
 ```csharp
 public Diagram(Stream stream, LoadFileFormat format)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | دفق البيانات. |
-| format | LoadFileFormat | البيانات[`تحميل تنسيق الملف`](../../loadfileformat/). |
+| تدفق | Stream | دفق البيانات. |
+| format | LoadFileFormat | البيانات [`load file format`](../../loadfileformat/). |
 
-### أنظر أيضا
+### انظر أيضًا
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* مساحة الاسم [Aspose.Diagram](../../diagram/)
-* المجسم [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadOptions) {#constructor_6}
 
-مُنشئ الفئة العامة ، يقوم بتحميل الرسم التخطيطي من الملف باستخدام خيارات ملف التحميل المحددة مسبقًا.
+منشئ الفئة العامة، يحمل المخطط من الملف باستخدام خيارات تحميل ملف محددة مسبقًا.
 
 ```csharp
 public Diagram(string filename, LoadOptions options)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
 | filename | String | اسم الملف. |
-| options | LoadOptions | البيانات[`خيارات التحميل`](../../loadoptions/). |
+| options | LoadOptions | البيانات [`load options`](../../loadoptions/). |
 
-### أنظر أيضا
+### انظر أيضًا
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* مساحة الاسم [Aspose.Diagram](../../diagram/)
-* المجسم [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadOptions) {#constructor_3}
 
-مُنشئ الفئة العامة ، يقوم بتحميل الرسم التخطيطي من الدفق باستخدام خيارات ملف التحميل المحددة مسبقًا.
+منشئ الفئة العامة، يحمل المخطط من الدفق باستخدام خيارات تحميل ملف محددة مسبقًا.
 
 ```csharp
 public Diagram(Stream stream, LoadOptions options)
 ```
 
-| معامل | يكتب | وصف |
+| معامل | نوع | الوصف |
 | --- | --- | --- |
-| stream | Stream | دفق البيانات. |
-| options | LoadOptions | البيانات[`خيارات التحميل`](../../loadoptions/). |
+| تدفق | Stream | دفق البيانات. |
+| options | LoadOptions | البيانات [`load options`](../../loadoptions/). |
 
-### أنظر أيضا
+### انظر أيضًا
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* مساحة الاسم [Aspose.Diagram](../../diagram/)
-* المجسم [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
