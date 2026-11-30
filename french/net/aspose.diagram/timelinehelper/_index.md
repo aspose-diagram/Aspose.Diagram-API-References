@@ -1,14 +1,13 @@
 ---
-title: TimeLineHelper
-second_title: Référence de l'API Aspose.Diagram pour .NET
-description: TimeLineHelper pour définir la propriété de la forme de la chronologie.
+title: "Classe TimeLineHelper"
+second_title: "Référence de l'API Aspose.Diagram pour .NET"
+description: "Classe Aspose.Diagram.TimeLineHelper. TimeLineHelper pour définir la propriété de la forme de chronologie"
 type: docs
-weight: 4050
 url: /fr/net/aspose.diagram/timelinehelper/
 ---
 ## TimeLineHelper class
 
-TimeLineHelper pour définir la propriété de la forme de la chronologie.
+TimeLineHelper pour définir la propriété d'une forme de chronologie.
 
 ```csharp
 public class TimeLineHelper
@@ -16,41 +15,41 @@ public class TimeLineHelper
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [TimeLineHelper](timelinehelper/)(Shape) | TimeLineHelper. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [ArrowHead](../../aspose.diagram/timelinehelper/arrowhead/) { set; } | FlècheEn-tête de la forme de la chronologie |
-| [BeginWeek](../../aspose.diagram/timelinehelper/beginweek/) { set; } | Début de la semaine de la forme de la chronologie |
-| [DateFormatForBE](../../aspose.diagram/timelinehelper/dateformatforbe/) { set; } | DateFormat pour le début et la fin de la forme de la chronologie |
-| [DateFormatForIntm](../../aspose.diagram/timelinehelper/dateformatforintm/) { set; } | DateFormat pour Intm de la forme de la chronologie |
-| [DateFormatStringForBE](../../aspose.diagram/timelinehelper/dateformatstringforbe/) { set; } | DateFormat String pour le début et la fin de la chronologie shape |
-| [DateFormatStringForIntm](../../aspose.diagram/timelinehelper/dateformatstringforintm/) { set; } | DateFormat String for Intm of timeline shape |
+| [ArrowHead](../../aspose.diagram/timelinehelper/arrowhead/) { set; } | Pointe de flèche de la forme de chronologie |
+| [BeginWeek](../../aspose.diagram/timelinehelper/beginweek/) { set; } | Semaine de début de la forme de chronologie |
+| [DateFormatForBE](../../aspose.diagram/timelinehelper/dateformatforbe/) { set; } | Format de date pour le début et la fin de la forme de chronologie |
+| [DateFormatForIntm](../../aspose.diagram/timelinehelper/dateformatforintm/) { set; } | Format de date pour l'Intm de la forme de chronologie |
+| [DateFormatStringForBE](../../aspose.diagram/timelinehelper/dateformatstringforbe/) { set; } | Chaîne de format de date pour le début et la fin de la forme de chronologie |
+| [DateFormatStringForIntm](../../aspose.diagram/timelinehelper/dateformatstringforintm/) { set; } | Chaîne de format de date pour l'Intm de la forme de chronologie |
 | [FiscalStart](../../aspose.diagram/timelinehelper/fiscalstart/) { set; } | Premier jour de l'année fiscale |
-| [IsAutoUpdate](../../aspose.diagram/timelinehelper/isautoupdate/) { set; } | s'il faut mettre à jour les données des marqueurs (jalons, intervalles) lorsqu'ils sont déplacés sur la chronologie |
-| [IsDisplayBE](../../aspose.diagram/timelinehelper/isdisplaybe/) { set; } | s'il faut afficher les dates de début et de fin sur la chronologie |
-| [IsDisplayIntm](../../aspose.diagram/timelinehelper/isdisplayintm/) { set; } | s'il faut afficher les dates/heures intermédiaires sur la chronologie |
-| [IsDisplayIntmDates](../../aspose.diagram/timelinehelper/isdisplayintmdates/) { set; } | s'il faut afficher les dates intermédiaires sur les ticks intermédiaires |
-| [TimeLineType](../../aspose.diagram/timelinehelper/timelinetype/) { set; } | Début de la semaine de la forme de la chronologie |
-| [TimePeriodFinish](../../aspose.diagram/timelinehelper/timeperiodfinish/) { get; set; } | Période de temps pour la fin de la forme de la chronologie |
-| [TimePeriodStart](../../aspose.diagram/timelinehelper/timeperiodstart/) { get; set; } | Période de début de la forme de la chronologie |
-| [TimeScale](../../aspose.diagram/timelinehelper/timescale/) { get; set; } | échelle de la forme de la chronologie |
+| [IsAutoUpdate](../../aspose.diagram/timelinehelper/isautoupdate/) { set; } | si mettre à jour les données des marqueurs (jalons, intervalles) lorsqu'ils sont déplacés sur la chronologie |
+| [IsDisplayBE](../../aspose.diagram/timelinehelper/isdisplaybe/) { set; } | si afficher les dates de début et de fin sur la chronologie |
+| [IsDisplayIntm](../../aspose.diagram/timelinehelper/isdisplayintm/) { set; } | si afficher les repères de date/heure intermédiaires sur la chronologie |
+| [IsDisplayIntmDates](../../aspose.diagram/timelinehelper/isdisplayintmdates/) { set; } | si afficher les dates intermédiaires sur les repères intermédiaires |
+| [TimeLineType](../../aspose.diagram/timelinehelper/timelinetype/) { set; } | Semaine de début de la forme de chronologie |
+| [TimePeriodFinish](../../aspose.diagram/timelinehelper/timeperiodfinish/) { get; set; } | Période de temps pour la fin de la forme de chronologie |
+| [TimePeriodStart](../../aspose.diagram/timelinehelper/timeperiodstart/) { get; set; } | Période de temps pour le début de la forme de chronologie |
+| [TimeScale](../../aspose.diagram/timelinehelper/timescale/) { get; set; } | échelle de la forme de chronologie |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [RefreshTimeLine](../../aspose.diagram/timelinehelper/refreshtimeline/)() | Temps d'actualisation des formes de la chronologie |
-| static [GetDoubleStringFromDateTime](../../aspose.diagram/timelinehelper/getdoublestringfromdatetime/)(DateTime) | Convertir la date et l'heure en double valeur. |
+| [RefreshTimeLine](../../aspose.diagram/timelinehelper/refreshtimeline/)() | Temps de rafraîchissement des formes de chronologie |
+| static [GetDoubleStringFromDateTime](../../aspose.diagram/timelinehelper/getdoublestringfromdatetime/)(DateTime) | Convertir la date et l'heure en valeur double. |
 | static [GetWeekEnd](../../aspose.diagram/timelinehelper/getweekend/)(DateTime, int) | getweekstart |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Diagram](../../aspose.diagram/)
-* Assemblée [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

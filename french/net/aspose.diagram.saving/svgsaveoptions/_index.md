@@ -1,9 +1,8 @@
 ---
-title: SVGSaveOptions
-second_title: Référence de l'API Aspose.Diagram pour .NET
-description: Permet de spécifier des options supplémentaires lors du rendu des pages de diagramme en SVG.
+title: "Classe SVGSaveOptions"
+second_title: "Référence de l'API Aspose.Diagram pour .NET"
+description: "Classe Aspose.Diagram.Saving.SVGSaveOptions. Permet de spécifier des options supplémentaires lors du rendu des pages de diagramme au format SVG."
 type: docs
-weight: 3460
 url: /fr/net/aspose.diagram.saving/svgsaveoptions/
 ---
 ## SVGSaveOptions class
@@ -16,38 +15,39 @@ public class SVGSaveOptions : RenderingSaveOptions
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [SVGSaveOptions](svgsaveoptions/)() | Initialise une nouvelle instance de cette classe qui peut être utilisée pour enregistrer un document dans le[`XPS`](../../aspose.diagram/savefileformat/) format. |
+| [SVGSaveOptions](svgsaveoptions/)() | Initialise une nouvelle instance de cette classe qui peut être utilisée pour enregistrer un document au format [`XPS`](../../aspose.diagram/savefileformat/). |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Area](../../aspose.diagram.saving/renderingsaveoptions/area/) { get; set; } | Obtient ou définit la zone des formes qui seront enregistrées . |
-| [CustomImagePath](../../aspose.diagram.saving/svgsaveoptions/customimagepath/) { get; set; } | Le chemin personnalisé de l'utilisateur (URL) enregistré dans le fichier svg généré pour l'image. S'il n'est pas défini par l'utilisateur, le répertoire actuel sera utilisé. |
-| virtual [DefaultFont](../../aspose.diagram.saving/saveoptions/defaultfont/) { get; set; } | Lorsque les caractères du diagramme sont Unicode et ne sont pas définis avec la valeur de police correcte ou que la police n'est pas installée localement, ils peuvent apparaître sous forme de bloc dans pdf, image ou XPS. Définissez la police par défaut telle que MingLiu ou MS Gothic pour les afficher caractères. |
+| [Area](../../aspose.diagram.saving/renderingsaveoptions/area/) { get; set; } | Obtient ou définit la zone des formes qui sera enregistrée. |
+| [Bookmark](../../aspose.diagram.saving/renderingsaveoptions/bookmark/) { get; set; } |  |
+| [CustomImagePath](../../aspose.diagram.saving/svgsaveoptions/customimagepath/) { get; set; } | Le chemin personnalisé (URL) de l'utilisateur enregistré dans le fichier SVG généré pour l'image. Si l'utilisateur ne le définit pas, le répertoire actuel sera utilisé. |
+| virtual [DefaultFont](../../aspose.diagram.saving/saveoptions/defaultfont/) { get; set; } | Lorsque les caractères du diagramme sont Unicode et ne sont pas définis avec la bonne police ou que la police n'est pas installée localement, ils peuvent apparaître sous forme de blocs dans le PDF, l'image ou le XPS. Définissez la propriété DefaultFont, par exemple MingLiu ou MS Gothic, pour afficher ces caractères. |
 | [EmfRenderSetting](../../aspose.diagram.saving/renderingsaveoptions/emfrendersetting/) { get; set; } | Paramètre pour le rendu du métafichier Emf. |
-| [EnlargePage](../../aspose.diagram.saving/renderingsaveoptions/enlargepage/) { get; set; } | Spécifie si agrandir la page . |
-| [ExportElementAsRectTag](../../aspose.diagram.saving/svgsaveoptions/exportelementasrecttag/) { get; set; } | Définit s'il est nécessaire d'exporter des éléments rectangulaires en tant que balise rect ou non. |
-| [ExportGuideShapes](../../aspose.diagram.saving/renderingsaveoptions/exportguideshapes/) { get; set; } | Définit s'il est nécessaire ou non d'exporter les formes de guidage. |
-| [ExportHiddenPage](../../aspose.diagram.saving/svgsaveoptions/exporthiddenpage/) { get; set; } | Définit s'il faut exporter la page masquée ou non. |
-| [IsExportComments](../../aspose.diagram.saving/renderingsaveoptions/isexportcomments/) { get; set; } | Définit s'il faut ou non exporter les commentaires. |
-| [IsExportScaleInMatrix](../../aspose.diagram.saving/svgsaveoptions/isexportscaleinmatrix/) { get; set; } | Définit s'il faut ou non exporter l'échelle dans la matrice. |
-| [IsSavingCustomLinePattern](../../aspose.diagram.saving/svgsaveoptions/issavingcustomlinepattern/) { get; set; } | Définit si Enregistrement du motif de ligne personnalisé. |
-| [IsSavingImageSeparately](../../aspose.diagram.saving/svgsaveoptions/issavingimageseparately/) { get; set; } | Définit si l'enregistrement de l'image séparément. |
-| [PageIndex](../../aspose.diagram.saving/svgsaveoptions/pageindex/) { get; set; } | Obtient ou définit l'index de base 0 de la page à afficher. La valeur par défaut est 0. |
-| [PageSize](../../aspose.diagram.saving/renderingsaveoptions/pagesize/) { get; set; } | Obtient ou définit la taille de la page pour les images générées. Peut être[`PageSize`](../pagesize/) ou null. |
-| [Quality](../../aspose.diagram.saving/svgsaveoptions/quality/) { get; set; } | Obtient ou définit une valeur déterminant la qualité des images générées à appliquer uniquement lors de l'enregistrement de pages dans le`JPEG` format. La valeur par défaut est 100 |
+| [EnlargePage](../../aspose.diagram.saving/renderingsaveoptions/enlargepage/) { get; set; } | Spécifie si la page doit être agrandie. |
+| [ExportElementAsRectTag](../../aspose.diagram.saving/svgsaveoptions/exportelementasrecttag/) { get; set; } | Définit s'il faut exporter les éléments rectangle sous forme de balise rect ou non. |
+| [ExportGuideShapes](../../aspose.diagram.saving/renderingsaveoptions/exportguideshapes/) { get; set; } | Définit s'il faut exporter les formes de guide ou non. |
+| [ExportHiddenPage](../../aspose.diagram.saving/svgsaveoptions/exporthiddenpage/) { get; set; } | Définit s'il faut exporter la page cachée ou non. |
+| [IsExportComments](../../aspose.diagram.saving/renderingsaveoptions/isexportcomments/) { get; set; } | Définit s'il faut exporter les commentaires. |
+| [IsExportScaleInMatrix](../../aspose.diagram.saving/svgsaveoptions/isexportscaleinmatrix/) { get; set; } | Définit s'il faut exporter l'échelle dans une matrice ou non. |
+| [IsSavingCustomLinePattern](../../aspose.diagram.saving/svgsaveoptions/issavingcustomlinepattern/) { get; set; } | Définit s'il faut enregistrer le motif de ligne personnalisé. |
+| [IsSavingImageSeparately](../../aspose.diagram.saving/svgsaveoptions/issavingimageseparately/) { get; set; } | Définit s'il faut enregistrer l'image séparément. |
+| [PageIndex](../../aspose.diagram.saving/svgsaveoptions/pageindex/) { get; set; } | Obtient ou définit l'index basé sur zéro de la page à rendre. La valeur par défaut est 0. |
+| [PageSize](../../aspose.diagram.saving/renderingsaveoptions/pagesize/) { get; set; } | Obtient ou définit la taille de page pour les images générées. Peut être [`PageSize`](../pagesize/) ou null. |
+| [Quality](../../aspose.diagram.saving/svgsaveoptions/quality/) { get; set; } | Obtient ou définit une valeur déterminant la qualité des images générées à appliquer uniquement lors de l'enregistrement des pages au format `Jpeg`. La valeur par défaut est 100. |
 | virtual [SaveFormat](../../aspose.diagram.saving/saveoptions/saveformat/) { get; set; } | Spécifie le format dans lequel le document sera enregistré si cet objet d'options d'enregistrement est utilisé. |
-| [Shapes](../../aspose.diagram.saving/renderingsaveoptions/shapes/) { get; set; } | Obtient ou définit les formes à afficher. Le nombre par défaut est 0. |
-| [SVGFitToViewPort](../../aspose.diagram.saving/svgsaveoptions/svgfittoviewport/) { get; set; } | si cette propriété est vraie, le svg généré s'adaptera au port d'affichage. |
-| [WarningCallback](../../aspose.diagram.saving/saveoptions/warningcallback/) { get; set; } | Obtient ou définit un rappel d'avertissement. |
+| [Shapes](../../aspose.diagram.saving/renderingsaveoptions/shapes/) { get; set; } | Obtient ou définit les formes à rendre. Le nombre par défaut est 0. |
+| [SVGFitToViewPort](../../aspose.diagram.saving/svgsaveoptions/svgfittoviewport/) { get; set; } | Si cette propriété est vraie, le SVG généré s'adaptera à la fenêtre d'affichage. |
+| [WarningCallback](../../aspose.diagram.saving/saveoptions/warningcallback/) { get; set; } | Obtient ou définit le rappel d'avertissement. |
 
-### Voir également
+### Voir aussi
 
 * class [RenderingSaveOptions](../renderingsaveoptions/)
-* espace de noms [Aspose.Diagram.Saving](../../aspose.diagram.saving/)
-* Assemblée [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.Saving](../../aspose.diagram.saving/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
