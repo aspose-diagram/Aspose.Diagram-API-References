@@ -1,14 +1,13 @@
 ---
-title: PageSheet
-second_title: Aspose.Diagram für .NET-API-Referenz
-description: Enthält Elemente die das Seitenblatt für ein Seiten oder Masterelement definieren.
+title: "Klasse PageSheet"
+second_title: "Aspose.Diagram für .NET API-Referenz"
+description: "Aspose.Diagram.PageSheet-Klasse. Enthält Elemente, die das Seitenblatt für ein Page- oder Master-Element definieren."
 type: docs
-weight: 2570
 url: /de/net/aspose.diagram/pagesheet/
 ---
 ## PageSheet class
 
-Enthält Elemente, die das Seitenblatt für ein Seiten- oder Masterelement definieren.
+Enthält Elemente, die das Seitenblatt für ein Page- oder Master-Element definieren.
 
 ```csharp
 public class PageSheet
@@ -19,36 +18,36 @@ public class PageSheet
 | Name | Beschreibung |
 | --- | --- |
 | [Acts](../../aspose.diagram/pagesheet/acts/) { get; } | Enthält eine Sammlung von Act-Elementen. |
-| [Annotations](../../aspose.diagram/pagesheet/annotations/) { get; } | Enthält Elemente, die Informationen zu Kommentaren enthalten, die in eine Dokumentseite eingefügt wurden. |
+| [Annotations](../../aspose.diagram/pagesheet/annotations/) { get; } | Enthält Elemente, die Informationen über in einer Dokumentseite eingefügte Kommentare enthalten. |
 | [ConnectionABCDs](../../aspose.diagram/pagesheet/connectionabcds/) { get; } | Enthält eine Sammlung von ConnectionABCD-Elementen. |
-| [Connections](../../aspose.diagram/pagesheet/connections/) { get; } | Enthält eine Sammlung von Verbindungselementen. |
+| [Connections](../../aspose.diagram/pagesheet/connections/) { get; } | Enthält eine Sammlung von Connection-Elementen. |
 | [FillStyle](../../aspose.diagram/pagesheet/fillstyle/) { get; set; } | StyleSheet-Element, von dem das PageSheet die Füllformatierung erbt. |
-| [Foreign](../../aspose.diagram/pagesheet/foreign/) { get; } | Enthält Elemente, die die Breite und Höhe eines Objekts aus einem anderen Programm angeben, das in einem Microsoft Visio-Dokument verwendet wird. Enthält auch Elemente, die den Abstand angeben, um den das Bild des Objekts innerhalb seiner Grenzen versetzt ist. |
-| [ForeignData](../../aspose.diagram/pagesheet/foreigndata/) { get; } | Enthält ein MIME (Multipurpose Internet Mail Extensions)-codiertes BLOB mit Bilddaten, wie z. B. Windows-Metadatei, Bitmap oder OLE-Daten. |
+| [Foreign](../../aspose.diagram/pagesheet/foreign/) { get; } | Enthält Elemente, die Breite und Höhe eines aus einem anderen Programm stammenden Objekts in einem Microsoft‑Visio‑Dokument angeben. Außerdem enthält sie Elemente, die den Abstand angeben, um den das Bild des Objekts innerhalb seiner Ränder verschoben ist. |
+| [ForeignData](../../aspose.diagram/pagesheet/foreigndata/) { get; } | Enthält einen MIME (Multipurpose Internet Mail Extensions) codierten BLOB mit Bilddaten, z. b. Windows‑Metadatei, Bitmap oder OLE‑Daten. |
 | [Hyperlinks](../../aspose.diagram/pagesheet/hyperlinks/) { get; } | Enthält eine Sammlung von Hyperlink-Elementen. |
 | [Layers](../../aspose.diagram/pagesheet/layers/) { get; } | Enthält eine Sammlung von Layer-Elementen. |
-| [LineStyle](../../aspose.diagram/pagesheet/linestyle/) { get; set; } | StyleSheet-Element, von dem das PageSheet die Zeilenformatierung erbt. |
-| [PageLayout](../../aspose.diagram/pagesheet/pagelayout/) { get; } | Enthält ein Diagramm, das die Seitenlayouteinstellungen für Shapes und Konnektoren steuert, z. B. Abstand zwischen allen Shapes auf der Seite, Abstand zwischen allen Konnektoren auf der Seite und Routing-Stil für alle Konnektoren auf der Seite. |
-| [PageProps](../../aspose.diagram/pagesheet/pageprops/) { get; } | Enthält ein Diagramm, das Seitenattribute wie Seitenbreite, -höhe und -skalierung steuert. |
-| [PrintProps](../../aspose.diagram/pagesheet/printprops/) { get; } | Enthält Elemente, die steuern, wie das Zeichenblatt auf der Druckerseite formatiert (angezeigt) wird. |
+| [LineStyle](../../aspose.diagram/pagesheet/linestyle/) { get; set; } | StyleSheet-Element, von dem das PageSheet die Linienformatierung erbt. |
+| [PageLayout](../../aspose.diagram/pagesheet/pagelayout/) { get; } | Enthält Diagram, das die Seitengestaltungseinstellungen für Formen und Verbinder steuert, wie z. B. den Abstand zwischen allen Formen auf der Seite, den Abstand zwischen allen Verbindern auf der Seite und den Routing-Stil für alle Verbinder auf der Seite. |
+| [PageProps](../../aspose.diagram/pagesheet/pageprops/) { get; } | Enthält Diagram, das Seitenattribute wie Seitenbreite, -höhe und Maßstab steuert. |
+| [PrintProps](../../aspose.diagram/pagesheet/printprops/) { get; } | Enthält Elemente, die steuern, wie die Zeichenfläche auf der Druckerseite formatiert (angezeigt) wird. |
 | [Props](../../aspose.diagram/pagesheet/props/) { get; } | Enthält eine Sammlung von Prop-Elementen. |
-| [RulerGrid](../../aspose.diagram/pagesheet/rulergrid/) { get; } | Enthält Elemente, die die Einstellungen der Lineale und des Rasters der Seite angeben. |
+| [RulerGrid](../../aspose.diagram/pagesheet/rulergrid/) { get; } | Enthält Elemente, die die Einstellungen der Lineale und des Rasters der Seite festlegen. |
 | [Scratchs](../../aspose.diagram/pagesheet/scratchs/) { get; } | Enthält eine Sammlung von Scratch-Elementen. |
 | [SmartTagDefs](../../aspose.diagram/pagesheet/smarttagdefs/) { get; } | Enthält eine Sammlung von SmartTagDef-Elementen. |
 | [TextStyle](../../aspose.diagram/pagesheet/textstyle/) { get; set; } | StyleSheet-Element, von dem das PageSheet die Textformatierung erbt. |
-| [UniqueID](../../aspose.diagram/pagesheet/uniqueid/) { get; set; } | Eine GUID (Globally Unique Identifier) für das Element. |
-| [Users](../../aspose.diagram/pagesheet/users/) { get; } | Enthält eine Sammlung von Benutzerelementen. |
-| [XForm](../../aspose.diagram/pagesheet/xform/) { get; } | Enthält Elemente, die allgemeine Positionierungsinformationen zu einer Form angeben. |
+| [UniqueID](../../aspose.diagram/pagesheet/uniqueid/) { get; set; } | Eine GUID (global eindeutiger Bezeichner) für das Element. |
+| [Users](../../aspose.diagram/pagesheet/users/) { get; } | Enthält eine Sammlung von User-Elementen. |
+| [XForm](../../aspose.diagram/pagesheet/xform/) { get; } | Enthält Elemente, die allgemeine Positionsinformationen zu einer Form angeben. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [Copy](../../aspose.diagram/pagesheet/copy/)(PageSheet) | Kopiert Seitenblatt aus einem Quellobjekt. |
+| [Copy](../../aspose.diagram/pagesheet/copy/)(PageSheet) | Kopiert das Seitenblatt von einem Quellobjekt. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Diagram](../../aspose.diagram/)
-* Montage [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

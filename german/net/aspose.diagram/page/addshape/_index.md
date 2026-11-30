@@ -1,14 +1,70 @@
 ---
-title: AddShape
-second_title: Aspose.Diagram für .NET-API-Referenz
-description: Fügt eine vom Master erstellte Form auf der Seite mit definiertem PinX und PinY hinzu.
+title: "Page.AddShape"
+second_title: "Aspose.Diagram für .NET API-Referenz"
+description: "Page-Methode. Fügt eine vom Master erstellte Form auf der Seite mit definierten PinX und PinY hinzu."
 type: docs
-weight: 210
 url: /de/net/aspose.diagram/page/addshape/
 ---
-## AddShape(double, double, string) {#addshape_4}
+## AddShape(double, double, string, bool) {#addshape_6}
 
-Fügt eine vom Master erstellte Form auf der Seite mit definiertem PinX und PinY hinzu.
+Fügt ein vom Master erstelltes Objekt auf einer Seite mit definierten PinX und PinY hinzu.
+
+```csharp
+public long AddShape(double pinX, double pinY, string masterName, bool isCalculate)
+```
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| pinX | Double | Gibt die x-Koordinate des Pins der Form (Drehzentrum) in Bezug auf die Seite an. |
+| pinY | Double | Gibt die y-Koordinate des Pins der Form (Drehzentrum) in Bezug auf die Seite an. |
+| masterName | String | Name des Masters. |
+| isCalculate | Boolean | Ist die Form berechnet oder nicht. |
+
+### Rückgabewert
+
+Die eindeutige ID der Form innerhalb der Formensammlung auf der angegebenen Seite.
+
+### Siehe auch
+
+* class [Page](../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
+
+---
+
+## AddShape(double, double, double, double, string, bool) {#addshape_4}
+
+Fügt ein vom Master erstelltes Objekt auf einer Seite mit definierten PinX und PinY hinzu.
+
+```csharp
+public long AddShape(double pinX, double pinY, double width, double height, string masterName, 
+    bool isCalculate)
+```
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| pinX | Double | Gibt die x-Koordinate des Pins der Form (Drehzentrum) in Bezug auf die Seite an. |
+| pinY | Double | Gibt die y-Koordinate des Pins der Form (Drehzentrum) in Bezug auf die Seite an. |
+| width | Double | Gibt die Breite der Form in Zoll an. |
+| height | Double | Gibt die Höhe der Form in Zoll an. |
+| masterName | String | Name des Masters. |
+| isCalculate | Boolean | Ist die Form berechnet oder nicht. |
+
+### Rückgabewert
+
+Die eindeutige ID der Form innerhalb der Formensammlung auf der angegebenen Seite.
+
+### Siehe auch
+
+* class [Page](../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
+
+---
+
+## AddShape(double, double, string) {#addshape_5}
+
+Fügt ein vom Master erstelltes Objekt auf einer Seite mit definierten PinX und PinY hinzu.
 
 ```csharp
 public long AddShape(double pinX, double pinY, string masterName)
@@ -16,25 +72,25 @@ public long AddShape(double pinX, double pinY, string masterName)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| pinX | Double | Gibt die x-Koordinate des Pins (Rotationszentrum) der Form in Bezug auf die Seite an. |
-| pinY | Double | Gibt die y-Koordinate des Pins (Rotationszentrum) der Form in Bezug auf die Seite an. |
-| masterName | String | Name des Meisters. |
+| pinX | Double | Gibt die x-Koordinate des Pins der Form (Drehzentrum) in Bezug auf die Seite an. |
+| pinY | Double | Gibt die y-Koordinate des Pins der Form (Drehzentrum) in Bezug auf die Seite an. |
+| masterName | String | Name des Masters. |
 
 ### Rückgabewert
 
-Die eindeutige ID der Form in der Formensammlung auf der angegebenen Seite.
+Die eindeutige ID der Form innerhalb der Formensammlung auf der angegebenen Seite.
 
 ### Siehe auch
 
 * class [Page](../)
-* namensraum [Aspose.Diagram](../../page/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddShape(double, double, double, double, string) {#addshape_3}
 
-Fügt eine vom Master erstellte Form auf der Seite mit definierten PinX, PinY, Breite und Höhe hinzu.
+Fügt ein vom Master erstelltes Objekt auf einer Seite mit definierten PinX, PinY, Breite und Höhe hinzu.
 
 ```csharp
 public long AddShape(double pinX, double pinY, double width, double height, string masterName)
@@ -42,21 +98,21 @@ public long AddShape(double pinX, double pinY, double width, double height, stri
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| pinX | Double | Gibt die x-Koordinate des Pins (Rotationszentrum) der Form in Bezug auf die Seite an. |
-| pinY | Double | Gibt die y-Koordinate des Pins (Rotationszentrum) der Form in Bezug auf die Seite an. |
+| pinX | Double | Gibt die x-Koordinate des Pins der Form (Drehzentrum) in Bezug auf die Seite an. |
+| pinY | Double | Gibt die y-Koordinate des Pins der Form (Drehzentrum) in Bezug auf die Seite an. |
 | width | Double | Gibt die Breite der Form in Zoll an. |
 | height | Double | Gibt die Höhe der Form in Zoll an. |
-| masterName | String | Name des Meisters. |
+| masterName | String | Name des Masters. |
 
 ### Rückgabewert
 
-Die eindeutige ID der Form in der Formensammlung auf der angegebenen Seite.
+Die eindeutige ID der Form innerhalb der Formensammlung auf der angegebenen Seite.
 
 ### Siehe auch
 
 * class [Page](../)
-* namensraum [Aspose.Diagram](../../page/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -70,8 +126,8 @@ public long AddShape(double pinX, double pinY, double width, double height, Stre
 ### Siehe auch
 
 * class [Page](../)
-* namensraum [Aspose.Diagram](../../page/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -84,14 +140,14 @@ public long AddShape(double pinX, double pinY, double width, double height, Stre
 ### Siehe auch
 
 * class [Page](../)
-* namensraum [Aspose.Diagram](../../page/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddShape(Shape, string) {#addshape}
 
-Fügt eine vom Master erstellte Form zu einer bestimmten Seite hinzu.
+Fügt ein vom Master erstelltes Objekt zu einer bestimmten Seite hinzu.
 
 ```csharp
 public long AddShape(Shape newShape, string masterName)
@@ -100,17 +156,17 @@ public long AddShape(Shape newShape, string masterName)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | newShape | Shape | Neues Formobjekt[`Shape`](../../shape/). |
-| masterName | String | Name des Meisters. |
+| masterName | String | Name des Masters. |
 
 ### Rückgabewert
 
-Die eindeutige ID der Form in der Formensammlung auf der angegebenen Seite.
+Die eindeutige ID der Form innerhalb der Formensammlung auf der angegebenen Seite.
 
 ### Siehe auch
 
 * class [Shape](../../shape/)
 * class [Page](../)
-* namensraum [Aspose.Diagram](../../page/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
