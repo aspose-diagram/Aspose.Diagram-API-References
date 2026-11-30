@@ -1,14 +1,13 @@
 ---
-title: Protection
-second_title: Aspose.Diagram لمرجع .NET API
-description: يساعد القفل على منع التغييرات غير المقصودة على الشكل ولكنه لا يمنع Microsoft Visio من إعادة تعيين القيم في ظروف أخرى. كما أنه لا يحمي من التغييرات التي تم إجراؤها في نافذة ورقة الشكل.
+title: "الفئة Protection"
+second_title: "Aspose.Diagram لـ .NET مرجع API"
+description: "الفئة Aspose.Diagram.Protection. يساعد القفل على منع التغييرات غير المقصودة في الشكل لكنه لا يمنع Microsoft Visio من إعادة تعيين القيم في ظروف أخرى. كما أنه لا يحمي من التغييرات التي تُجرى في نافذة ShapeSheet"
 type: docs
-weight: 2880
 url: /ar/net/aspose.diagram/protection/
 ---
 ## Protection class
 
-يساعد القفل على منع التغييرات غير المقصودة على الشكل ولكنه لا يمنع Microsoft Visio من إعادة تعيين القيم في ظروف أخرى. كما أنه لا يحمي من التغييرات التي تم إجراؤها في نافذة ورقة الشكل.
+يساعد القفل على منع التغييرات غير المقصودة على الشكل لكنه لا يمنع Microsoft Visio من إعادة تعيين القيم في ظروف أخرى. كما أنه لا يحمي من التغييرات التي تُجرى في نافذة ShapeSheet.
 
 ```csharp
 public class Protection
@@ -16,33 +15,33 @@ public class Protection
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Del](../../aspose.diagram/protection/del/) { get; set; } | علامة تشير إلى ما إذا كان قد تم حذف العنصر محليًا. تشير القيمة 1 إلى أنه تم حذف العنصر محليًا. |
-| [LockAspect](../../aspose.diagram/protection/lockaspect/) { get; } | تحديد ما إذا كانت نسبة العرض إلى الارتفاع للشكل مؤمنة أم لا. في حالة القفل ، لا يمكن تغيير حجم الشكل إلا بشكل متناسب ؛ لا يمكن تحديد حجمه في بُعد واحد. |
-| [LockBegin](../../aspose.diagram/protection/lockbegin/) { get; } | يحدد ما إذا كانت نقطة البداية للشكل أحادي الأبعاد مؤمنة في موقع معين. |
-| [LockCalcWH](../../aspose.diagram/protection/lockcalcwh/) { get; } | يحدد ما إذا كان مستطيل تحديد الشكل مغلقًا بحيث لا يمكن إعادة حسابه عند تحرير قمة أو تغيير نوع عنصر في عنصر Geom. |
-| [LockCrop](../../aspose.diagram/protection/lockcrop/) { get; } | تحديد ما إذا كان كائن غريب مؤمنًا ضد اقتصاصه باستخدام أداة Crop في Microsoft Visio. |
-| [LockCustProp](../../aspose.diagram/protection/lockcustprop/) { get; } | يحدد ما إذا كان يمكن للمستخدم إضافة أو حذف أو تعديل الخصائص المخصصة في واجهة المستخدم (UI) باستخدام مربع الحوار "تحديد الخصائص المخصصة". |
-| [LockDelete](../../aspose.diagram/protection/lockdelete/) { get; } | يحدد ما إذا كان الشكل مؤمنًا ضد الحذف. |
-| [LockEnd](../../aspose.diagram/protection/lockend/) { get; } | تحديد ما إذا كانت نقطة نهاية الشكل أحادي الأبعاد مؤمنة في موقع معين. |
-| [LockFormat](../../aspose.diagram/protection/lockformat/) { get; } | تحديد ما إذا كان تنسيق الشكل مؤمنًا بحيث لا يمكن تغييره. على وجه التحديد ، يحمي هذا العنصر من تغيير تنسيق النص والخط والتعبئة أو تغيير عنصر النمط الذي يرث الشكل منه. |
-| [LockFromGroupFormat](../../aspose.diagram/protection/lockfromgroupformat/) { get; } | للسماح لشكل فرعي بحظر تغييرات التنسيق التي يتم تطبيقها على شكل مجموعة أصل في واجهة مستخدم Visio والتي قد تتتالي إلى أشكال مجموعة فردية. |
-| [LockGroup](../../aspose.diagram/protection/lockgroup/) { get; } | يحدد ما إذا كانت المجموعة مؤمنة بحيث لا يمكن فك تجميعها. |
-| [LockHeight](../../aspose.diagram/protection/lockheight/) { get; } | تحديد ما إذا كان ارتفاع الشكل مؤمنًا أم لا. إذا تم قفله ، فسيظل ارتفاعه دون تغيير عند تغيير حجم الشكل. |
-| [LockMoveX](../../aspose.diagram/protection/lockmovex/) { get; } | يحدد ما إذا كان الموضع الأفقي للشكل مؤمنًا بحيث لا يمكن نقله أفقيًا. |
-| [LockMoveY](../../aspose.diagram/protection/lockmovey/) { get; } | يحدد ما إذا كان الموضع الرأسي للشكل مؤمنًا بحيث لا يمكن نقله عموديًا. |
-| [LockRotate](../../aspose.diagram/protection/lockrotate/) { get; } | يحدد ما إذا كان الشكل مؤمنًا مقابل التدوير باستخدام أداة التدوير أو الأمرين "استدارة لليسار" أو "استدارة لليمين" في Microsoft Visio. |
-| [LockSelect](../../aspose.diagram/protection/lockselect/) { get; } | يحدد ما إذا كان مستطيل تحديد الشكل مغلقًا بحيث لا يمكن إعادة حسابه عند تحرير قمة أو تغيير نوع عنصر في عنصر Geom. |
-| [LockTextEdit](../../aspose.diagram/protection/locktextedit/) { get; } | تحديد ما إذا كان نص الشكل مؤمنًا بحيث لا يمكن تحريره. ومع ذلك ، قد يظل النص منسقًا من خلال تطبيق نمط ، باستخدام خيارات النمط الموجودة في علامة التبويب "الخط" في مربع الحوار "نص". |
-| [LockThemeColors](../../aspose.diagram/protection/lockthemecolors/) { get; } | يمنع المستخدمين من تطبيق ألوان النسق على الشكل. |
-| [LockThemeEffects](../../aspose.diagram/protection/lockthemeeffects/) { get; } | يمنع المستخدمين من تطبيق تأثيرات النسق على الشكل. |
-| [LockVtxEdit](../../aspose.diagram/protection/lockvtxedit/) { get; } | يحدد ما إذا كانت رؤوس الشكل مؤمنة بحيث لا يمكن تحريرها بأية أدوات على شريط الأدوات. |
-| [LockWidth](../../aspose.diagram/protection/lockwidth/) { get; } | يحدد ما إذا كان عرض الشكل مؤمنًا بحيث يظل بدون تغيير عند تغيير حجم الشكل. |
+| [Del](../../aspose.diagram/protection/del/) { get; set; } | علامة تشير إلى ما إذا كان العنصر قد تم حذفه محليًا. القيمة 1 تشير إلى أن العنصر تم حذفه محليًا. |
+| [LockAspect](../../aspose.diagram/protection/lockaspect/) { get; } | يحدد ما إذا كان نسبة أبعاد الشكل مقفلة. إذا كانت مقفلة، لا يمكن تغيير حجم الشكل إلا بشكل متناسب؛ ولا يمكن تغييره في بُعد واحد. |
+| [LockBegin](../../aspose.diagram/protection/lockbegin/) { get; } | يحدد ما إذا كانت نقطة البداية لشكل أحادي البعد مقفلة في موقع محدد. |
+| [LockCalcWH](../../aspose.diagram/protection/lockcalcwh/) { get; } | يحدد ما إذا كان مستطيل اختيار الشكل مقفلاً بحيث لا يمكن إعادة حسابه عندما يتم تعديل رأس أو تغيير نوع العنصر في عنصر Geom. |
+| [LockCrop](../../aspose.diagram/protection/lockcrop/) { get; } | يحدد ما إذا كان الكائن الأجنبي مقفلاً ضد القص باستخدام أداة القص في Microsoft Visio. |
+| [LockCustProp](../../aspose.diagram/protection/lockcustprop/) { get; } | يحدد ما إذا كان المستخدم يمكنه إضافة أو حذف أو تعديل الخصائص المخصصة في واجهة المستخدم (UI) باستخدام مربع حوار تعريف الخصائص المخصصة. |
+| [LockDelete](../../aspose.diagram/protection/lockdelete/) { get; } | يحدد ما إذا كان الشكل مقفلاً من الحذف. |
+| [LockEnd](../../aspose.diagram/protection/lockend/) { get; } | يحدد ما إذا كانت نقطة النهاية لشكل أحادي البعد مقفلة في موقع محدد. |
+| [LockFormat](../../aspose.diagram/protection/lockformat/) { get; } | يحدد ما إذا كان تنسيق الشكل مقفلاً بحيث لا يمكن تغييره. على وجه التحديد، يحمي هذا العنصر من تغيير تنسيق النص أو الخط أو التعبئة، أو تغيير عنصر النمط الذي يرثه الشكل. |
+| [LockFromGroupFormat](../../aspose.diagram/protection/lockfromgroupformat/) { get; } | يسمح للشكل الفرعي بحجب تغييرات التنسيق التي تُطبق على شكل مجموعة أصلية في واجهة مستخدم Visio والتي كانت ستنتقل إلى أشكال المجموعة الفردية. |
+| [LockGroup](../../aspose.diagram/protection/lockgroup/) { get; } | يحدد ما إذا كانت المجموعة مقفلة بحيث لا يمكن فك تجميعها. |
+| [LockHeight](../../aspose.diagram/protection/lockheight/) { get; } | يحدد ما إذا كان ارتفاع الشكل مقفلاً. إذا كان مقفلاً، يبقى ارتفاعه دون تغيير عند تغيير حجم الشكل. |
+| [LockMoveX](../../aspose.diagram/protection/lockmovex/) { get; } | يحدد ما إذا كان الموقع الأفقي للشكل مقفلاً بحيث لا يمكن تحريكه أفقياً. |
+| [LockMoveY](../../aspose.diagram/protection/lockmovey/) { get; } | يحدد ما إذا كان الموقع الرأسي للشكل مقفلاً بحيث لا يمكن تحريكه رأسياً. |
+| [LockRotate](../../aspose.diagram/protection/lockrotate/) { get; } | يحدد ما إذا كان الشكل مقفلاً من الدوران باستخدام أداة الدوران أو أوامر تدوير لليسار أو تدوير لليمين في Microsoft Visio. |
+| [LockSelect](../../aspose.diagram/protection/lockselect/) { get; } | يحدد ما إذا كان مستطيل اختيار الشكل مقفلاً بحيث لا يمكن إعادة حسابه عندما يتم تعديل رأس أو تغيير نوع العنصر في عنصر Geom. |
+| [LockTextEdit](../../aspose.diagram/protection/locktextedit/) { get; } | يحدد ما إذا كان نص الشكل مقفلاً بحيث لا يمكن تحريره. ومع ذلك، لا يزال بإمكان تنسيق النص بتطبيق نمط، باستخدام خيارات النمط في علامة تبويب الخط بمربع حوار النص. |
+| [LockThemeColors](../../aspose.diagram/protection/lockthemecolors/) { get; } | يمنع المستخدمين من تطبيق ألوان السمة على الشكل. |
+| [LockThemeEffects](../../aspose.diagram/protection/lockthemeeffects/) { get; } | يمنع المستخدمين من تطبيق تأثيرات السمة على الشكل. |
+| [LockVtxEdit](../../aspose.diagram/protection/lockvtxedit/) { get; } | يحدد ما إذا كانت رؤوس الشكل مقفلة بحيث لا يمكن تحريرها بأي من الأدوات الموجودة على شريط الأدوات. |
+| [LockWidth](../../aspose.diagram/protection/lockwidth/) { get; } | يحدد ما إذا كان عرض الشكل مقفلاً بحيث يبقى دون تغيير عند تغيير حجم الشكل. |
 
-### أنظر أيضا
+### انظر أيضًا
 
-* مساحة الاسم [Aspose.Diagram](../../aspose.diagram/)
-* المجسم [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

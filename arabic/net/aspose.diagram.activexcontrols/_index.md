@@ -1,51 +1,50 @@
 ---
-title: Aspose.Diagram.ActiveXControls
-second_title: Aspose.Diagram لمرجع .NET API
-description: 
+title: "Aspose.Diagram.ActiveXControls"
+second_title: "Aspose.Diagram لـ .NET مرجع API"
+description: "يوفر مساحة الاسم Aspose.Diagram.ActiveXControls فئات تسمح بالرسم والوصول إلى ActiveXControl"
 type: docs
-weight: 20
 url: /ar/net/aspose.diagram.activexcontrols/
 ---
+يوفر مساحة الاسم **Aspose.Diagram.ActiveXControls** فئات تسمح بالرسم والوصول إلى ActiveXControl.
 
+## الفئات
 
-## الطبقات
-
-| فصل | وصف |
+| الفئة | الوصف |
 | --- | --- |
-| [ActiveXControl](./activexcontrol/) | يمثل عنصر تحكم ActiveX . |
-| [ActiveXControlBase](./activexcontrolbase/) | يمثل عنصر تحكم ActiveX . |
-| [CheckBoxActiveXControl](./checkboxactivexcontrol/) | يمثل عنصر تحكم ActiveX الخاص بـ CheckBox. |
-| [ComboBoxActiveXControl](./comboboxactivexcontrol/) | يمثل عنصر تحكم ActiveX في ComboBox. |
-| [CommandButtonActiveXControl](./commandbuttonactivexcontrol/) | يمثل زر أمر . |
-| [ImageActiveXControl](./imageactivexcontrol/) | يمثل عنصر التحكم في الصورة. |
-| [LabelActiveXControl](./labelactivexcontrol/) | يمثل عنصر تحكم ActiveX للتسمية. |
-| [ListBoxActiveXControl](./listboxactivexcontrol/) | يمثل عنصر تحكم ActiveX في ListBox. |
-| [RadioButtonActiveXControl](./radiobuttonactivexcontrol/) | يمثل عنصر تحكم RadioButton ActiveX. |
-| [ScrollBarActiveXControl](./scrollbaractivexcontrol/) | يمثل عنصر تحكم شريط التمرير. |
-| [SpinButtonActiveXControl](./spinbuttonactivexcontrol/) | يمثل عنصر التحكم SpinButton . |
-| [TextBoxActiveXControl](./textboxactivexcontrol/) | يمثل عنصر تحكم ActiveX في مربع نص. |
-| [ToggleButtonActiveXControl](./togglebuttonactivexcontrol/) | يمثل عنصر تحكم زر تبديل ActiveX. |
-| [UnknownControl](./unknowncontrol/) | تحكم غير معروف . |
+| [ActiveXControl](./activexcontrol/) | يمثل التحكم ActiveX. |
+| [ActiveXControlBase](./activexcontrolbase/) | يمثل التحكم ActiveX. |
+| [CheckBoxActiveXControl](./checkboxactivexcontrol/) | يمثل تحكم ActiveX من نوع CheckBox. |
+| [ComboBoxActiveXControl](./comboboxactivexcontrol/) | يمثل تحكم ActiveX من نوع ComboBox. |
+| [CommandButtonActiveXControl](./commandbuttonactivexcontrol/) | يمثل زر أمر. |
+| [ImageActiveXControl](./imageactivexcontrol/) | يمثل التحكم الصورة. |
+| [LabelActiveXControl](./labelactivexcontrol/) | يمثل تحكم ActiveX من نوع label. |
+| [ListBoxActiveXControl](./listboxactivexcontrol/) | يمثل تحكم ActiveX من نوع ListBox. |
+| [RadioButtonActiveXControl](./radiobuttonactivexcontrol/) | يمثل تحكم ActiveX من نوع RadioButton. |
+| [ScrollBarActiveXControl](./scrollbaractivexcontrol/) | يمثل التحكم ScrollBar. |
+| [SpinButtonActiveXControl](./spinbuttonactivexcontrol/) | يمثل التحكم SpinButton. |
+| [TextBoxActiveXControl](./textboxactivexcontrol/) | يمثل تحكم ActiveX من نوع text box. |
+| [ToggleButtonActiveXControl](./togglebuttonactivexcontrol/) | يمثل تحكم ActiveX من نوع ToggleButton. |
+| [UnknownControl](./unknowncontrol/) | تحكم غير معروف. |
 ## تعداد
 
-| تعداد | وصف |
+| تعداد | الوصف |
 | --- | --- |
-| [ActiveXPersistenceType](./activexpersistencetype/) | يمثل أسلوب الثبات لاستمرار عنصر تحكم ActiveX. |
-| [CheckValueType](./checkvaluetype/) | يمثل نوع قيمة الاختيار لخانة الاختيار. |
-| [ControlBorderType](./controlbordertype/) | يمثل نوع حد عنصر تحكم ActiveX. |
-| [ControlCaptionAlignmentType](./controlcaptionalignmenttype/) | يمثل موضع التسمية التوضيحية بالنسبة لعنصر التحكم. |
-| [ControlListStyle](./controlliststyle/) | يمثل المظهر المرئي للقائمة في ListBox أو ComboBox. |
-| [ControlMatchEntryType](./controlmatchentrytype/) | يمثل كيفية قيام ListBox أو ComboBox بالبحث في قائمته عند كتابة المستخدم. |
-| [ControlMousePointerType](./controlmousepointertype/) | يمثل نوع الأيقونة المعروضة كمؤشر الماوس لعنصر التحكم. |
-| [ControlPictureAlignmentType](./controlpicturealignmenttype/) | يمثل محاذاة الصورة داخل النموذج أو الصورة. |
-| [ControlPicturePositionType](./controlpicturepositiontype/) | يمثل موقع صورة عنصر التحكم بالنسبة إلى التسمية التوضيحية الخاصة بها. |
+| [ActiveXPersistenceType](./activexpersistencetype/) | يمثل طريقة الاستمرارية لحفظ تحكم ActiveX. |
+| [CheckValueType](./checkvaluetype/) | يمثل نوع قيمة التحقق لمربع الاختيار. |
+| [ControlBorderType](./controlbordertype/) | يمثل نوع الحد لتحكم ActiveX. |
+| [ControlCaptionAlignmentType](./controlcaptionalignmenttype/) | يمثل موضع Caption بالنسبة للتحكم. |
+| [ControlListStyle](./controlliststyle/) | يمثل المظهر البصري للقائمة في ListBox أو ComboBox. |
+| [ControlMatchEntryType](./controlmatchentrytype/) | يمثل طريقة بحث ListBox أو ComboBox في قائمته أثناء كتابة المستخدم. |
+| [ControlMousePointerType](./controlmousepointertype/) | يمثل نوع الأيقونة المعروضة كمؤشر الفأرة للتحكم. |
+| [ControlPictureAlignmentType](./controlpicturealignmenttype/) | يمثل محاذاة الصورة داخل Form أو Image. |
+| [ControlPicturePositionType](./controlpicturepositiontype/) | يمثل موقع صورة التحكم بالنسبة إلى عنوانه. |
 | [ControlPictureSizeMode](./controlpicturesizemode/) | يمثل طريقة عرض الصورة. |
-| [ControlScrollBarType](./controlscrollbartype/) | يمثل نوع شريط التمرير . |
+| [ControlScrollBarType](./controlscrollbartype/) | يمثل نوع شريط التمرير. |
 | [ControlScrollOrientation](./controlscrollorientation/) | يمثل نوع اتجاه التمرير |
-| [ControlSpecialEffectType](./controlspecialeffecttype/) | يمثل نوع التأثير الخاص . |
-| [ControlType](./controltype/) | يمثل كل أنواع عناصر تحكم ActiveX . |
-| [DropButtonStyle](./dropbuttonstyle/) | يمثل الرمز المعروض على زر الإسقاط. |
-| [InputMethodEditorMode](./inputmethodeditormode/) | يمثل وضع وقت التشغيل الافتراضي لمحرر أسلوب الإدخال. |
-| [ShowDropButtonType](./showdropbuttontype/) | تحديد وقت إظهار زر الإسقاط |
+| [ControlSpecialEffectType](./controlspecialeffecttype/) | يمثل نوع التأثير الخاص. |
+| [ControlType](./controltype/) | يمثل جميع أنواع التحكم ActiveX. |
+| [DropButtonStyle](./dropbuttonstyle/) | يمثل الرمز المعروض على زر السقوط. |
+| [InputMethodEditorMode](./inputmethodeditormode/) | يمثل وضع التشغيل الافتراضي لمحرر طريقة الإدخال. |
+| [ShowDropButtonType](./showdropbuttontype/) | يحدد متى يتم إظهار زر السقوط |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
