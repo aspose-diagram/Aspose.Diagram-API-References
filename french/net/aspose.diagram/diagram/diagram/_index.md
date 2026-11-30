@@ -1,151 +1,150 @@
 ---
-title: Diagram
-second_title: Référence de l'API Aspose.Diagram pour .NET
-description: Default_Constructor
+title: "Diagram.Diagram"
+second_title: "Référence de l'API Aspose.Diagram pour .NET"
+description: "Constructeur Diagram. Le constructeur par défaut"
 type: docs
-weight: 10
 url: /fr/net/aspose.diagram/diagram/diagram/
 ---
 ## Diagram() {#constructor}
 
-Default_Constructor
+Le constructeur par défaut.
 
 ```csharp
 public Diagram()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Diagram](../)
-* espace de noms [Aspose.Diagram](../../diagram/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string) {#constructor_4}
 
-Constructeur de classe publique, charge le diagramme à partir du fichier.
+Constructeur public de classe, charge le diagramme depuis le fichier.
 
 ```csharp
 public Diagram(string filename)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| filename | String | Le nom du fichier. |
+| filename | Chaîne | Le nom du fichier. |
 
-### Voir également
+### Voir aussi
 
 * class [Diagram](../)
-* espace de noms [Aspose.Diagram](../../diagram/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream) {#constructor_1}
 
-Constructeur de classe publique, charge le diagramme à partir du flux.
+Constructeur public de classe, charge le diagramme depuis le flux.
 
 ```csharp
 public Diagram(Stream stream)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| stream | Stream | Le flux de données. |
+| flux | Flux | Le flux de données. |
 
-### Voir également
+### Voir aussi
 
 * class [Diagram](../)
-* espace de noms [Aspose.Diagram](../../diagram/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadFileFormat) {#constructor_5}
 
-Constructeur de classe publique, charge le diagramme à partir du fichier en utilisant le format prédéfini.
+Constructeur public de classe, charge le diagramme depuis le fichier en utilisant un format prédéfini.
 
 ```csharp
 public Diagram(string filename, LoadFileFormat format)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| filename | String | Le nom du fichier. |
+| filename | Chaîne | Le nom du fichier. |
 | format | LoadFileFormat | Le format de fichier. |
 
-### Voir également
+### Voir aussi
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* espace de noms [Aspose.Diagram](../../diagram/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadFileFormat) {#constructor_2}
 
-Constructeur de classe publique, charge le diagramme à partir du flux en utilisant un format prédéfini.
+Constructeur public de classe, charge le diagramme depuis le flux en utilisant un format prédéfini.
 
 ```csharp
 public Diagram(Stream stream, LoadFileFormat format)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| stream | Stream | Le flux de données. |
-| format | LoadFileFormat | Les données[`charger le format de fichier`](../../loadfileformat/). |
+| flux | Flux | Le flux de données. |
+| format | LoadFileFormat | Les données [`load file format`](../../loadfileformat/). |
 
-### Voir également
+### Voir aussi
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* espace de noms [Aspose.Diagram](../../diagram/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadOptions) {#constructor_6}
 
-Constructeur de classe publique, charge le diagramme à partir du fichier à l'aide d'options de fichier de chargement prédéfinies.
+Constructeur public de classe, charge le diagramme depuis le fichier en utilisant des options de chargement de fichier prédéfinies.
 
 ```csharp
 public Diagram(string filename, LoadOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| filename | String | Le nom du fichier. |
-| options | LoadOptions | Les données[`options de chargement`](../../loadoptions/). |
+| filename | Chaîne | Le nom du fichier. |
+| options | LoadOptions | Les données [`load options`](../../loadoptions/). |
 
-### Voir également
+### Voir aussi
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* espace de noms [Aspose.Diagram](../../diagram/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadOptions) {#constructor_3}
 
-Constructeur de classe publique, charge le diagramme à partir du flux à l'aide d'options de fichier de chargement prédéfinies.
+Constructeur public de classe, charge le diagramme depuis le flux en utilisant des options de chargement de fichier prédéfinies.
 
 ```csharp
 public Diagram(Stream stream, LoadOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| stream | Stream | Le flux de données. |
-| options | LoadOptions | Les données[`options de chargement`](../../loadoptions/). |
+| flux | Flux | Le flux de données. |
+| options | LoadOptions | Les données [`load options`](../../loadoptions/). |
 
-### Voir également
+### Voir aussi
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* espace de noms [Aspose.Diagram](../../diagram/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

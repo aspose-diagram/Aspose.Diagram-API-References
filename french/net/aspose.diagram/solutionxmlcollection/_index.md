@@ -1,9 +1,8 @@
 ---
-title: SolutionXMLCollection
-second_title: Référence de l'API Aspose.Diagram pour .NET
-description: Collection SolutionXML.
+title: "Classe SolutionXMLCollection"
+second_title: "Référence de l'API Aspose.Diagram pour .NET"
+description: "Classe Aspose.Diagram.SolutionXMLCollection. Collection SolutionXML."
 type: docs
-weight: 3820
 url: /fr/net/aspose.diagram/solutionxmlcollection/
 ---
 ## SolutionXMLCollection class
@@ -11,30 +10,56 @@ url: /fr/net/aspose.diagram/solutionxmlcollection/
 Collection SolutionXML.
 
 ```csharp
-public class SolutionXMLCollection : Collection
+public class SolutionXMLCollection : Collection<SolutionXML>
 ```
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Obtient le nombre d'éléments réellement contenus dans la collection. |
-| [Item](../../aspose.diagram/solutionxmlcollection/item/) { get; } | Obtient l'élément à l'index spécifié. (2 indexers) |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
+| [Item](../../aspose.diagram/solutionxmlcollection/item/) { get; } | Obtient l'élément avec l'attribut Name spécifié. Retourne null si aucun élément n'existe. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Add](../../aspose.diagram/solutionxmlcollection/add/)(SolutionXML) | Ajouter le SolutionXML dans la collection. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Supprime tous les éléments de la collection. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Prend en charge une itération simple sur une collection non générique. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Existe-t-il un élément dans la collection. |
-| [Remove](../../aspose.diagram/solutionxmlcollection/remove/)(SolutionXML) | Supprimer le SolutionXML de la collection. |
+| [Add](../../aspose.diagram/solutionxmlcollection/add/)(SolutionXML) | Ajoute le SolutionXML dans la collection. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(SolutionXML) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(SolutionXML, IComparer&lt;SolutionXML&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, SolutionXML, IComparer&lt;SolutionXML&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(SolutionXML) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(SolutionXML[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(SolutionXML[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, SolutionXML[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;SolutionXML&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;SolutionXML&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;SolutionXML&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;SolutionXML&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;SolutionXML&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;SolutionXML&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;SolutionXML&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;SolutionXML&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;SolutionXML&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;SolutionXML&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(SolutionXML) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(SolutionXML, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(SolutionXML, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(SolutionXML) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(SolutionXML, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(SolutionXML, int, int) |  |
+| [Remove](../../aspose.diagram/solutionxmlcollection/remove/)(SolutionXML) | Supprime le SolutionXML de la collection. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
-### Voir également
+### Voir aussi
 
-* class [Collection](../collection/)
-* espace de noms [Aspose.Diagram](../../aspose.diagram/)
-* Assemblée [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [SolutionXML](../solutionxml/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

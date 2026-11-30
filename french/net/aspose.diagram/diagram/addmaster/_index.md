@@ -1,132 +1,131 @@
 ---
-title: AddMaster
-second_title: Référence de l'API Aspose.Diagram pour .NET
-description: Ajoute le maître au diagramme à partir du diagramme source par le nom du maître ou le nomU.
+title: "Diagram.AddMaster"
+second_title: "Référence de l'API Aspose.Diagram pour .NET"
+description: "Diagram method. Ajoute un maître au diagramme depuis le diagramme source par le Nom ou NameU du maître"
 type: docs
-weight: 310
 url: /fr/net/aspose.diagram/diagram/addmaster/
 ---
 ## AddMaster(Diagram, string) {#addmaster}
 
-Ajoute le maître au diagramme à partir du diagramme source par le nom du maître ou le nomU.
+Ajoute le master au diagramme à partir du diagramme source par le Nom ou NameU du master.
 
 ```csharp
 public int AddMaster(Diagram srcDiagram, string masterName)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| srcDiagram | Diagram | schéma des sources. |
-| masterName | String | Nom du Master ou NomU. |
+| srcDiagram | Diagramme | diagramme source. |
+| masterName | Chaîne | Nom du maître ou NameU. |
 
-### Return_Value
+### Valeur de retour
 
-ID unique du maître dans la collection de maîtres dans ce diagramme.
+L'ID unique du maître dans la collection des maîtres de ce diagramme.
 
-### Voir également
+### Voir aussi
 
 * class [Diagram](../)
-* espace de noms [Aspose.Diagram](../../diagram/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(Stream, string) {#addmaster_2}
 
-Ajoute le maître au diagramme à partir du flux de modèle par le nom du maître ou le nomU.
+Ajoute le master au diagramme à partir du flux de modèle par le Nom ou NameU du master.
 
 ```csharp
 public int AddMaster(Stream templateStream, string masterName)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| templateStream | Stream | flux de modèle. |
-| masterName | String | Nom du Master ou NomU. |
+| templateStream | Flux | flux du modèle. |
+| masterName | Chaîne | Nom du maître ou NameU. |
 
-### Return_Value
+### Valeur de retour
 
-ID unique du maître dans la collection de maîtres dans ce diagramme.
+L'ID unique du maître dans la collection des maîtres de ce diagramme.
 
-### Voir également
+### Voir aussi
 
 * class [Diagram](../)
-* espace de noms [Aspose.Diagram](../../diagram/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(Stream, int) {#addmaster_1}
 
-Ajoute le maître au diagramme à partir du flux de modèle par l'ID du maître.
+Ajoute le master au diagramme à partir du flux de modèle par l'ID du master.
 
 ```csharp
 public int AddMaster(Stream templateStream, int masterID)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| templateStream | Stream | flux de modèle. |
-| masterID | Int32 | ID unique du maître dans la collection de maîtres du modèle. |
+| templateStream | Flux | flux du modèle. |
+| masterID | Int32 | L'ID unique du maître dans la collection des maîtres du modèle. |
 
-### Return_Value
+### Valeur de retour
 
-ID unique du maître dans la collection de maîtres dans ce diagramme.
+L'ID unique du maître dans la collection des maîtres de ce diagramme.
 
-### Voir également
+### Voir aussi
 
 * class [Diagram](../)
-* espace de noms [Aspose.Diagram](../../diagram/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(string, string) {#addmaster_4}
 
-Ajoute le maître au diagramme à partir du fichier de modèle par le nom du maître ou le nomU.
+Ajoute le master au diagramme à partir du fichier de modèle par le Nom ou NameU du master.
 
 ```csharp
 public int AddMaster(string templateFilePath, string masterName)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| templateFilePath | String | Chemin d'accès au fichier de modèle (peut être au format vdx, vst ou vsd). |
-| masterName | String | Nom du Master ou NomU. |
+| templateFilePath | Chaîne | Chemin du fichier modèle (peut être au format vdx, vst ou vsd). |
+| masterName | Chaîne | Nom du maître ou NameU. |
 
-### Return_Value
+### Valeur de retour
 
-ID unique du maître dans la collection de maîtres dans ce diagramme.
+L'ID unique du maître dans la collection des maîtres de ce diagramme.
 
-### Voir également
+### Voir aussi
 
 * class [Diagram](../)
-* espace de noms [Aspose.Diagram](../../diagram/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(string, int) {#addmaster_3}
 
-Ajoute le maître au diagramme à partir du fichier de modèle par l'ID du maître.
+Ajoute le master au diagramme à partir du fichier de modèle par l'ID du master.
 
 ```csharp
 public int AddMaster(string templateFilePath, int masterID)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| templateFilePath | String | Chemin d'accès au fichier de modèle (peut être au format vdx, vst ou vsd). |
-| masterID | Int32 | ID unique du maître dans la collection de maîtres du modèle. |
+| templateFilePath | Chaîne | Chemin du fichier modèle (peut être au format vdx, vst ou vsd). |
+| masterID | Int32 | L'ID unique du maître dans la collection des maîtres du modèle. |
 
-### Return_Value
+### Valeur de retour
 
-ID unique du maître dans la collection de maîtres dans ce diagramme.
+L'ID unique du maître dans la collection des maîtres de ce diagramme.
 
-### Voir également
+### Voir aussi
 
 * class [Diagram](../)
-* espace de noms [Aspose.Diagram](../../diagram/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
