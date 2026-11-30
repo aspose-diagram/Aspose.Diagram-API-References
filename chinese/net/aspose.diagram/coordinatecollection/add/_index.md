@@ -1,25 +1,24 @@
 ---
-title: Add
-second_title: Aspose.Diagram for .NET API 参考
-description: 在集合中添加坐标对象
+title: "CoordinateCollection.Add"
+second_title: "Aspose.Diagram 适用于 .NET 的 API 参考"
+description: "CoordinateCollection 方法。向集合中添加 Coordinate 对象。"
 type: docs
-weight: 170
 url: /zh/net/aspose.diagram/coordinatecollection/add/
 ---
 ## Add(Coordinate) {#add_1}
 
-在集合中添加坐标对象。
+在集合中添加 Coordinate 对象。
 
 ```csharp
 public int Add(Coordinate item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -31,12 +30,12 @@ public int Add(Coordinate item)
 public int Add(MoveTo item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -48,12 +47,12 @@ public int Add(MoveTo item)
 public int Add(LineTo item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -65,12 +64,12 @@ public int Add(LineTo item)
 public int Add(ArcTo item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -82,12 +81,12 @@ public int Add(ArcTo item)
 public int Add(InfiniteLine item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -99,12 +98,12 @@ public int Add(InfiniteLine item)
 public int Add(Ellipse item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -116,12 +115,12 @@ public int Add(Ellipse item)
 public int Add(EllipticalArcTo item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -133,12 +132,12 @@ public int Add(EllipticalArcTo item)
 public int Add(SplineStart item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -150,12 +149,12 @@ public int Add(SplineStart item)
 public int Add(SplineKnot item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -167,12 +166,12 @@ public int Add(SplineKnot item)
 public int Add(PolylineTo item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -184,12 +183,12 @@ public int Add(PolylineTo item)
 public int Add(NURBSTo item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -201,12 +200,12 @@ public int Add(NURBSTo item)
 public int Add(RelCubBezTo item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -218,12 +217,12 @@ public int Add(RelCubBezTo item)
 public int Add(RelQuadBezTo item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -235,12 +234,12 @@ public int Add(RelQuadBezTo item)
 public int Add(RelMoveTo item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -252,12 +251,12 @@ public int Add(RelMoveTo item)
 public int Add(RelLineTo item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -269,11 +268,11 @@ public int Add(RelLineTo item)
 public int Add(RelEllipticalArcTo item)
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* 命名空间 [Aspose.Diagram](../../coordinatecollection/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
