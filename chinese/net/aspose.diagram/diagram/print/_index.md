@@ -1,9 +1,8 @@
 ---
-title: Print
-second_title: Aspose.Diagram for .NET API 参考
-description: 将整个文档打印到默认打印机
+title: "Diagram.Print"
+second_title: "Aspose.Diagram 适用于 .NET 的 API 参考"
+description: "Diagram 方法。将整个文档打印到默认打印机"
 type: docs
-weight: 400
 url: /zh/net/aspose.diagram/diagram/print/
 ---
 ## Print(PrintSaveOptions) {#print_1}
@@ -14,16 +13,16 @@ url: /zh/net/aspose.diagram/diagram/print/
 public void Print(PrintSaveOptions options)
 ```
 
-| 范围 | 类型 | 描述 |
+| Parameter | Type | 描述 |
 | --- | --- | --- |
-| options | PrintSaveOptions | 打印选项。 |
+| 选项 | PrintSaveOptions | 打印选项。 |
 
-### 也可以看看
+### 另请参阅
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* 命名空间 [Aspose.Diagram](../../diagram/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -35,198 +34,181 @@ public void Print(PrintSaveOptions options)
 public void Print()
 ```
 
-### 也可以看看
+### 另请参阅
 
 * class [Diagram](../)
-* 命名空间 [Aspose.Diagram](../../diagram/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string) {#print_6}
 
-将整个文档打印到指定打印机，使用标准（无用户界面）打印控制器。
+将整个文档打印到指定的打印机，使用标准（无用户界面）打印控制器。
 
 ```csharp
 public void Print(string printerName)
 ```
 
-| 范围 | 类型 | 描述 |
+| Parameter | Type | 描述 |
 | --- | --- | --- |
-| printerName | String | 打印机名称，可为空 |
+| printerName | String | 打印机的名称。可以为 Null |
 
-### 评论
+## 备注
 
 如果 printerName 为 Null 或为空，将使用默认打印机。
 
-### 也可以看看
+### 另请参阅
 
 * class [Diagram](../)
-* 命名空间 [Aspose.Diagram](../../diagram/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string, PrintSaveOptions) {#print_7}
 
-将整个文档打印到指定打印机，使用标准（无用户界面）打印控制器。
+将整个文档打印到指定的打印机，使用标准（无用户界面）打印控制器。
 
 ```csharp
 public void Print(string printerName, PrintSaveOptions options)
 ```
 
-| 范围 | 类型 | 描述 |
+| Parameter | Type | 描述 |
 | --- | --- | --- |
-| printerName | String | 打印机名称，可为空 |
-| options | PrintSaveOptions | 打印选项。 |
+| printerName | String | 打印机的名称。可以为 Null |
+| 选项 | PrintSaveOptions | 打印选项。 |
 
-### 评论
+## 备注
 
 如果 printerName 为 Null 或为空，将使用默认打印机。
 
-### 也可以看看
+### 另请参阅
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* 命名空间 [Aspose.Diagram](../../diagram/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings, PrintSaveOptions) {#print_3}
 
-根据指定的打印机设置打印文档，使用标准（无用户界面）打印控制器。
-
 ```csharp
 public void Print(PrinterSettings printerSettings, PrintSaveOptions options)
 ```
 
-| 范围 | 类型 | 描述 |
-| --- | --- | --- |
-| printerSettings | PrinterSettings | 要使用的打印机设置。 |
-| options | PrintSaveOptions | 打印选项。 |
+| Parameter | 描述 |
+| --- | --- |
+| 选项 | 打印选项。 |
 
-### 评论
-
-System.Drawing.Printing.PrinterSettings 对象允许您指定要打印的打印机、要打印的页面范围和其他选项。
-
-### 也可以看看
+### 另请参阅
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* 命名空间 [Aspose.Diagram](../../diagram/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings) {#print_2}
 
-根据指定的打印机设置打印文档，使用标准（无用户界面）打印控制器。
-
 ```csharp
 public void Print(PrinterSettings printerSettings)
 ```
 
-| 范围 | 类型 | 描述 |
-| --- | --- | --- |
-| printerSettings | PrinterSettings | 要使用的打印机设置。 |
-
-### 评论
-
-System.Drawing.Printing.PrinterSettings 对象允许您指定要打印的打印机、要打印的页面范围和其他选项。
-
-### 也可以看看
+### 另请参阅
 
 * class [Diagram](../)
-* 命名空间 [Aspose.Diagram](../../diagram/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings, string, PrintSaveOptions) {#print_5}
 
-根据指定的打印机设置打印文档，使用标准（无用户界面）打印控制器和文档名称。
+根据指定的打印机设置打印文档，使用标准（无用户界面）打印控制器并指定文档名称。
 
 ```csharp
 public void Print(PrinterSettings printerSettings, string documentName, PrintSaveOptions options)
 ```
 
-| 范围 | 类型 | 描述 |
+| Parameter | Type | 描述 |
 | --- | --- | --- |
 | printerSettings | PrinterSettings | 要使用的打印机设置。 |
-| documentName | String | 打印文档时要显示的文档名称（例如，在打印状态对话框或打印机队列中）。 |
-| options | PrintSaveOptions | 打印选项。 |
+| documentName | String | 在打印文档时显示的文档名称（例如，在打印状态对话框或打印队列中）。 |
+| 选项 | PrintSaveOptions | 打印选项。 |
 
-### 也可以看看
+### 另请参阅
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* 命名空间 [Aspose.Diagram](../../diagram/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings, string) {#print_4}
 
-根据指定的打印机设置打印文档，使用标准（无用户界面）打印控制器和文档名称。
+根据指定的打印机设置打印文档，使用标准（无用户界面）打印控制器并指定文档名称。
 
 ```csharp
 public void Print(PrinterSettings printerSettings, string documentName)
 ```
 
-| 范围 | 类型 | 描述 |
+| Parameter | Type | 描述 |
 | --- | --- | --- |
 | printerSettings | PrinterSettings | 要使用的打印机设置。 |
-| documentName | String | 打印文档时要显示的文档名称（例如，在打印状态对话框或打印机队列中）。 |
+| documentName | String | 在打印文档时显示的文档名称（例如，在打印状态对话框或打印队列中）。 |
 
-### 也可以看看
+### 另请参阅
 
 * class [Diagram](../)
-* 命名空间 [Aspose.Diagram](../../diagram/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string, string, PrintSaveOptions) {#print_9}
 
-使用标准（无用户界面）打印控制器和文档名称打印文档。
+打印文档，使用标准（无用户界面）打印控制器并指定文档名称。
 
 ```csharp
 public void Print(string printerName, string documentName, PrintSaveOptions options)
 ```
 
-| 范围 | 类型 | 描述 |
+| Parameter | Type | 描述 |
 | --- | --- | --- |
-| printerName | String | 打印机名称，可为空 |
-| documentName | String | 打印文档时要显示的文档名称（例如，在打印状态对话框或打印机队列中）。 |
-| options | PrintSaveOptions | 打印选项。 |
+| printerName | String | 打印机的名称。可以为 Null |
+| documentName | String | 在打印文档时显示的文档名称（例如，在打印状态对话框或打印队列中）。 |
+| 选项 | PrintSaveOptions | 打印选项。 |
 
-### 也可以看看
+### 另请参阅
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* 命名空间 [Aspose.Diagram](../../diagram/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string, string) {#print_8}
 
-使用标准（无用户界面）打印控制器和文档名称打印文档。
+打印文档，使用标准（无用户界面）打印控制器并指定文档名称。
 
 ```csharp
 public void Print(string printerName, string documentName)
 ```
 
-| 范围 | 类型 | 描述 |
+| Parameter | Type | 描述 |
 | --- | --- | --- |
-| printerName | String | 打印机名称，可为空 |
-| documentName | String | 打印文档时要显示的文档名称（例如，在打印状态对话框或打印机队列中）。 |
+| printerName | String | 打印机的名称。可以为 Null |
+| documentName | String | 在打印文档时显示的文档名称（例如，在打印状态对话框或打印队列中）。 |
 
-### 也可以看看
+### 另请参阅
 
 * class [Diagram](../)
-* 命名空间 [Aspose.Diagram](../../diagram/)
-* 部件 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
