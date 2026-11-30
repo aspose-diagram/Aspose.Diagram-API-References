@@ -1,14 +1,13 @@
 ---
-title: Layout
-second_title: Aspose.Diagram für .NET-API-Referenz
-description: Enthält Elemente die die ShapePlatzierung und VerbindungsroutingEinstellungen steuern.
+title: "Klassenlayout"
+second_title: "Aspose.Diagram für .NET API-Referenz"
+description: "Aspose.Diagram.Layout-Klasse. Enthält Elemente, die die Platzierung von Formen und die Leitungsrouting‑Einstellungen steuern"
 type: docs
-weight: 2050
 url: /de/net/aspose.diagram/layout/
 ---
 ## Layout class
 
-Enthält Elemente, die die Shape-Platzierung und Verbindungsrouting-Einstellungen steuern.
+Enthält Elemente, die die Platzierung von Formen und die Routing‑Einstellungen von Verbindern steuern.
 
 ```csharp
 public class Layout
@@ -18,29 +17,35 @@ public class Layout
 
 | Name | Beschreibung |
 | --- | --- |
-| [ConFixedCode](../../aspose.diagram/layout/confixedcode/) { get; } | Bestimmt, wann ein Connector umgeleitet wird. |
-| [ConLineJumpCode](../../aspose.diagram/layout/conlinejumpcode/) { get; } | Bestimmt, ob ein Konnektor springt, wenn sich zwei Konnektoren kreuzen, |
-| [ConLineJumpDirX](../../aspose.diagram/layout/conlinejumpdirx/) { get; } | Bestimmt die Zeilensprungrichtung für Zeilensprünge, die auf einem horizontalen Segment eines dynamischen Konnektors auftreten. |
-| [ConLineJumpDirY](../../aspose.diagram/layout/conlinejumpdiry/) { get; } | Bestimmt die Zeilensprungrichtung für Zeilensprünge, die auf einem vertikalen Segment eines dynamischen Konnektors auftreten. |
-| [ConLineJumpStyle](../../aspose.diagram/layout/conlinejumpstyle/) { get; } | Legt den Zeilensprungstil für Zeilensprünge auf einem dynamischen Konnektor fest. |
-| [ConLineRouteExt](../../aspose.diagram/layout/conlinerouteext/) { get; } | Bestimmt das Aussehen eines Verbinders. |
+| [ConFixedCode](../../aspose.diagram/layout/confixedcode/) { get; } | Bestimmt, wann ein Verbinder umgeleitet wird. |
+| [ConLineJumpCode](../../aspose.diagram/layout/conlinejumpcode/) { get; } | Bestimmt, ob ein Verbinder springt, wenn zwei Verbinder sich kreuzen, |
+| [ConLineJumpDirX](../../aspose.diagram/layout/conlinejumpdirx/) { get; } | Bestimmt die Sprung‑Richtung für Linien­sprünge, die auf einem horizontalen Segment eines dynamischen Verbinders auftreten. |
+| [ConLineJumpDirY](../../aspose.diagram/layout/conlinejumpdiry/) { get; } | Bestimmt die Sprungrichtung für Liniensprünge, die auf einem vertikalen Segment eines dynamischen Connectors auftreten. |
+| [ConLineJumpStyle](../../aspose.diagram/layout/conlinejumpstyle/) { get; } | Bestimmt den Stil von Liniensprüngen auf einem dynamischen Connector. |
+| [ConLineRouteExt](../../aspose.diagram/layout/conlinerouteext/) { get; } | Bestimmt das Aussehen eines Connectors. |
 | [Del](../../aspose.diagram/layout/del/) { get; set; } | Ein Flag, das angibt, ob das Element lokal gelöscht wurde. Ein Wert von 1 zeigt an, dass das Element lokal gelöscht wurde. |
-| [DisplayLevel](../../aspose.diagram/layout/displaylevel/) { get; } | Bestimmt das Anzeigepegelband (den relativen Bereich der Gruppierung in Z-Reihenfolge) für die Form. |
-| [Relationships](../../aspose.diagram/layout/relationships/) { get; } | Speichert die Beziehungen zwischen Containern, Listen, Beschriftungen und Formen. |
+| [DisplayLevel](../../aspose.diagram/layout/displaylevel/) { get; } | Bestimmt das Anzeige‑Ebband (den relativen Bereich der Z‑Reihenfolge‑Gruppierung) für die Form. |
+| [Relationships](../../aspose.diagram/layout/relationships/) { get; } | Speichert die Beziehungen zwischen Containern, Listen, Callouts und Formen. |
 | [ShapeFixedCode](../../aspose.diagram/layout/shapefixedcode/) { get; } | Gibt das Platzierungsverhalten für eine platzierbare Form an. |
-| [ShapePermeablePlace](../../aspose.diagram/layout/shapepermeableplace/) { get; } | Gibt an, ob platzierbare Formen auf einer Form platziert werden können, wenn ein Benutzer „Formen anordnen“ (Menü „Formen“) auswählt. |
-| [ShapePermeableX](../../aspose.diagram/layout/shapepermeablex/) { get; } | Gibt an, ob ein Verbinder horizontal durch eine Form geführt werden kann. |
-| [ShapePermeableY](../../aspose.diagram/layout/shapepermeabley/) { get; } | Gibt an, ob ein Verbinder vertikal durch eine Form geführt werden kann. |
-| [ShapePlaceFlip](../../aspose.diagram/layout/shapeplaceflip/) { get; } | Gibt an, wie eine platzierbare Form auf der Seite gespiegelt und/oder gedreht wird, wenn ein Benutzer „Formen anordnen“ (Menü „Formen“) auswählt. |
-| [ShapePlaceStyle](../../aspose.diagram/layout/shapeplacestyle/) { get; set; } | Legt den Platzierungsstil für Kinder fest. |
-| [ShapePlowCode](../../aspose.diagram/layout/shapeplowcode/) { get; } | Gibt an, ob ein platzierbares Shape wegbewegt wird, wenn Sie ein anderes platzierbares Shape in die Nähe des Shapes auf dem Zeichenblatt ziehen. |
-| [ShapeRouteStyle](../../aspose.diagram/layout/shaperoutestyle/) { get; } | Gibt den Routing-Stil und die Richtung für einen Verbinder auf dem Zeichenblatt an. |
-| [ShapeSplit](../../aspose.diagram/layout/shapesplit/) { get; } | Legt fest, ob diese Form teilbare Formen teilen kann. |
-| [ShapeSplittable](../../aspose.diagram/layout/shapesplittable/) { get; } | Bestimmt, ob diese 1-D-Form geteilt werden kann. |
+| [ShapePermeablePlace](../../aspose.diagram/layout/shapepermeableplace/) { get; } | Gibt an, ob platzierbare Formen über einer Form platziert werden können, wenn ein Benutzer „Formen anordnen“ (Formen‑Menü) auswählt. |
+| [ShapePermeableX](../../aspose.diagram/layout/shapepermeablex/) { get; } | Gibt an, ob ein Verbinder horizontal durch eine Form führen kann. |
+| [ShapePermeableY](../../aspose.diagram/layout/shapepermeabley/) { get; } | Gibt an, ob ein Verbinder vertikal durch eine Form führen kann. |
+| [ShapePlaceFlip](../../aspose.diagram/layout/shapeplaceflip/) { get; } | Gibt an, wie eine platzierbare Form auf der Seite gespiegelt und/oder rotiert wird, wenn ein Benutzer Lay Out Shapes (Shapes‑Menü) auswählt. |
+| [ShapePlaceStyle](../../aspose.diagram/layout/shapeplacestyle/) { get; set; } | Bestimmt den Platzierungsstil für untergeordnete Elemente. |
+| [ShapePlowCode](../../aspose.diagram/layout/shapeplowcode/) { get; } | Gibt an, ob sich eine platzierbare Form entfernt, wenn Sie eine andere platzierbare Form in die Nähe der Form auf der Zeichenfläche ziehen. |
+| [ShapeRouteStyle](../../aspose.diagram/layout/shaperoutestyle/) { get; } | Gibt den Routing‑Stil und die Richtung für einen Verbinder auf der Zeichenfläche an. |
+| [ShapeSplit](../../aspose.diagram/layout/shapesplit/) { get; } | Bestimmt, ob diese Form Formen, die teilbar sind, teilen kann. |
+| [ShapeSplittable](../../aspose.diagram/layout/shapesplittable/) { get; } | Bestimmt, ob diese 1‑D‑Form geteilt werden kann. |
+
+## Methoden
+
+| Name | Beschreibung |
+| --- | --- |
+| [Clone](../../aspose.diagram/layout/clone/)() | Erstellt eine tiefe Kopie dieser Instanz. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Diagram](../../aspose.diagram/)
-* Montage [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,20 +1,19 @@
 ---
-title: TimeLineHelper
-second_title: Aspose.Diagram für .NET-API-Referenz
-description: TimeLineHelper zum Festlegen der Eigenschaft der Zeitachsenform.
+title: "Klasse TimeLineHelper"
+second_title: "Aspose.Diagram für .NET API-Referenz"
+description: "Aspose.Diagram.TimeLineHelper Klasse. TimeLineHelper zum Festlegen der Eigenschaft der Timeline‑Form"
 type: docs
-weight: 4050
 url: /de/net/aspose.diagram/timelinehelper/
 ---
 ## TimeLineHelper class
 
-TimeLineHelper zum Festlegen der Eigenschaft der Zeitachsenform.
+TimeLineHelper zum Festlegen der Eigenschaft einer Zeitlinienform.
 
 ```csharp
 public class TimeLineHelper
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
@@ -24,33 +23,33 @@ public class TimeLineHelper
 
 | Name | Beschreibung |
 | --- | --- |
-| [ArrowHead](../../aspose.diagram/timelinehelper/arrowhead/) { set; } | Pfeilspitze der Zeitachsenform |
-| [BeginWeek](../../aspose.diagram/timelinehelper/beginweek/) { set; } | Anfangswoche der Zeitleistenform |
-| [DateFormatForBE](../../aspose.diagram/timelinehelper/dateformatforbe/) { set; } | DateFormat für Start und Ende der Zeitleiste shape |
-| [DateFormatForIntm](../../aspose.diagram/timelinehelper/dateformatforintm/) { set; } | DateFormat für Intm der Zeitachsenform |
-| [DateFormatStringForBE](../../aspose.diagram/timelinehelper/dateformatstringforbe/) { set; } | DateFormat String für Start und Ende der Zeitachse shape |
-| [DateFormatStringForIntm](../../aspose.diagram/timelinehelper/dateformatstringforintm/) { set; } | DateFormat String für Intm der Zeitleiste shape |
+| [ArrowHead](../../aspose.diagram/timelinehelper/arrowhead/) { set; } | Pfeilspitze der Timeline‑Form |
+| [BeginWeek](../../aspose.diagram/timelinehelper/beginweek/) { set; } | Beginnwoche der Timeline‑Form |
+| [DateFormatForBE](../../aspose.diagram/timelinehelper/dateformatforbe/) { set; } | Datumsformat für Start und Ende der Timeline‑Form |
+| [DateFormatForIntm](../../aspose.diagram/timelinehelper/dateformatforintm/) { set; } | Datumsformat für Zwischenschritte der Timeline‑Form |
+| [DateFormatStringForBE](../../aspose.diagram/timelinehelper/dateformatstringforbe/) { set; } | Datumsformat‑Zeichenkette für Start und Ende der Timeline‑Form |
+| [DateFormatStringForIntm](../../aspose.diagram/timelinehelper/dateformatstringforintm/) { set; } | Datumsformat‑Zeichenkette für Zwischenschritte der Timeline‑Form |
 | [FiscalStart](../../aspose.diagram/timelinehelper/fiscalstart/) { set; } | Erster Tag des Geschäftsjahres |
-| [IsAutoUpdate](../../aspose.diagram/timelinehelper/isautoupdate/) { set; } | ob Daten für Markierungen (Meilensteine, Intervalle) aktualisiert werden sollen, wenn sie auf der Zeitachse verschoben werden |
-| [IsDisplayBE](../../aspose.diagram/timelinehelper/isdisplaybe/) { set; } | ob Anfangs- und Enddaten auf der Zeitachse angezeigt werden sollen |
-| [IsDisplayIntm](../../aspose.diagram/timelinehelper/isdisplayintm/) { set; } | ob Datums-/Uhrzeit-Zwischenstriche auf der Zeitachse angezeigt werden sollen |
-| [IsDisplayIntmDates](../../aspose.diagram/timelinehelper/isdisplayintmdates/) { set; } | ob Zwischendaten auf Zwischen-Ticks angezeigt werden sollen |
-| [TimeLineType](../../aspose.diagram/timelinehelper/timelinetype/) { set; } | Anfangswoche der Zeitleistenform |
-| [TimePeriodFinish](../../aspose.diagram/timelinehelper/timeperiodfinish/) { get; set; } | Zeitraum für das Ende der Zeitachsenform |
-| [TimePeriodStart](../../aspose.diagram/timelinehelper/timeperiodstart/) { get; set; } | Zeitraum für den Beginn der Zeitachsenform |
-| [TimeScale](../../aspose.diagram/timelinehelper/timescale/) { get; set; } | Maßstab der Zeitachsenform |
+| [IsAutoUpdate](../../aspose.diagram/timelinehelper/isautoupdate/) { set; } | Ob Daten für Markierungen (Meilensteine, Intervalle) aktualisiert werden, wenn sie auf der Timeline verschoben werden |
+| [IsDisplayBE](../../aspose.diagram/timelinehelper/isdisplaybe/) { set; } | Ob Beginn‑ und Enddaten auf der Timeline angezeigt werden |
+| [IsDisplayIntm](../../aspose.diagram/timelinehelper/isdisplayintm/) { set; } | Ob Zwischendaten‑/Zeit‑Markierungen auf der Timeline angezeigt werden |
+| [IsDisplayIntmDates](../../aspose.diagram/timelinehelper/isdisplayintmdates/) { set; } | Ob Zwischendaten auf Zwischeneinheiten angezeigt werden |
+| [TimeLineType](../../aspose.diagram/timelinehelper/timelinetype/) { set; } | Beginnwoche der Timeline‑Form |
+| [TimePeriodFinish](../../aspose.diagram/timelinehelper/timeperiodfinish/) { get; set; } | Zeitperiode für das Ende der Timeline‑Form |
+| [TimePeriodStart](../../aspose.diagram/timelinehelper/timeperiodstart/) { get; set; } | Zeitperiode für den Start der Timeline‑Form |
+| [TimeScale](../../aspose.diagram/timelinehelper/timescale/) { get; set; } | Skalierung der Timeline‑Form |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [RefreshTimeLine](../../aspose.diagram/timelinehelper/refreshtimeline/)() | Aktualisierungszeit der Zeitleistenformen |
-| static [GetDoubleStringFromDateTime](../../aspose.diagram/timelinehelper/getdoublestringfromdatetime/)(DateTime) | Wandeln Sie die Datumszeit in einen doppelten Wert um. |
+| [RefreshTimeLine](../../aspose.diagram/timelinehelper/refreshtimeline/)() | Aktualisierungszeit der Timeline‑Formen |
+| static [GetDoubleStringFromDateTime](../../aspose.diagram/timelinehelper/getdoublestringfromdatetime/)(DateTime) | Konvertiere das Datum/Zeit in einen Double‑Wert. |
 | static [GetWeekEnd](../../aspose.diagram/timelinehelper/getweekend/)(DateTime, int) | getweekstart |
 
 ### Siehe auch
 
-* namensraum [Aspose.Diagram](../../aspose.diagram/)
-* Montage [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
