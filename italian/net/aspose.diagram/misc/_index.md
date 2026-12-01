@@ -1,14 +1,13 @@
 ---
-title: Misc
-second_title: Aspose.Diagram per riferimento API .NET
-description: Contiene vari elementi di forme e gruppi come quelli che controllano levidenziazione e la visibilità della selezione.
+title: "Classe Misc"
+second_title: "Riferimento API di Aspose.Diagram per .NET"
+description: "Classe Aspose.Diagram.Misc. Contiene vari elementi di forme e gruppi, come quelli che controllano l'evidenziazione della selezione e la visibilità."
 type: docs
-weight: 2360
 url: /it/net/aspose.diagram/misc/
 ---
 ## Misc class
 
-Contiene vari elementi di forme e gruppi, come quelli che controllano l'evidenziazione e la visibilità della selezione.
+Contiene vari elementi di forme e gruppi, come quelli che controllano l'evidenziazione della selezione e la visibilità.
 
 ```csharp
 public class Misc
@@ -18,32 +17,32 @@ public class Misc
 
 | Nome | Descrizione |
 | --- | --- |
-| [BegTrigger](../../aspose.diagram/misc/begtrigger/) { get; } | Contiene una formula trigger generata da Microsoft Visio che determina se spostare il punto iniziale di una forma 1D per mantenere la sua connessione a un'altra forma. |
+| [BegTrigger](../../aspose.diagram/misc/begtrigger/) { get; } | Contiene una formula trigger generata da Microsoft Visio che determina se spostare il punto iniziale di una forma 1-D per mantenere la sua connessione a un'altra forma. |
 | [Calendar](../../aspose.diagram/misc/calendar/) { get; } | Determina il calendario utilizzato per le proprietà personalizzate, i campi di testo e le formule degli elementi. |
 | [Comment](../../aspose.diagram/misc/comment/) { get; } | Contiene il testo del commento in formato stringa per una forma. |
-| [Del](../../aspose.diagram/misc/del/) { get; set; } | Un flag che indica se l'elemento è stato eliminato localmente. Un valore pari a 1 indica che l'elemento è stato eliminato localmente. |
-| [DropOnPageScale](../../aspose.diagram/misc/droponpagescale/) { get; } | Determina la percentuale in base alla quale una forma viene ridimensionata quando viene rilasciata nella pagina di disegno. |
-| [DynFeedback](../../aspose.diagram/misc/dynfeedback/) { get; } | Specifica il tipo di feedback visivo fornito agli utenti quando trascinano un connettore |
-| [EndTrigger](../../aspose.diagram/misc/endtrigger/) { get; } | Contiene una formula trigger generata da Microsoft Visio. Questa formula di attivazione determina se spostare il punto finale di una forma 1D per mantenere la connessione con un'altra forma. |
-| [GlueType](../../aspose.diagram/misc/gluetype/) { get; } | Specifica se la colla dinamica (da forma a forma) è consentita durante la connessione a una forma |
-| [HideText](../../aspose.diagram/misc/hidetext/) { get; } | Nasconde il testo per una forma. È possibile visualizzare il testo, modificare le proprietà e applicare gli stili al testo nel blocco di testo, anche se le modifiche non verranno visualizzate finché non si specifica l'elemento HideText come 0. |
-| [IsDropSource](../../aspose.diagram/misc/isdropsource/) { get; } | Specifica se la forma può essere aggiunta a un gruppo rilasciandola nel gruppo |
-| [IsReplaceLockShapeData](../../aspose.diagram/misc/isreplacelockshapedata/) { get; } | Indica se i valori delle celle specificate in una forma master sovrascrivono i valori (inclusi i valori locali) di una forma sostituita durante un'operazione di sostituzione della forma. |
-| [LangID](../../aspose.diagram/misc/langid/) { get; } | Indica l'ID locale (LCID) della lingua in cui è stata immessa la formula della cella, il testo, la proprietà personalizzata o il commento. |
-| [LocalizeMerge](../../aspose.diagram/misc/localizemerge/) { get; } | Determina se le forme vengono localizzate (se il relativo elemento LangID viene reimpostato) quando vengono copiate tra documenti. |
+| [Del](../../aspose.diagram/misc/del/) { get; set; } | Un flag che indica se l'elemento è stato eliminato localmente. Un valore di 1 indica che l'elemento è stato eliminato localmente. |
+| [DropOnPageScale](../../aspose.diagram/misc/droponpagescale/) { get; } | Determina la percentuale di scala di una forma quando viene rilasciata sulla pagina di disegno. |
+| [DynFeedback](../../aspose.diagram/misc/dynfeedback/) { get; } | Specifica il tipo di feedback visivo fornito agli utenti quando trascinano un connettore. |
+| [EndTrigger](../../aspose.diagram/misc/endtrigger/) { get; } | Contiene una formula trigger generata da Microsoft Visio. Questa formula trigger determina se spostare il punto finale di una forma 1-D per mantenere la sua connessione a un'altra forma. |
+| [GlueType](../../aspose.diagram/misc/gluetype/) { get; } | Specifica se è consentito l'incollaggio dinamico (forma‑a‑forma) durante la connessione a una forma. |
+| [HideText](../../aspose.diagram/misc/hidetext/) { get; } | Nasconde il testo di una forma. È possibile visualizzare il testo, modificare le proprietà e applicare stili al testo nel blocco di testo, anche se le modifiche non appariranno finché non si specifica l'elemento HideText a 0. |
+| [IsDropSource](../../aspose.diagram/misc/isdropsource/) { get; } | Specifica se la forma può essere aggiunta a un gruppo rilasciandola sul gruppo. |
+| [IsReplaceLockShapeData](../../aspose.diagram/misc/isreplacelockshapedata/) { get; } | Indica se i valori delle celle specificate in una forma master sovrascrivono i valori (inclusi quelli locali) di una forma che viene sostituita durante un'operazione di sostituzione della forma. |
+| [LangID](../../aspose.diagram/misc/langid/) { get; } | Indica l'ID locale (LCID) della lingua in cui è stata inserita la formula della cella, il testo, la proprietà personalizzata o il commento. |
+| [LocalizeMerge](../../aspose.diagram/misc/localizemerge/) { get; } | Determina se le forme sono localizzate (se il loro elemento LangID viene reimpostato) quando vengono copiate tra documenti. |
 | [NoAlignBox](../../aspose.diagram/misc/noalignbox/) { get; } | Specifica se il rettangolo di selezione viene visualizzato quando la forma è selezionata. |
 | [NoCtlHandles](../../aspose.diagram/misc/noctlhandles/) { get; } | Specifica se le maniglie di controllo vengono visualizzate quando la forma è selezionata. |
-| [NoLiveDynamics](../../aspose.diagram/misc/nolivedynamics/) { get; } | Specifica se una forma viene ridimensionata o ruotata dinamicamente mentre l'utente la manipola. |
+| [NoLiveDynamics](../../aspose.diagram/misc/nolivedynamics/) { get; } | Specifica se una forma si ridimensiona o ruota dinamicamente mentre l'utente la manipola. |
 | [NonPrinting](../../aspose.diagram/misc/nonprinting/) { get; } | Specifica se una forma selezionata può essere stampata. |
-| [NoObjHandles](../../aspose.diagram/misc/noobjhandles/) { get; } | Specifica se vengono visualizzate le maniglie di selezione quando la forma è selezionata. |
-| [ObjType](../../aspose.diagram/misc/objtype/) { get; } | Specifica se gli oggetti possono essere posizionati o instradati nei diagrammi quando si utilizza Microsoft Visio per disporre le forme nella pagina di disegno. |
-| [ShapeKeywords](../../aspose.diagram/misc/shapekeywords/) { get; } | Contiene parole chiave di ricerca che sono state assegnate a forme master personalizzate. |
-| [UpdateAlignBox](../../aspose.diagram/misc/updatealignbox/) { get; } | Specifica se ricalcolare il rettangolo di selezione di una forma ogni volta che viene spostata una maniglia di controllo. |
-| [WalkPreference](../../aspose.diagram/misc/walkpreference/) { get; } | Specifica se un punto finale di una forma 1D si sposta su un punto di connessione orizzontale o verticale sulla forma a cui è incollato, utilizzando la colla dinamica, quando la forma viene spostata in una posizione ambigua. |
+| [NoObjHandles](../../aspose.diagram/misc/noobjhandles/) { get; } | Specifica se le maniglie di selezione vengono visualizzate quando la forma è selezionata. |
+| [ObjType](../../aspose.diagram/misc/objtype/) { get; } | Specifica se gli oggetti sono posizionabili o instradabili nei diagrammi quando si utilizza Microsoft Visio per disporre le forme sulla pagina del disegno. |
+| [ShapeKeywords](../../aspose.diagram/misc/shapekeywords/) { get; } | Contiene parole chiave di ricerca assegnate a forme master personalizzate. |
+| [UpdateAlignBox](../../aspose.diagram/misc/updatealignbox/) { get; } | Specifica se ricalcolare il rettangolo di selezione di una forma ogni volta che una maniglia di controllo viene spostata. |
+| [WalkPreference](../../aspose.diagram/misc/walkpreference/) { get; } | Specifica se un'estremità di una forma 1-D si sposta verso un punto di connessione orizzontale o verticale sulla forma a cui è incollata, usando colla dinamica, quando la forma viene spostata in una posizione ambigua. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Diagram](../../aspose.diagram/)
-* assemblea [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,43 +1,67 @@
 ---
-title: ControlCollection
-second_title: Aspose.Diagram per riferimento API .NET
-description: Raccolta di controlli.
+title: "Classe ControlCollection"
+second_title: "Riferimento API di Aspose.Diagram per .NET"
+description: "Classe Aspose.Diagram.ControlCollection. Collezione Control"
 type: docs
-weight: 1020
 url: /it/net/aspose.diagram/controlcollection/
 ---
 ## ControlCollection class
 
-Raccolta di controlli.
+Raccolta Control.
 
 ```csharp
-public class ControlCollection : Collection
+public class ControlCollection : Collection<Control>
 ```
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Ottiene il numero di elementi effettivamente contenuti nella raccolta. |
-| [Item](../../aspose.diagram/controlcollection/item/) { get; } | Ottiene l'elemento in corrispondenza dell'indice specificato. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| [Add](../../aspose.diagram/controlcollection/add/)(Control) | Aggiungi l'oggetto Control nella raccolta. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Rimuove tutti gli elementi dalla raccolta. |
+| [Add](../../aspose.diagram/controlcollection/add/)(Control) | Aggiungi l'oggetto Control nella collezione. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Control) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Control, IComparer&lt;Control&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, Control, IComparer&lt;Control&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(Control) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Control[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Control[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, Control[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;Control&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;Control&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;Control&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;Control&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;Control&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;Control&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;Control&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;Control&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;Control&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;Control&gt;) |  |
 | [GetControl](../../aspose.diagram/controlcollection/getcontrol/)(int) | Ottiene l'elemento all'indice specificato IX. |
-| [GetControlFromId](../../aspose.diagram/controlcollection/getcontrolfromid/)(int) | Ottiene l'elemento all'ID specificato. |
+| [GetControlFromId](../../aspose.diagram/controlcollection/getcontrolfromid/)(int) | Ottiene l'elemento con l'ID specificato. |
 | [GetControlFromName](../../aspose.diagram/controlcollection/getcontrolfromname/)(string) | Ottiene l'elemento con il nome specificato. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Supporta una semplice iterazione su una raccolta non generica. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Esiste un elemento nella raccolta. |
-| [Remove](../../aspose.diagram/controlcollection/remove/)(Control) | Rimuovi l'oggetto Control dalla raccolta. |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Control) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Control, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Control, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Control) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Control, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Control, int, int) |  |
+| [Remove](../../aspose.diagram/controlcollection/remove/)(Control) | Rimuovi l'oggetto Control dalla collezione. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
-### Guarda anche
+### Vedi anche
 
-* class [Collection](../collection/)
-* spazio dei nomi [Aspose.Diagram](../../aspose.diagram/)
-* assemblea [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [Control](../control/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

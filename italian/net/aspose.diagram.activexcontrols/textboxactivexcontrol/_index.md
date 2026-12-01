@@ -1,9 +1,8 @@
 ---
-title: TextBoxActiveXControl
-second_title: Aspose.Diagram per riferimento API .NET
-description: Rappresenta un controllo ActiveX casella di testo.
+title: "Classe TextBoxActiveXControl"
+second_title: "Riferimento API di Aspose.Diagram per .NET"
+description: "Aspose.Diagram.ActiveXControls.TextBoxActiveXControl classe. Rappresenta un controllo ActiveX di casella di testo"
 type: docs
-weight: 320
 url: /it/net/aspose.diagram.activexcontrols/textboxactivexcontrol/
 ---
 ## TextBoxActiveXControl class
@@ -18,22 +17,22 @@ public class TextBoxActiveXControl : ActiveXControl
 
 | Nome | Descrizione |
 | --- | --- |
-| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Ottiene e imposta il colore ole dello sfondo. |
-| [BorderOleColor](../../aspose.diagram.activexcontrols/textboxactivexcontrol/borderolecolor/) { get; set; } | Ottiene e imposta il colore ole dello sfondo. |
+| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Ottiene e imposta il colore OLE dello sfondo. |
+| [BorderOleColor](../../aspose.diagram.activexcontrols/textboxactivexcontrol/borderolecolor/) { get; set; } | Ottiene e imposta il colore OLE dello sfondo. |
 | [BorderStyle](../../aspose.diagram.activexcontrols/textboxactivexcontrol/borderstyle/) { get; set; } | Ottiene e imposta il tipo di bordo utilizzato dal controllo. |
 | override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | Ottiene e imposta i dati binari del controllo. |
-| [DropButtonStyle](../../aspose.diagram.activexcontrols/textboxactivexcontrol/dropbuttonstyle/) { get; set; } | Specifica il simbolo visualizzato sul pulsante di rilascio |
-| [EnterFieldBehavior](../../aspose.diagram.activexcontrols/textboxactivexcontrol/enterfieldbehavior/) { get; set; } | Specifica il comportamento della selezione quando si entra nel controllo. True specifica che la selezione rimane invariata dall'ultima volta che il controllo è stato attivo. False specifica che tutto il testo nel controllo verrà selezionato quando si entra nel controllo. |
-| [EnterKeyBehavior](../../aspose.diagram.activexcontrols/textboxactivexcontrol/enterkeybehavior/) { get; set; } | Specifica il comportamento del tasto INVIO. True specifica che premendo INVIO verrà creata una nuova riga. False specifica che premendo INVIO sposterà il focus sull'oggetto successivo nell'ordine di tabulazione. |
-| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Ottiene e imposta il colore del primo piano. |
+| [DropButtonStyle](../../aspose.diagram.activexcontrols/textboxactivexcontrol/dropbuttonstyle/) { get; set; } | Specifica il simbolo visualizzato sul pulsante a discesa |
+| [EnterFieldBehavior](../../aspose.diagram.activexcontrols/textboxactivexcontrol/enterfieldbehavior/) { get; set; } | Specifica il comportamento di selezione all'ingresso del controllo. True specifica che la selezione rimane invariata rispetto all'ultima volta che il controllo era attivo. False specifica che tutto il testo nel controllo verrà selezionato all'ingresso del controllo. |
+| [EnterKeyBehavior](../../aspose.diagram.activexcontrols/textboxactivexcontrol/enterkeybehavior/) { get; set; } | Specifica il comportamento del tasto ENTER. True specifica che premere ENTER creerà una nuova riga. False specifica che premere ENTER sposterà il focus al prossimo oggetto nell'ordine di tabulazione. |
+| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Ottiene e imposta il colore OLE del primo piano. |
 | virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Ottiene e imposta l'altezza del controllo in unità di punti. |
 | [HideSelection](../../aspose.diagram.activexcontrols/textboxactivexcontrol/hideselection/) { get; set; } | Indica se il testo selezionato nel controllo appare evidenziato quando il controllo non ha il focus. |
-| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Ottiene e imposta la modalità di runtime predefinita di Input Method Editor per il controllo quando riceve lo stato attivo. |
-| [IntegralHeight](../../aspose.diagram.activexcontrols/textboxactivexcontrol/integralheight/) { get; set; } | Indica se il controllo mostrerà solo righe complete di testo senza mostrare righe parziali. |
-| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Indica se il controllo si ridimensionerà automaticamente per visualizzarne l'intero contenuto. |
-| [IsAutoTab](../../aspose.diagram.activexcontrols/textboxactivexcontrol/isautotab/) { get; set; } | Indica se lo stato attivo si sposterà automaticamente sul controllo successivo quando l'utente immette il numero massimo di caratteri. |
+| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Ottiene e imposta la modalità di esecuzione predefinita dell'Editor di Metodi di Input per il controllo quando riceve il focus. |
+| [IntegralHeight](../../aspose.diagram.activexcontrols/textboxactivexcontrol/integralheight/) { get; set; } | Indica se il controllo mostrerà solo linee complete di testo senza mostrare linee parziali. |
+| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Indica se il controllo verrà ridimensionato automaticamente per visualizzare tutto il contenuto. |
+| [IsAutoTab](../../aspose.diagram.activexcontrols/textboxactivexcontrol/isautotab/) { get; set; } | Indica se il focus si sposterà automaticamente al controllo successivo quando l'utente inserisce il numero massimo di caratteri. |
 | virtual [IsAutoWordSelected](../../aspose.diagram.activexcontrols/textboxactivexcontrol/isautowordselected/) { get; set; } | Specifica l'unità di base utilizzata per estendere una selezione. True specifica che l'unità di base è un singolo carattere. false specifica che l'unità di base è una parola intera. |
-| [IsDragBehaviorEnabled](../../aspose.diagram.activexcontrols/textboxactivexcontrol/isdragbehaviorenabled/) { get; set; } | Indica se il trascinamento è abilitato per il controllo. |
+| [IsDragBehaviorEnabled](../../aspose.diagram.activexcontrols/textboxactivexcontrol/isdragbehaviorenabled/) { get; set; } | Indica se il trascinamento e rilascio è abilitato per il controllo. |
 | [IsEditable](../../aspose.diagram.activexcontrols/textboxactivexcontrol/iseditable/) { get; set; } | Indica se l'utente può digitare nel controllo. |
 | [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | Indica se il controllo può ricevere il focus e rispondere agli eventi generati dall'utente. |
 | [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | Indica se i dati nel controllo sono bloccati per la modifica. |
@@ -43,19 +42,19 @@ public class TextBoxActiveXControl : ActiveXControl
 | [MaxLength](../../aspose.diagram.activexcontrols/textboxactivexcontrol/maxlength/) { get; set; } | Ottiene e imposta il numero massimo di caratteri |
 | [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Ottiene e imposta un'icona personalizzata da visualizzare come puntatore del mouse per il controllo. |
 | [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Ottiene e imposta il tipo di icona visualizzata come puntatore del mouse per il controllo. |
-| [PasswordChar](../../aspose.diagram.activexcontrols/textboxactivexcontrol/passwordchar/) { get; set; } | Recupera e imposta un carattere da visualizzare al posto dei caratteri immessi. |
-| [ScrollBars](../../aspose.diagram.activexcontrols/textboxactivexcontrol/scrollbars/) { get; set; } | Indica specifica se il controllo dispone di barre di scorrimento verticali, barre di scorrimento orizzontali, entrambe o nessuna. |
-| [ShowDropButtonTypeWhen](../../aspose.diagram.activexcontrols/textboxactivexcontrol/showdropbuttontypewhen/) { get; set; } | Specifica il simbolo visualizzato sul pulsante di rilascio |
+| [PasswordChar](../../aspose.diagram.activexcontrols/textboxactivexcontrol/passwordchar/) { get; set; } | Ottiene e imposta un carattere da visualizzare al posto dei caratteri inseriti. |
+| [ScrollBars](../../aspose.diagram.activexcontrols/textboxactivexcontrol/scrollbars/) { get; set; } | Indica se il controllo ha barre di scorrimento verticali, barre di scorrimento orizzontali, entrambe o nessuna. |
+| [ShowDropButtonTypeWhen](../../aspose.diagram.activexcontrols/textboxactivexcontrol/showdropbuttontypewhen/) { get; set; } | Specifica il simbolo visualizzato sul pulsante a discesa |
 | [SpecialEffect](../../aspose.diagram.activexcontrols/textboxactivexcontrol/specialeffect/) { get; set; } | Ottiene e imposta l'effetto speciale del controllo. |
 | [TabKeyBehavior](../../aspose.diagram.activexcontrols/textboxactivexcontrol/tabkeybehavior/) { get; set; } | Indica se i caratteri di tabulazione sono consentiti nel testo del controllo. |
 | [Text](../../aspose.diagram.activexcontrols/textboxactivexcontrol/text/) { get; set; } | Ottiene e imposta il testo del controllo. |
 | override [Type](../../aspose.diagram.activexcontrols/textboxactivexcontrol/type/) { get; } | Ottiene il tipo del controllo ActiveX. |
 | virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Ottiene e imposta la larghezza del controllo in unità di punto. |
 
-### Guarda anche
+### Vedi anche
 
 * class [ActiveXControl](../activexcontrol/)
-* spazio dei nomi [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
-* assemblea [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

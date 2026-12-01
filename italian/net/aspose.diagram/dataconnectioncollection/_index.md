@@ -1,42 +1,66 @@
 ---
-title: DataConnectionCollection
-second_title: Aspose.Diagram per riferimento API .NET
-description: raccolta DataConnection.
+title: "Classe DataConnectionCollection"
+second_title: "Riferimento API di Aspose.Diagram per .NET"
+description: "Classe Aspose.Diagram.DataConnectionCollection. Collezione DataConnection"
 type: docs
-weight: 1130
 url: /it/net/aspose.diagram/dataconnectioncollection/
 ---
 ## DataConnectionCollection class
 
-raccolta DataConnection.
+Raccolta DataConnection.
 
 ```csharp
-public class DataConnectionCollection : Collection
+public class DataConnectionCollection : Collection<DataConnection>
 ```
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Ottiene il numero di elementi effettivamente contenuti nella raccolta. |
-| [Item](../../aspose.diagram/dataconnectioncollection/item/) { get; } | Ottiene l'elemento in corrispondenza dell'indice specificato. |
-| [NextID](../../aspose.diagram/dataconnectioncollection/nextid/) { get; set; } | Il prossimo ID disponibile per le nuove connessioni. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
+| [NextID](../../aspose.diagram/dataconnectioncollection/nextid/) { get; set; } | Il prossimo ID disponibile per nuove connessioni. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| [Add](../../aspose.diagram/dataconnectioncollection/add/)(DataConnection) | Aggiungi il dataConnection nella raccolta. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Rimuove tutti gli elementi dalla raccolta. |
-| [GetDataConnection](../../aspose.diagram/dataconnectioncollection/getdataconnection/)(uint) | Ottiene l'elemento all'ID specificato. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Supporta una semplice iterazione su una raccolta non generica. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Esiste un elemento nella raccolta. |
-| [Remove](../../aspose.diagram/dataconnectioncollection/remove/)(DataConnection) | Rimuovi dataConnection dalla raccolta. |
+| [Add](../../aspose.diagram/dataconnectioncollection/add/)(DataConnection) | Aggiungi il dataConnection nella collezione. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataConnection) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataConnection, IComparer&lt;DataConnection&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, DataConnection, IComparer&lt;DataConnection&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(DataConnection) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataConnection[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataConnection[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, DataConnection[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;DataConnection&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;DataConnection&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;DataConnection&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;DataConnection&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;DataConnection&gt;) |  |
+| [GetDataConnection](../../aspose.diagram/dataconnectioncollection/getdataconnection/)(uint) | Ottiene l'elemento con l'ID specificato. |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataConnection) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataConnection, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataConnection, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataConnection) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataConnection, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataConnection, int, int) |  |
+| [Remove](../../aspose.diagram/dataconnectioncollection/remove/)(DataConnection) | Rimuovi il dataConnection dalla collezione. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
-### Guarda anche
+### Vedi anche
 
-* class [Collection](../collection/)
-* spazio dei nomi [Aspose.Diagram](../../aspose.diagram/)
-* assemblea [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [DataConnection](../dataconnection/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
