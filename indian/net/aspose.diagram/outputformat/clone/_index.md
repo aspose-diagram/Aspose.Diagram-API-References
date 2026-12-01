@@ -1,0 +1,22 @@
+---
+title: "OutputFormat.Clone"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "OutputFormat मेथड. इस इंस्टेंस की डीप कॉपी बनाता है"
+type: docs
+url: /hi/net/aspose.diagram/outputformat/clone/
+---
+## OutputFormat.Clone method
+
+इस उदाहरण की गहरी प्रतिलिपि बनाता है।
+
+```csharp
+public object Clone()
+```
+
+### संबंधित देखें
+
+* class [OutputFormat](../)
+* namespace [Aspose.Diagram](../../outputformat/)
+* assembly [Aspose.Diagram](../../../)
+
+

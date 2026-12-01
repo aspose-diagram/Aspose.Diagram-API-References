@@ -1,0 +1,23 @@
+---
+title: "Shape.ContainerProperties"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Shape प्रॉपर्टी। शेप्स के ContainerProperties शामिल करता है"
+type: docs
+url: /hi/net/aspose.diagram/shape/containerproperties/
+---
+## Shape.ContainerProperties property
+
+आकार की ContainerProperties शामिल करता है।
+
+```csharp
+public ContainerProperties ContainerProperties { get; set; }
+```
+
+### संबंधित देखें
+
+* class [ContainerProperties](../../containerproperties/)
+* class [Shape](../)
+* namespace [Aspose.Diagram](../../shape/)
+* assembly [Aspose.Diagram](../../../)
+
+

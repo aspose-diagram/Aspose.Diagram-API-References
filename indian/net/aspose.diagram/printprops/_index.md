@@ -1,43 +1,48 @@
 ---
-title: PrintProps
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: में वे तत्व शमल हैं ज यह नयंत्रत करते हैं क प्रंटर पृष्ठ पर आरेखण पृष्ठ कैसे स्वरूपत प्रकट हत है हत है
+title: "क्लास PrintProps"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Aspose.Diagram.PrintProps क्लास। उन तत्वों को शामिल करता है जो नियंत्रित करते हैं कि ड्राइंग पेज प्रिंटर पेज पर कैसे फॉर्मेटेड दिखता है"
 type: docs
-weight: 2830
 url: /hi/net/aspose.diagram/printprops/
 ---
 ## PrintProps class
 
-में वे तत्व शामिल हैं जो यह नियंत्रित करते हैं कि प्रिंटर पृष्ठ पर आरेखण पृष्ठ कैसे स्वरूपित (प्रकट होता है) होता है।
+ड्राइंग पेज को प्रिंटर पेज पर कैसे फ़ॉर्मेट (दिखता) है, इसे नियंत्रित करने वाले तत्व शामिल करता है।
 
 ```csharp
-public class PrintProps
+public class PrintProps : ICloneable
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [CenterX](../../aspose.diagram/printprops/centerx/) { get; } | निर्धारित करता है कि आरेखण पृष्ठ मुद्रित पृष्ठ पर क्षैतिज रूप से केंद्रित है या नहीं। |
-| [CenterY](../../aspose.diagram/printprops/centery/) { get; } | निर्धारित करता है कि आरेखण पृष्ठ मुद्रित पृष्ठ पर लंबवत रूप से केंद्रित है या नहीं। |
-| [Del](../../aspose.diagram/printprops/del/) { get; set; } | एक ध्वज इंगित करता है कि तत्व को स्थानीय रूप से हटा दिया गया है या नहीं। 1 का मान इंगित करता है कि तत्व को स्थानीय रूप से हटा दिया गया था। |
-| [OnPage](../../aspose.diagram/printprops/onpage/) { get; } | इंगित करता है कि क्या आरेखण प्रिंटर पृष्ठों की एक विशिष्ट संख्या पर मुद्रित किया गया है। |
-| [PageBottomMargin](../../aspose.diagram/printprops/pagebottommargin/) { get; } | मुद्रित पृष्ठ के तल पर मार्जिन निर्दिष्ट करता है। |
-| [PageLeftMargin](../../aspose.diagram/printprops/pageleftmargin/) { get; } | मुद्रित पृष्ठ के बाईं ओर मार्जिन निर्दिष्ट करता है। |
-| [PageRightMargin](../../aspose.diagram/printprops/pagerightmargin/) { get; } | मुद्रित पृष्ठ के दाईं ओर मार्जिन निर्दिष्ट करता है। |
-| [PagesX](../../aspose.diagram/printprops/pagesx/) { get; } | उन प्रिंटर पेजों की संख्या निर्धारित करता है जिन पर ड्रॉइंग पेज को क्षैतिज रूप से फिट करना है। |
-| [PagesY](../../aspose.diagram/printprops/pagesy/) { get; } | उन प्रिंटर पृष्ठों की संख्या निर्धारित करता है जिन पर आरेखण पृष्ठ को लंबवत रूप से फ़िट करना है. |
-| [PageTopMargin](../../aspose.diagram/printprops/pagetopmargin/) { get; } | प्रिंटर पेज के शीर्ष पर मार्जिन निर्दिष्ट करता है। |
-| [PaperKind](../../aspose.diagram/printprops/paperkind/) { get; } | उस प्रकार के कागज़ को निर्दिष्ट करता है जिस पर पेज को प्रिंट करना है. |
-| [PaperSource](../../aspose.diagram/printprops/papersource/) { get; } | पृष्ठ के लिए पेपर स्रोत निर्धारित करता है। |
-| [PrintGrid](../../aspose.diagram/printprops/printgrid/) { get; } | निर्दिष्ट करता है कि दस्तावेज़ पृष्ठ प्रिंट करते समय ग्रिड को प्रिंट करना है या नहीं। |
-| [PrintPageOrientation](../../aspose.diagram/printprops/printpageorientation/) { get; } | निर्धारित करता है कि पृष्ठ पोर्ट्रेट या लैंडस्केप ओरिएंटेशन में मुद्रित है या नहीं। |
-| [ScaleX](../../aspose.diagram/printprops/scalex/) { get; } | x (क्षैतिज) दिशा में, प्रिंटर पृष्ठ पर आरेखण पृष्ठ के आवर्धन का प्रतिशत निर्दिष्ट करता है। |
-| [ScaleY](../../aspose.diagram/printprops/scaley/) { get; } | y (ऊर्ध्वाधर) दिशा में, प्रिंटर पृष्ठ पर आरेखण पृष्ठ के आवर्धन का प्रतिशत निर्दिष्ट करता है। |
+| [CenterX](../../aspose.diagram/printprops/centerx/) { get; } | निर्धारित करता है कि ड्राइंग पेज प्रिंटेड पेज पर क्षैतिज रूप से केंद्रित है या नहीं। |
+| [CenterY](../../aspose.diagram/printprops/centery/) { get; } | निर्धारित करता है कि ड्राइंग पेज प्रिंटेड पेज पर ऊर्ध्वाधर रूप से केंद्रित है या नहीं। |
+| [Del](../../aspose.diagram/printprops/del/) { get; set; } | एक फ़्लैग जो दर्शाता है कि तत्व स्थानीय रूप से हटाया गया है या नहीं। मान 1 दर्शाता है कि तत्व स्थानीय रूप से हटाया गया था। |
+| [OnPage](../../aspose.diagram/printprops/onpage/) { get; } | संकेत देता है कि ड्राइंग एक विशिष्ट संख्या के प्रिंटर पेजों पर प्रिंट की गई है या नहीं। |
+| [PageBottomMargin](../../aspose.diagram/printprops/pagebottommargin/) { get; } | प्रिंटेड पेज के नीचे मार्जिन निर्दिष्ट करता है। |
+| [PageLeftMargin](../../aspose.diagram/printprops/pageleftmargin/) { get; } | प्रिंटेड पेज के बाएँ मार्जिन को निर्दिष्ट करता है। |
+| [PageRightMargin](../../aspose.diagram/printprops/pagerightmargin/) { get; } | प्रिंटेड पेज के दाएँ मार्जिन को निर्दिष्ट करता है। |
+| [PagesX](../../aspose.diagram/printprops/pagesx/) { get; } | निर्धारित करता है कि ड्राइंग पेज को क्षैतिज रूप से फिट करने के लिए कितने प्रिंटर पेजों की आवश्यकता है। |
+| [PagesY](../../aspose.diagram/printprops/pagesy/) { get; } | निर्धारित करता है कि ड्राइंग पेज को ऊर्ध्वाधर रूप से फिट करने के लिए कितने प्रिंटर पेजों की आवश्यकता है। |
+| [PageTopMargin](../../aspose.diagram/printprops/pagetopmargin/) { get; } | प्रिंटर पेज के शीर्ष मार्जिन को निर्दिष्ट करता है। |
+| [PaperKind](../../aspose.diagram/printprops/paperkind/) { get; } | पेज को प्रिंट करने के लिए कागज़ के प्रकार को निर्दिष्ट करता है। |
+| [PaperSource](../../aspose.diagram/printprops/papersource/) { get; } | पृष्ठ के लिए कागज़ स्रोत निर्धारित करता है। |
+| [PrintGrid](../../aspose.diagram/printprops/printgrid/) { get; } | दस्तावेज़ पृष्ठ को प्रिंट करते समय ग्रिड प्रिंट करना है या नहीं, निर्दिष्ट करता है। |
+| [PrintPageOrientation](../../aspose.diagram/printprops/printpageorientation/) { get; } | निर्धारित करता है कि पेज पोर्ट्रेट या लैंडस्केप अभिविन्यास में प्रिंट किया जाता है या नहीं। |
+| [ScaleX](../../aspose.diagram/printprops/scalex/) { get; } | प्रिंटर पृष्ठ पर ड्राइंग पृष्ठ के आवर्धन का प्रतिशत, x (क्षैतिज) दिशा में, निर्दिष्ट करता है। |
+| [ScaleY](../../aspose.diagram/printprops/scaley/) { get; } | प्रिंटर पृष्ठ पर ड्राइंग पृष्ठ के आवर्धन का प्रतिशत, y (ऊर्ध्वाधर) दिशा में, निर्दिष्ट करता है। |
 
-### यह सभी देखें
+## विधियाँ
 
-* नाम स्थान [Aspose.Diagram](../../aspose.diagram/)
-* सभा [Aspose.Diagram](../../)
+| नाम | विवरण |
+| --- | --- |
+| [Clone](../../aspose.diagram/printprops/clone/)() | इस उदाहरण की गहरी प्रतिलिपि बनाता है। |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+### संबंधित देखें
+
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
+
+
