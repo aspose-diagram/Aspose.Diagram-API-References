@@ -1,42 +1,66 @@
 ---
-title: DataConnectionCollection
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: डेट कनेक्शन संग्रह
+title: "क्लास DataConnectionCollection"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Aspose.Diagram.DataConnectionCollection क्लास। डेटा कनेक्शन संग्रह।"
 type: docs
-weight: 1130
 url: /hi/net/aspose.diagram/dataconnectioncollection/
 ---
 ## DataConnectionCollection class
 
-डेटा कनेक्शन संग्रह।
+DataConnection संग्रह।
 
 ```csharp
-public class DataConnectionCollection : Collection
+public class DataConnectionCollection : Collection<DataConnection>
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | वास्तव में संग्रह में निहित तत्वों की संख्या प्राप्त करता है। |
-| [Item](../../aspose.diagram/dataconnectioncollection/item/) { get; } | निर्दिष्ट इंडेक्स पर तत्व प्राप्त करता है। |
-| [NextID](../../aspose.diagram/dataconnectioncollection/nextid/) { get; set; } | नए कनेक्शन के लिए अगली उपलब्ध आईडी। |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
+| [NextID](../../aspose.diagram/dataconnectioncollection/nextid/) { get; set; } | नई कनेक्शन के लिए अगला उपलब्ध आईडी। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Add](../../aspose.diagram/dataconnectioncollection/add/)(DataConnection) | संग्रह में डेटा कनेक्शन जोड़ें। |
-| [Clear](../../aspose.diagram/collection/clear/)() | संग्रह से सभी तत्वों को हटाता है। |
-| [GetDataConnection](../../aspose.diagram/dataconnectioncollection/getdataconnection/)(uint) | निर्दिष्ट आईडी पर तत्व प्राप्त करता है। |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | गैर-सामान्य संग्रह पर एक साधारण पुनरावृत्ति का समर्थन करता है। |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | संग्रह में मौजूद आइटम है। |
-| [Remove](../../aspose.diagram/dataconnectioncollection/remove/)(DataConnection) | संग्रह से डेटा कनेक्शन निकालें। |
+| [Add](../../aspose.diagram/dataconnectioncollection/add/)(DataConnection) | संग्रह में dataConnection जोड़ें। |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataConnection) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataConnection, IComparer&lt;DataConnection&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, DataConnection, IComparer&lt;DataConnection&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(DataConnection) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataConnection[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataConnection[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, DataConnection[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;DataConnection&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;DataConnection&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;DataConnection&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;DataConnection&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;DataConnection&gt;) |  |
+| [GetDataConnection](../../aspose.diagram/dataconnectioncollection/getdataconnection/)(uint) | निर्दिष्ट ID पर तत्व प्राप्त करता है। |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataConnection) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataConnection, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataConnection, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataConnection) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataConnection, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataConnection, int, int) |  |
+| [Remove](../../aspose.diagram/dataconnectioncollection/remove/)(DataConnection) | संग्रह से dataConnection हटाएँ। |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* class [Collection](../collection/)
-* नाम स्थान [Aspose.Diagram](../../aspose.diagram/)
-* सभा [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [DataConnection](../dataconnection/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

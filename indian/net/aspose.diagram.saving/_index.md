@@ -1,55 +1,57 @@
 ---
-title: Aspose.Diagram.Saving
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: वकल्पं क बचने के लए कक्षएं शमल हैं
+title: "Aspose.Diagram.Saving"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "सेव विकल्पों के लिए वर्ग शामिल हैं"
 type: docs
-weight: 60
 url: /hi/net/aspose.diagram.saving/
 ---
-विकल्पों को बचाने के लिए कक्षाएं शामिल हैं।
+सेव विकल्पों के लिए क्लासेस शामिल हैं।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [DiagramSaveOptions](./diagramsaveoptions/) | आरेख को Visio (VDX\VSX) प्रारूप में सहेजते समय अतिरिक्त विकल्पों को निर्दिष्ट करने के लिए उपयोग किया जा सकता है। |
-| [HTMLSaveOptions](./htmlsaveoptions/) | आरेख पृष्ठों को HTML. पर रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है |
-| [ImageSaveOptions](./imagesaveoptions/) | छवियों के लिए आरेख पृष्ठों को प्रस्तुत करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है। |
-| [PageEndSavingArgs](./pageendsavingargs/) | पृष्ठ की जानकारी सहेजने की प्रक्रिया समाप्त होती है. |
-| [PageSavingArgs](./pagesavingargs/) | पृष्ठ सहेजने की प्रक्रिया के लिए जानकारी. |
-| [PageSize](./pagesize/) | उत्पन्न छवियों के लिए पृष्ठ आकार के बारे में जानकारी शामिल है। |
-| [PageStartSavingArgs](./pagestartsavingargs/) | पृष्ठ के लिए जानकारी सहेजने की प्रक्रिया शुरू होती है। |
-| [PdfDigitalSignatureDetails](./pdfdigitalsignaturedetails/) | में एक पीडीएफ डिजिटल हस्ताक्षर के लिए विवरण शामिल है। |
-| [PdfEncryptionDetails](./pdfencryptiondetails/) | में पीडीएफ एन्क्रिप्शन के लिए विवरण शामिल है। |
-| [PdfSaveOptions](./pdfsaveoptions/) | आरेख पृष्ठों को PDF में रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है। |
-| [PrintSaveOptions](./printsaveoptions/) | आरेख प्रिंट करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है। |
-| [RenderingSaveOptions](./renderingsaveoptions/) | यह उन वर्गों के लिए एक सार आधार वर्ग है जो उपयोगकर्ता को आरेख को किसी विशेष प्रारूप में सहेजते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है। |
-| [SaveOptions](./saveoptions/) | यह उन वर्गों के लिए एक सार आधार वर्ग है जो उपयोगकर्ता को आरेख को किसी विशेष प्रारूप में सहेजते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है। |
-| [SVGSaveOptions](./svgsaveoptions/) | SVG. में आरेख पृष्ठों को रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है |
-| [SWFSaveOptions](./swfsaveoptions/) | SWF. में आरेख पृष्ठों को प्रस्तुत करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है |
-| [XAMLSaveOptions](./xamlsaveoptions/) | आरेख पृष्ठों को XAML. में रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है |
-| [XPSSaveOptions](./xpssaveoptions/) | आरेख पृष्ठों को XPS. पर रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है |
-## इंटरफेस
+| [DiagramSaveOptions](./diagramsaveoptions/) | Visio (VDX\VSX) फ़ॉर्मेट में डायग्राम सहेजते समय अतिरिक्त विकल्प निर्दिष्ट करने के लिए उपयोग किया जा सकता है। |
+| [DrawioSaveOptions](./drawiosaveoptions/) | drawio फ़ॉर्मेट के लिए सेव विकल्पों का प्रतिनिधित्व करता है। |
+| [HTMLSaveOptions](./htmlsaveoptions/) | डायग्राम पृष्ठों को HTML में रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है। |
+| [ImageSaveOptions](./imagesaveoptions/) | डायग्राम पृष्ठों को छवियों में रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है। |
+| [PageEndSavingArgs](./pageendsavingargs/) | एक पृष्ठ के लिए जानकारी सहेजने की प्रक्रिया समाप्त करती है। |
+| [PageSavingArgs](./pagesavingargs/) | एक पृष्ठ की सहेजने प्रक्रिया की जानकारी। |
+| [PageSize](./pagesize/) | जनरेट की गई छवियों के पृष्ठ आकार के बारे में जानकारी शामिल है। |
+| [PageStartSavingArgs](./pagestartsavingargs/) | एक पृष्ठ के लिए जानकारी सहेजने की प्रक्रिया शुरू करती है। |
+| [PdfBookmarkEntry](./pdfbookmarkentry/) |  |
+| [PdfDigitalSignatureDetails](./pdfdigitalsignaturedetails/) | PDF डिजिटल हस्ताक्षर के विवरण शामिल हैं। |
+| [PdfEncryptionDetails](./pdfencryptiondetails/) | PDF एन्क्रिप्शन के विवरण शामिल हैं। |
+| [PdfSaveOptions](./pdfsaveoptions/) | डायग्राम पृष्ठों को PDF में रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है। |
+| [PrintSaveOptions](./printsaveoptions/) | डायग्राम प्रिंट करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है। |
+| [RenderingSaveOptions](./renderingsaveoptions/) | यह एक सारभूत बेस क्लास है उन क्लासों के लिए जो उपयोगकर्ता को किसी विशिष्ट फ़ॉर्मेट में डायग्राम सहेजते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देती हैं। |
+| [SaveOptions](./saveoptions/) | यह एक सारभूत बेस क्लास है उन क्लासों के लिए जो उपयोगकर्ता को किसी विशिष्ट फ़ॉर्मेट में डायग्राम सहेजते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देती हैं। |
+| [SVGSaveOptions](./svgsaveoptions/) | डायग्राम पृष्ठों को SVG में रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है। |
+| [SWFSaveOptions](./swfsaveoptions/) | डायग्राम पृष्ठों को SWF में रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है। |
+| [TxtSaveOptions](./txtsaveoptions/) | csv/अन्य टेक्स्ट फ़ॉर्मेट के लिए सहेजने विकल्पों का प्रतिनिधित्व करता है। |
+| [XAMLSaveOptions](./xamlsaveoptions/) | डायग्राम पृष्ठों को XAML में रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है। |
+| [XPSSaveOptions](./xpssaveoptions/) | डायग्राम पृष्ठों को XPS में रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है। |
+## इंटरफ़ेस
 
-| इंटरफेस | विवरण |
+| इंटरफ़ेस | विवरण |
 | --- | --- |
-| [IPageSavingCallback](./ipagesavingcallback/) | पृष्ठ सहेजने की प्रक्रिया की प्रगति को नियंत्रित/इंगित करें। |
+| [IPageSavingCallback](./ipagesavingcallback/) | पृष्ठ सहेजने प्रक्रिया की प्रगति को नियंत्रित/संकेत करता है। |
 | [IStreamProvider](./istreamprovider/) | निर्यातित स्ट्रीम प्रदाता का प्रतिनिधित्व करता है। |
-## गणना
+## एन्यूमरेशन
 
-| गणना | विवरण |
+| एन्यूमरेशन | विवरण |
 | --- | --- |
-| [CompositingQuality](./compositingquality/) | कंपोज़िटिंग के दौरान उपयोग करने के लिए गुणवत्ता स्तर निर्दिष्ट करता है। |
-| [ImageColorMode](./imagecolormode/) | दस्तावेज़ पृष्ठों की उत्पन्न छवियों के लिए रंग मोड निर्दिष्ट करता है। |
-| [InterpolationMode](./interpolationmode/) | इंटरपोलेशनमोड एन्यूमरेशन उस एल्गोरिथम को निर्दिष्ट करता है जिसका उपयोग छवियों को स्केल या घुमाए जाने पर किया जाता है। |
-| [PaperSizeFormat](./papersizeformat/) | कागज आकार प्रारूप चयन को बचाने के लिए गणना। |
-| [PdfCompliance](./pdfcompliance/) | आउटपुट फाइल के लिए पीडीएफ अनुपालन स्तर निर्दिष्ट करता है। |
-| [PdfDigitalSignatureHashAlgorithm](./pdfdigitalsignaturehashalgorithm/) | डिजिटल हस्ताक्षर द्वारा उपयोग किए जाने वाले डिजिटल हैश एल्गोरिदम को निर्दिष्ट करता है। |
-| [PdfEncryptionAlgorithm](./pdfencryptionalgorithm/) | पीडीएफ दस्तावेज़ को एन्क्रिप्ट करने के लिए उपयोग करने के लिए एन्क्रिप्शन एल्गोरिदम निर्दिष्ट करता है। |
-| [PdfPermissions](./pdfpermissions/) | पीडीएफ दस्तावेज़ के लिए उपयोगकर्ता अनुमतियों को निर्दिष्ट करता है। |
-| [PdfTextCompression](./pdftextcompression/) | छवियों को छोड़कर पीडीएफ फाइल में सभी सामग्री पर लागू संपीड़न के प्रकार को निर्दिष्ट करता है। |
-| [PixelOffsetMode](./pixeloffsetmode/) | निर्दिष्ट करता है कि रेंडरिंग के दौरान पिक्सेल कैसे ऑफ़सेट होते हैं. |
-| [SmoothingMode](./smoothingmode/) | निर्दिष्ट करता है कि क्या स्मूथिंग (एंटीएलियासिंग) लाइनों और वक्रों और भरे हुए क्षेत्रों के किनारों पर लागू किया जाता है। |
-| [TiffCompression](./tiffcompression/) | निर्दिष्ट करता है कि पृष्ठों को TIFF प्रारूप में सहेजते समय किस प्रकार का कंप्रेशन लागू किया जाए. |
+| [CompositingQuality](./compositingquality/) | संयोजन के दौरान उपयोग किए जाने वाले गुणवत्ता स्तर को निर्दिष्ट करता है। |
+| [ImageColorMode](./imagecolormode/) | दस्तावेज़ पृष्ठों की उत्पन्न छवियों के लिए रंग मोड को निर्दिष्ट करता है। |
+| [InterpolationMode](./interpolationmode/) | InterpolationMode एन्ह्यूमरेशन यह निर्दिष्ट करता है कि छवियों को स्केल या घुमाते समय कौन सा एल्गोरिद्म उपयोग किया जाता है। |
+| [PaperSizeFormat](./papersizeformat/) | पेपर आकार फ़ॉर्मेट चयन को सहेजने के लिए एन्ह्यूमरेशन। |
+| [PdfCompliance](./pdfcompliance/) | आउटपुट फ़ाइल के लिए PDF अनुपालन स्तर को निर्दिष्ट करता है। |
+| [PdfDigitalSignatureHashAlgorithm](./pdfdigitalsignaturehashalgorithm/) | डिजिटल हस्ताक्षर द्वारा उपयोग किए जाने वाले डिजिटल हैश एल्गोरिद्म को निर्दिष्ट करता है। |
+| [PdfEncryptionAlgorithm](./pdfencryptionalgorithm/) | PDF दस्तावेज़ को एन्क्रिप्ट करने के लिए उपयोग किए जाने वाले एन्क्रिप्शन एल्गोरिद्म को निर्दिष्ट करता है। |
+| [PdfPermissions](./pdfpermissions/) | PDF दस्तावेज़ के लिए उपयोगकर्ता अनुमतियों को निर्दिष्ट करता है। |
+| [PdfTextCompression](./pdftextcompression/) | PDF फ़ाइल में सभी सामग्री पर, छवियों को छोड़कर, लागू किए जाने वाले संपीड़न प्रकार को निर्दिष्ट करता है। |
+| [PixelOffsetMode](./pixeloffsetmode/) | रेंडरिंग के दौरान पिक्सेल कैसे ऑफ़सेट होते हैं, यह निर्दिष्ट करता है। |
+| [SmoothingMode](./smoothingmode/) | निर्दिष्ट करता है कि रेखाओं और वक्रों तथा भरे हुए क्षेत्रों के किनारों पर स्मूदिंग (एंटीएलियासिंग) लागू की गई है या नहीं। |
+| [TiffCompression](./tiffcompression/) | TIFF फ़ॉर्मेट में पृष्ठों को सहेजते समय लागू किए जाने वाले संपीड़न प्रकार को निर्दिष्ट करता है। |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,43 +1,42 @@
 ---
-title: TextBlock
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: में वे तत्व शमल हैं ज आकर के टेक्स्ट ब्लक में संरेखण मर्जन और टेक्स्ट के डफ़ल्ट टैब स्टप स्थत क नर्दष्ट करते हैं
+title: "Class TextBlock"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Aspose.Diagram.TextBlock class. उन तत्वों को शामिल करता है जो आकार के टेक्स्ट ब्लॉक में पाठ के संरेखण मार्जिन और डिफ़ॉल्ट टैब स्टॉप स्थितियों को निर्दिष्ट करते हैं।"
 type: docs
-weight: 3990
 url: /hi/net/aspose.diagram/textblock/
 ---
 ## TextBlock class
 
-में वे तत्व शामिल हैं जो आकार के टेक्स्ट ब्लॉक में संरेखण, मार्जिन और टेक्स्ट के डिफ़ॉल्ट टैब स्टॉप स्थिति को निर्दिष्ट करते हैं।
+ऐसे तत्व शामिल करता है जो shape के टेक्स्ट ब्लॉक में टेक्स्ट की अलाइनमेंट, मार्जिन, और डिफ़ॉल्ट टैब स्टॉप स्थितियों को निर्दिष्ट करते हैं।
 
 ```csharp
 public class TextBlock : ICloneable
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BottomMargin](../../aspose.diagram/textblock/bottommargin/) { get; set; } | टेक्स्ट ब्लॉक की निचली सीमा और उसमें शामिल टेक्स्ट की अंतिम पंक्ति के बीच की दूरी निर्धारित करता है। डिफ़ॉल्ट 4 पीटी है। यह मान आरेखण के पैमाने से स्वतंत्र है। यदि आरेखण को छोटा किया जाता है, तो नीचे का मार्जिन समान रहता है. |
-| [DefaultTabStop](../../aspose.diagram/textblock/defaulttabstop/) { get; set; } | टेक्स्ट ब्लॉक में डिफ़ॉल्ट टैब स्टॉप के अंतराल को निर्दिष्ट करता है। |
-| [Del](../../aspose.diagram/textblock/del/) { get; set; } | एक ध्वज इंगित करता है कि तत्व को स्थानीय रूप से हटा दिया गया है या नहीं। 1 का मान इंगित करता है कि तत्व को स्थानीय रूप से हटा दिया गया था। |
-| [LeftMargin](../../aspose.diagram/textblock/leftmargin/) { get; set; } | टेक्स्ट ब्लॉक की बाईं सीमा और उसमें मौजूद टेक्स्ट के बीच की दूरी को निर्दिष्ट करता है। यह मान आरेखण के पैमाने से स्वतंत्र है। यदि आरेखण को स्केल किया जाता है, तो बायां मार्जिन समान रहता है. |
-| [RightMargin](../../aspose.diagram/textblock/rightmargin/) { get; set; } | टेक्स्ट ब्लॉक के दाहिने बॉर्डर और उसमें मौजूद टेक्स्ट के बीच की दूरी को निर्दिष्ट करता है। यह मान आरेखण के पैमाने से स्वतंत्र है। यदि आरेखण को छोटा किया जाता है, तो दायां मार्जिन समान रहता है. |
-| [TextBkgnd](../../aspose.diagram/textblock/textbkgnd/) { get; set; } | आकृति के लिए टेक्स्ट पृष्ठभूमि रंग निर्दिष्ट करता है। |
-| [TextBkgndTrans](../../aspose.diagram/textblock/textbkgndtrans/) { get; set; } | आकृति के टेक्स्ट ब्लॉक की पृष्ठभूमि के रंग के लिए पारदर्शिता स्तर निर्दिष्ट करता है, 0 (पूरी तरह से अपारदर्शी) से 1 (पूरी तरह से पारदर्शी) तक। |
-| [TextDirection](../../aspose.diagram/textblock/textdirection/) { get; set; } | टेक्स्ट ब्लॉक में वर्णों की दिशा निर्दिष्ट करता है. |
-| [TopMargin](../../aspose.diagram/textblock/topmargin/) { get; set; } | टेक्स्ट ब्लॉक की शीर्ष सीमा और उसमें शामिल टेक्स्ट की पहली पंक्ति के बीच की दूरी निर्दिष्ट करता है। |
-| [VerticalAlign](../../aspose.diagram/textblock/verticalalign/) { get; set; } | टेक्स्ट ब्लॉक के भीतर टेक्स्ट के लंबवत संरेखण को निर्दिष्ट करता है। |
+| [BottomMargin](../../aspose.diagram/textblock/bottommargin/) { get; set; } | टेक्स्ट ब्लॉक की निचली सीमा और उसमें मौजूद अंतिम टेक्स्ट पंक्ति के बीच की दूरी निर्धारित करता है। डिफ़ॉल्ट 4 pt है। यह मान ड्राइंग के स्केल से स्वतंत्र है। यदि ड्राइंग को स्केल किया जाता है, तो निचला मार्जिन वही रहता है। |
+| [DefaultTabStop](../../aspose.diagram/textblock/defaulttabstop/) { get; set; } | टेक्स्ट ब्लॉक में डिफ़ॉल्ट टैब स्टॉप्स के अंतराल को निर्दिष्ट करता है। |
+| [Del](../../aspose.diagram/textblock/del/) { get; set; } | एक फ़्लैग जो दर्शाता है कि तत्व स्थानीय रूप से हटाया गया है या नहीं। मान 1 दर्शाता है कि तत्व स्थानीय रूप से हटाया गया था। |
+| [LeftMargin](../../aspose.diagram/textblock/leftmargin/) { get; set; } | टेक्स्ट ब्लॉक की बाएँ सीमा और उसमें मौजूद टेक्स्ट के बीच की दूरी को निर्दिष्ट करता है। यह मान ड्राइंग के स्केल से स्वतंत्र है। यदि ड्राइंग को स्केल किया जाता है, तो बायाँ मार्जिन वही रहता है। |
+| [RightMargin](../../aspose.diagram/textblock/rightmargin/) { get; set; } | टेक्स्ट ब्लॉक की दाएँ सीमा और उसमें मौजूद टेक्स्ट के बीच की दूरी को निर्दिष्ट करता है। यह मान ड्राइंग के स्केल से स्वतंत्र है। यदि ड्राइंग को स्केल किया जाता है, तो दायाँ मार्जिन वही रहता है। |
+| [TextBkgnd](../../aspose.diagram/textblock/textbkgnd/) { get; set; } | एक आकार के लिए टेक्स्ट पृष्ठभूमि रंग को निर्दिष्ट करता है। |
+| [TextBkgndTrans](../../aspose.diagram/textblock/textbkgndtrans/) { get; set; } | एक आकार के टेक्स्ट ब्लॉक की पृष्ठभूमि रंग के लिए पारदर्शिता स्तर को निर्दिष्ट करता है, 0 (पूरी तरह अपारदर्शी) से 1 (पूरी तरह पारदर्शी) तक। |
+| [TextDirection](../../aspose.diagram/textblock/textdirection/) { get; set; } | पाठ ब्लॉक में अक्षरों की दिशा निर्दिष्ट करता है। |
+| [TopMargin](../../aspose.diagram/textblock/topmargin/) { get; set; } | टेक्स्ट ब्लॉक की शीर्ष सीमा और उसमें मौजूद पहली टेक्स्ट पंक्ति के बीच की दूरी को निर्दिष्ट करता है। |
+| [VerticalAlign](../../aspose.diagram/textblock/verticalalign/) { get; set; } | पाठ ब्लॉक के भीतर पाठ की लंबवत संरेखण निर्दिष्ट करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Clone](../../aspose.diagram/textblock/clone/)() | इस उदाहरण की गहरी प्रति बनाता है। |
+| [Clone](../../aspose.diagram/textblock/clone/)() | इस उदाहरण की गहरी प्रतिलिपि बनाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [Aspose.Diagram](../../aspose.diagram/)
-* सभा [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

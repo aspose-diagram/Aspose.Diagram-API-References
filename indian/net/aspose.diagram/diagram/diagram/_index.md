@@ -1,9 +1,8 @@
 ---
-title: Diagram
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: डफ़ल्ट कंस्ट्रक्टर
+title: "Diagram.Diagram"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Diagram कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर।"
 type: docs
-weight: 10
 url: /hi/net/aspose.diagram/diagram/diagram/
 ---
 ## Diagram() {#constructor}
@@ -14,17 +13,17 @@ url: /hi/net/aspose.diagram/diagram/diagram/
 public Diagram()
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Diagram](../)
-* नाम स्थान [Aspose.Diagram](../../diagram/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string) {#constructor_4}
 
-पब्लिक क्लास कंस्ट्रक्टर, फ़ाइल से आरेख लोड करता है।
+पब्लिक क्लास कन्स्ट्रक्टर, फ़ाइल से डायग्राम लोड करता है।
 
 ```csharp
 public Diagram(string filename)
@@ -32,19 +31,19 @@ public Diagram(string filename)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| filename | String | फ़ाइल का नाम। |
+| filename | स्ट्रिंग | फ़ाइल नाम। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Diagram](../)
-* नाम स्थान [Aspose.Diagram](../../diagram/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream) {#constructor_1}
 
-पब्लिक क्लास कंस्ट्रक्टर, आरेख को स्ट्रीम से लोड करता है।
+पब्लिक क्लास कन्स्ट्रक्टर, स्ट्रीम से डायग्राम लोड करता है।
 
 ```csharp
 public Diagram(Stream stream)
@@ -52,19 +51,19 @@ public Diagram(Stream stream)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | डेटा स्ट्रीम। |
+| स्ट्रीम | स्ट्रीम | डेटा स्ट्रीम। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Diagram](../)
-* नाम स्थान [Aspose.Diagram](../../diagram/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadFileFormat) {#constructor_5}
 
-पब्लिक क्लास कंस्ट्रक्टर, पूर्वनिर्धारित प्रारूप का उपयोग करके फ़ाइल से आरेख लोड करता है।
+पब्लिक क्लास कन्स्ट्रक्टर, पूर्वनिर्धारित फ़ॉर्मेट का उपयोग करके फ़ाइल से डायग्राम लोड करता है।
 
 ```csharp
 public Diagram(string filename, LoadFileFormat format)
@@ -72,21 +71,21 @@ public Diagram(string filename, LoadFileFormat format)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| filename | String | फ़ाइल का नाम। |
-| format | LoadFileFormat | फ़ाइल स्वरूप। |
+| filename | स्ट्रिंग | फ़ाइल नाम। |
+| फ़ॉर्मेट | LoadFileFormat | फ़ाइल फ़ॉर्मेट। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* नाम स्थान [Aspose.Diagram](../../diagram/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadFileFormat) {#constructor_2}
 
-पब्लिक क्लास कंस्ट्रक्टर, आरेख को पूर्वनिर्धारित प्रारूप का उपयोग करके स्ट्रीम से लोड करता है।
+पब्लिक क्लास कन्स्ट्रक्टर, पूर्वनिर्धारित फ़ॉर्मेट का उपयोग करके स्ट्रीम से डायग्राम लोड करता है।
 
 ```csharp
 public Diagram(Stream stream, LoadFileFormat format)
@@ -94,21 +93,21 @@ public Diagram(Stream stream, LoadFileFormat format)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | डेटा स्ट्रीम। |
-| format | LoadFileFormat | आंकड़ा[`फ़ाइल प्रारूप लोड करें`](../../loadfileformat/). |
+| स्ट्रीम | स्ट्रीम | डेटा स्ट्रीम। |
+| format | LoadFileFormat | डेटा [`load file format`](../../loadfileformat/). |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* नाम स्थान [Aspose.Diagram](../../diagram/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadOptions) {#constructor_6}
 
-पब्लिक क्लास कंस्ट्रक्टर, पूर्वनिर्धारित लोड फ़ाइल विकल्पों का उपयोग करके फ़ाइल से आरेख लोड करता है।
+पब्लिक क्लास कन्स्ट्रक्टर, पूर्वनिर्धारित लोड फ़ाइल विकल्पों का उपयोग करके फ़ाइल से डायग्राम लोड करता है।
 
 ```csharp
 public Diagram(string filename, LoadOptions options)
@@ -116,21 +115,21 @@ public Diagram(string filename, LoadOptions options)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| filename | String | फ़ाइल का नाम। |
-| options | LoadOptions | आंकड़ा[`लोड विकल्प`](../../loadoptions/). |
+| filename | स्ट्रिंग | फ़ाइल नाम। |
+| options | LoadOptions | डेटा [`load options`](../../loadoptions/). |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* नाम स्थान [Aspose.Diagram](../../diagram/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadOptions) {#constructor_3}
 
-पब्लिक क्लास कंस्ट्रक्टर, आरेख को पूर्वनिर्धारित लोड फ़ाइल विकल्पों का उपयोग करके स्ट्रीम से लोड करता है।
+पब्लिक क्लास कन्स्ट्रक्टर, पूर्वनिर्धारित लोड फ़ाइल विकल्पों का उपयोग करके स्ट्रीम से डायग्राम लोड करता है।
 
 ```csharp
 public Diagram(Stream stream, LoadOptions options)
@@ -138,14 +137,14 @@ public Diagram(Stream stream, LoadOptions options)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| stream | Stream | डेटा स्ट्रीम। |
-| options | LoadOptions | आंकड़ा[`लोड विकल्प`](../../loadoptions/). |
+| स्ट्रीम | स्ट्रीम | डेटा स्ट्रीम। |
+| options | LoadOptions | डेटा [`load options`](../../loadoptions/). |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* नाम स्थान [Aspose.Diagram](../../diagram/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

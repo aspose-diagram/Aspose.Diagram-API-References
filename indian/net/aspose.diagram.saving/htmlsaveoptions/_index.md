@@ -1,14 +1,13 @@
 ---
-title: HTMLSaveOptions
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: आरेख पृष्ठं क HTML. पर रेंडर करते समय अतरक्त वकल्प नर्दष्ट करने क अनुमत देत है
+title: "क्लास HTMLSaveOptions"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Aspose.Diagram.Saving.HTMLSaveOptions क्लास। डायग्राम पेजों को HTML में रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है"
 type: docs
-weight: 3240
 url: /hi/net/aspose.diagram.saving/htmlsaveoptions/
 ---
 ## HTMLSaveOptions class
 
-आरेख पृष्ठों को HTML. पर रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है
+डायग्राम पृष्ठों को HTML में रेंडर करते समय अतिरिक्त विकल्प निर्दिष्ट करने की अनुमति देता है।
 
 ```csharp
 public class HTMLSaveOptions : RenderingSaveOptions
@@ -18,37 +17,38 @@ public class HTMLSaveOptions : RenderingSaveOptions
 
 | नाम | विवरण |
 | --- | --- |
-| [HTMLSaveOptions](htmlsaveoptions/)() | इस वर्ग का एक नया उदाहरण प्रारंभ करता है जिसका उपयोग किसी दस्तावेज़ को सहेजने के लिए किया जा सकता है[`एचटीएमएल`](../../aspose.diagram/savefileformat/) प्रारूप. |
+| [HTMLSaveOptions](htmlsaveoptions/)() | इस क्लास का नया इंस्टेंस इनिशियलाइज़ करता है जिसका उपयोग दस्तावेज़ को [`HTML`](../../aspose.diagram/savefileformat/) फ़ॉर्मेट में सहेजने के लिए किया जा सकता है। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Area](../../aspose.diagram.saving/renderingsaveoptions/area/) { get; set; } | प्राप्त करता है या सेट करता है कि आकृतियों का क्षेत्र सहेजा जाएगा . |
-| virtual [DefaultFont](../../aspose.diagram.saving/saveoptions/defaultfont/) { get; set; } | जब आरेख में वर्ण यूनिकोड होते हैं और सही फ़ॉन्ट मान के साथ सेट नहीं होते हैं या फ़ॉन्ट स्थानीय रूप से स्थापित नहीं होते हैं, वे पीडीएफ, छवि या एक्सपीएस में ब्लॉक के रूप में दिखाई दे सकते हैं। अक्षर. |
-| [EmfRenderSetting](../../aspose.diagram.saving/renderingsaveoptions/emfrendersetting/) { get; set; } | EMF मेटाफ़ाइल रेंडर करने के लिए सेटिंग. |
-| [EnlargePage](../../aspose.diagram.saving/renderingsaveoptions/enlargepage/) { get; set; } | निर्दिष्ट करता है कि क्या पृष्ठ बड़ा करें . |
-| [ExportGuideShapes](../../aspose.diagram.saving/renderingsaveoptions/exportguideshapes/) { get; set; } | परिभाषित करता है कि गाइड आकृतियों को निर्यात करने की आवश्यकता है या नहीं। |
-| [ExportHiddenPage](../../aspose.diagram.saving/htmlsaveoptions/exporthiddenpage/) { get; set; } | परिभाषित करता है कि छिपे हुए पृष्ठ को निर्यात करने की आवश्यकता है या नहीं। |
-| [IsExportComments](../../aspose.diagram.saving/renderingsaveoptions/isexportcomments/) { get; set; } | परिभाषित करता है कि टिप्पणियों को निर्यात करने की आवश्यकता है या नहीं। |
-| [PageCount](../../aspose.diagram.saving/htmlsaveoptions/pagecount/) { get; set; } | HTML में प्रस्तुत करने के लिए पृष्ठों की संख्या प्राप्त या सेट करता है। डिफ़ॉल्ट MaxValue है जिसका अर्थ है कि आरेख के सभी पृष्ठ प्रस्तुत किए जाएंगे। |
-| [PageIndex](../../aspose.diagram.saving/htmlsaveoptions/pageindex/) { get; set; } | प्रस्तुत करने के लिए पहले पृष्ठ की 0-आधारित अनुक्रमणिका प्राप्त या सेट करता है। डिफ़ॉल्ट 0. है |
-| [PageSize](../../aspose.diagram.saving/renderingsaveoptions/pagesize/) { get; set; } | उत्पन्न छवियों के लिए पृष्ठ आकार प्राप्त या सेट करता है। हो सकता है[`PageSize`](../pagesize/) या शून्य. |
-| [Resolution](../../aspose.diagram.saving/htmlsaveoptions/resolution/) { get; set; } | जनरेट किए गए html के लिए डॉट्स प्रति इंच में रिज़ॉल्यूशन प्राप्त या सेट करता है। |
-| [SaveAsSingleFile](../../aspose.diagram.saving/htmlsaveoptions/saveassinglefile/) { get; set; } | इंगित करता है कि क्या HTML को एकल फ़ाइल के रूप में सहेजा गया है. डिफ़ॉल्ट मान गलत है. |
-| [SaveForegroundPagesOnly](../../aspose.diagram.saving/htmlsaveoptions/saveforegroundpagesonly/) { get; set; } | निर्दिष्ट करता है कि सभी पृष्ठ छवि में सहेजे जाएंगे या केवल अग्रभूमि में सहेजे जाएंगे. |
-| override [SaveFormat](../../aspose.diagram.saving/htmlsaveoptions/saveformat/) { get; set; } | उस प्रारूप को निर्दिष्ट करता है जिसमें रेंडर किए गए आरेख पृष्ठ सहेजे जाएंगे यदि यह सहेजें विकल्प ऑब्जेक्ट का उपयोग किया जाता है। हो सकता है[`एचटीएमएल`](../../aspose.diagram/savefileformat/) केवल. |
-| [SaveTitle](../../aspose.diagram.saving/htmlsaveoptions/savetitle/) { get; set; } | परिभाषित करता है कि शीर्षक निर्यात करने की आवश्यकता है या नहीं। |
-| [SaveToolBar](../../aspose.diagram.saving/htmlsaveoptions/savetoolbar/) { get; set; } | निर्दिष्ट करता है कि सहेजा जा रहा टूलबार डिफ़ॉल्ट मान सत्य है. |
-| [Shapes](../../aspose.diagram.saving/renderingsaveoptions/shapes/) { get; set; } | रेंडर करने के लिए आकार प्राप्त या सेट करता है। डिफ़ॉल्ट गणना 0. है |
-| [StreamProvider](../../aspose.diagram.saving/htmlsaveoptions/streamprovider/) { get; set; } | वस्तुओं को निर्यात करने के लिए IStreamProvider प्राप्त या सेट करता है। |
-| [Title](../../aspose.diagram.saving/htmlsaveoptions/title/) { get; set; } | HTML में प्रस्तुत करने के लिए आरेख का शीर्षक प्राप्त या सेट करता है। यदि शीर्षक शून्य आरेख है। दस्तावेज़प्रॉपर्टीज। शीर्षक[`DocumentProperties`](../../aspose.diagram/documentproperties/) शीर्षक के रूप में उपयोग किया जाएगा। |
-| [WarningCallback](../../aspose.diagram.saving/saveoptions/warningcallback/) { get; set; } | चेतावनी कॉलबैक प्राप्त या सेट करता है। |
+| [Area](../../aspose.diagram.saving/renderingsaveoptions/area/) { get; set; } | सेव किए जाने वाले शैप्स के क्षेत्र को प्राप्त करता है या सेट करता है। |
+| [Bookmark](../../aspose.diagram.saving/renderingsaveoptions/bookmark/) { get; set; } |  |
+| virtual [DefaultFont](../../aspose.diagram.saving/saveoptions/defaultfont/) { get; set; } | जब डायग्राम में अक्षर यूनिकोड होते हैं और सही फ़ॉन्ट वैल्यू सेट नहीं की गई होती या फ़ॉन्ट स्थानीय रूप से इंस्टॉल नहीं है, तो वे PDF, इमेज या XPS में ब्लॉक के रूप में दिख सकते हैं। इन अक्षरों को दिखाने के लिए DefaultFont को जैसे MingLiu या MS Gothic सेट करें। |
+| [EmfRenderSetting](../../aspose.diagram.saving/renderingsaveoptions/emfrendersetting/) { get; set; } | Emf मेटा फ़ाइल को रेंडर करने की सेटिंग। |
+| [EnlargePage](../../aspose.diagram.saving/renderingsaveoptions/enlargepage/) { get; set; } | पेज को बढ़ाने की आवश्यकता है या नहीं, निर्दिष्ट करता है। |
+| [ExportGuideShapes](../../aspose.diagram.saving/renderingsaveoptions/exportguideshapes/) { get; set; } | गाइड शैप्स को एक्सपोर्ट करने की आवश्यकता है या नहीं, परिभाषित करता है। |
+| [ExportHiddenPage](../../aspose.diagram.saving/htmlsaveoptions/exporthiddenpage/) { get; set; } | छिपे पेज को एक्सपोर्ट करने की आवश्यकता है या नहीं, परिभाषित करता है। |
+| [IsExportComments](../../aspose.diagram.saving/renderingsaveoptions/isexportcomments/) { get; set; } | टिप्पणियों को एक्सपोर्ट करने की आवश्यकता है या नहीं, परिभाषित करता है। |
+| [PageCount](../../aspose.diagram.saving/htmlsaveoptions/pagecount/) { get; set; } | HTML में रेंडर करने के पेजों की संख्या को प्राप्त करता है या सेट करता है। डिफ़ॉल्ट MaxValue है, जिसका मतलब है कि डायग्राम के सभी पेज रेंडर किए जाएंगे। |
+| [PageIndex](../../aspose.diagram.saving/htmlsaveoptions/pageindex/) { get; set; } | रेंडर करने के लिए पहले पेज का 0-आधारित इंडेक्स प्राप्त करता है या सेट करता है। डिफ़ॉल्ट 0 है। |
+| [PageSize](../../aspose.diagram.saving/renderingsaveoptions/pagesize/) { get; set; } | जेनरेटेड इमेजेज के लिए पेज साइज प्राप्त करता है या सेट करता है। यह [`PageSize`](../pagesize/) या null हो सकता है। |
+| [Resolution](../../aspose.diagram.saving/htmlsaveoptions/resolution/) { get; set; } | जेनरेटेड HTML की रिज़ॉल्यूशन को प्राप्त करता है या सेट करता है, डॉट्स प्रति इंच में। |
+| [SaveAsSingleFile](../../aspose.diagram.saving/htmlsaveoptions/saveassinglefile/) { get; set; } | HTML को सिंगल फ़ाइल के रूप में सहेजने का संकेत देता है। डिफ़ॉल्ट मान false है। |
+| [SaveForegroundPagesOnly](../../aspose.diagram.saving/htmlsaveoptions/saveforegroundpagesonly/) { get; set; } | निर्दिष्ट करता है कि सभी पृष्ठ छवि में सहेजे जाएंगे या केवल अग्रभूमि। |
+| override [SaveFormat](../../aspose.diagram.saving/htmlsaveoptions/saveformat/) { get; set; } | निर्दिष्ट करता है कि यदि इस सहेजने विकल्प वस्तु का उपयोग किया जाता है तो रेंडर किए गए आरेख पृष्ठ किस स्वरूप में सहेजे जाएंगे। केवल [`HTML`](../../aspose.diagram/savefileformat/) हो सकता है। |
+| [SaveTitle](../../aspose.diagram.saving/htmlsaveoptions/savetitle/) { get; set; } | परिभाषित करता है कि शीर्षक को निर्यात करने की आवश्यकता है या नहीं। |
+| [SaveToolBar](../../aspose.diagram.saving/htmlsaveoptions/savetoolbar/) { get; set; } | निर्दिष्ट करता है कि टूलबार सहेजा जाए या नहीं। डिफ़ॉल्ट मान true है। |
+| [Shapes](../../aspose.diagram.saving/renderingsaveoptions/shapes/) { get; set; } | रेंडर करने के लिए आकृतियों को प्राप्त करता है या सेट करता है। डिफ़ॉल्ट गणना 0 है। |
+| [StreamProvider](../../aspose.diagram.saving/htmlsaveoptions/streamprovider/) { get; set; } | ऑब्जेक्ट निर्यात के लिए IStreamProvider को प्राप्त करता है या सेट करता है। |
+| [Title](../../aspose.diagram.saving/htmlsaveoptions/title/) { get; set; } | HTML में रेंडर करने के लिए आरेख का शीर्षक प्राप्त करता है या सेट करता है। यदि Title null है तो Diagram.DocumentProperties.Title [`DocumentProperties`](../../aspose.diagram/documentproperties/) को शीर्षक के रूप में उपयोग किया जाएगा। यदि Diagram.DocumentProperties.Title null या खाली है तो Diagram की फ़ाइलनाम को शीर्षक के रूप में उपयोग किया जाएगा। |
+| [WarningCallback](../../aspose.diagram.saving/saveoptions/warningcallback/) { get; set; } | चेतावनी कॉलबैक को प्राप्त करता है या सेट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [RenderingSaveOptions](../renderingsaveoptions/)
-* नाम स्थान [Aspose.Diagram.Saving](../../aspose.diagram.saving/)
-* सभा [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.Saving](../../aspose.diagram.saving/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

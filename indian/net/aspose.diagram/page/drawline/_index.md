@@ -1,14 +1,13 @@
 ---
-title: DrawLine
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: एक रेख खंचने क प्रक्रय
+title: "Page.DrawLine"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Page मेथड. एक एकल रेखा खींचने की प्रक्रिया"
 type: docs
-weight: 340
 url: /hi/net/aspose.diagram/page/drawline/
 ---
 ## DrawLine(double, double, double, double) {#drawline}
 
-एक रेखा खींचने की प्रक्रिया।
+एकल रेखा ड्रॉ करने की प्रक्रिया।
 
 ```csharp
 public long DrawLine(double beginX, double beginY, double endX, double endY)
@@ -16,26 +15,26 @@ public long DrawLine(double beginX, double beginY, double endX, double endY)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| beginX | Double | पृष्ठ के संबंध में आकृति की स्थिति के प्रारंभ x-निर्देशांक को निर्दिष्ट करता है। |
-| beginY | Double | पृष्ठ के संबंध में आकृति की स्थिति के आरंभ y-निर्देशांक को निर्दिष्ट करता है। |
-| endX | Double | पृष्ठ के संबंध में आकृति की स्थिति के अंत x-निर्देशांक को निर्दिष्ट करता है। |
-| endY | Double | पृष्ठ के संबंध में आकृति की स्थिति के अंतिम y-निर्देशांक को निर्दिष्ट करता है। |
+| beginX | Double | आकार की स्थिति के सापेक्ष पृष्ठ पर प्रारंभिक x-निर्देशांक निर्दिष्ट करता है। |
+| beginY | Double | आकार की स्थिति के सापेक्ष पृष्ठ पर प्रारंभिक y-निर्देशांक निर्दिष्ट करता है। |
+| endX | Double | आकार की स्थिति के सापेक्ष पृष्ठ पर अंतिम x-निर्देशांक निर्दिष्ट करता है। |
+| endY | Double | आकार की स्थिति के सापेक्ष पृष्ठ पर अंतिम y-निर्देशांक निर्दिष्ट करता है। |
 
-### प्रतिलाभ की मात्रा
+### वापसी मान
 
-निर्दिष्ट पृष्ठ पर आकृतियों के संग्रह के भीतर आकृति की विशिष्ट आईडी।
+निर्दिष्ट पृष्ठ पर शैप्स संग्रह में आकार का अद्वितीय आईडी।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Page](../)
-* नाम स्थान [Aspose.Diagram](../../page/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## DrawLine(double, double, double, double, double[]) {#drawline_1}
 
-रेखा खींचने की प्रक्रिया।
+रेखा ड्रॉ करने की प्रक्रिया।
 
 ```csharp
 public long DrawLine(double pinX, double pinY, double width, double height, double[] xyArray)
@@ -43,27 +42,27 @@ public long DrawLine(double pinX, double pinY, double width, double height, doub
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pinX | Double | पृष्ठ के संबंध में आकृति के पिन (घूर्णन का केंद्र) के x-निर्देशांक को निर्दिष्ट करता है। |
-| pinY | Double | पृष्ठ के संबंध में आकृति के पिन (घूर्णन का केंद्र) के y-निर्देशांक को निर्दिष्ट करता है। |
-| width | Double | आकार की चौड़ाई निर्दिष्ट करता है |
-| height | Double | आकार की ऊंचाई निर्दिष्ट करता है |
-| xyArray | Double[] | वैकल्पिक x और y मानों की एक सरणी जो बिंदुओं को नए आकार में परिभाषित करती है |
+| pinX | Double | पृष्ठ के सापेक्ष आकार के पिन (घूर्णन केंद्र) का x-निर्देशांक निर्दिष्ट करता है। |
+| pinY | Double | पृष्ठ के सापेक्ष आकार के पिन (घूर्णन केंद्र) का y-निर्देशांक निर्दिष्ट करता है। |
+| चौड़ाई | Double | आकार की चौड़ाई निर्दिष्ट करता है |
+| ऊँचाई | Double | आकार की ऊँचाई निर्दिष्ट करता है |
+| xyArray | Double[] | एक ऐरे जिसमें वैकल्पिक x और y मान होते हैं जो नए आकार में बिंदुओं को परिभाषित करता है |
 
-### प्रतिलाभ की मात्रा
+### वापसी मान
 
-निर्दिष्ट पृष्ठ पर आकृतियों के संग्रह के भीतर आकृति की विशिष्ट आईडी।
+निर्दिष्ट पृष्ठ पर शैप्स संग्रह में आकार का अद्वितीय आईडी।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Page](../)
-* नाम स्थान [Aspose.Diagram](../../page/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## DrawLine(double, double, double, double, PointF[]) {#drawline_2}
 
-रेखा खींचने की प्रक्रिया।
+रेखा ड्रॉ करने की प्रक्रिया।
 
 ```csharp
 public long DrawLine(double pinX, double pinY, double width, double height, PointF[] points)
@@ -71,20 +70,20 @@ public long DrawLine(double pinX, double pinY, double width, double height, Poin
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pinX | Double | पृष्ठ के संबंध में आकृति के पिन (घूर्णन का केंद्र) के x-निर्देशांक को निर्दिष्ट करता है। |
-| pinY | Double | पृष्ठ के संबंध में आकृति के पिन (घूर्णन का केंद्र) के y-निर्देशांक को निर्दिष्ट करता है। |
-| width | Double | आकार की चौड़ाई निर्दिष्ट करता है |
-| height | Double | आकार की ऊंचाई निर्दिष्ट करता है |
-| points | PointF[] | रेखा के बिंदुओं को निर्दिष्ट करता है |
+| pinX | Double | पृष्ठ के सापेक्ष आकार के पिन (घूर्णन केंद्र) का x-निर्देशांक निर्दिष्ट करता है। |
+| pinY | Double | पृष्ठ के सापेक्ष आकार के पिन (घूर्णन केंद्र) का y-निर्देशांक निर्दिष्ट करता है। |
+| चौड़ाई | Double | आकार की चौड़ाई निर्दिष्ट करता है |
+| ऊँचाई | Double | आकार की ऊँचाई निर्दिष्ट करता है |
+| बिंदु | PointF[] | रेखा के बिंदुओं को निर्दिष्ट करता है |
 
-### प्रतिलाभ की मात्रा
+### वापसी मान
 
-निर्दिष्ट पृष्ठ पर आकृतियों के संग्रह के भीतर आकृति की विशिष्ट आईडी।
+निर्दिष्ट पृष्ठ पर शैप्स संग्रह में आकार का अद्वितीय आईडी।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Page](../)
-* नाम स्थान [Aspose.Diagram](../../page/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
