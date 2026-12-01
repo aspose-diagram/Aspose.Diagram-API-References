@@ -1,9 +1,8 @@
 ---
-title: DataColumnCollection
-second_title: Aspose.Diagram for .NET API Reference
-description: Συλλογή DataColumn.
+title: "Κλάση DataColumnCollection"
+second_title: "Aspose.Diagram for .NET Αναφορά API"
+description: "Κλάση Aspose.Diagram.DataColumnCollection. Συλλογή DataColumn"
 type: docs
-weight: 1110
 url: /el/net/aspose.diagram/datacolumncollection/
 ---
 ## DataColumnCollection class
@@ -11,32 +10,57 @@ url: /el/net/aspose.diagram/datacolumncollection/
 Συλλογή DataColumn.
 
 ```csharp
-public class DataColumnCollection : Collection
+public class DataColumnCollection : Collection<DataColumn>
 ```
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Λαμβάνει τον αριθμό των στοιχείων που πραγματικά περιέχονται στη συλλογή. |
-| [Item](../../aspose.diagram/datacolumncollection/item/) { get; } | Παίρνει το στοιχείο στο καθορισμένο ευρετήριο. |
-| [SortAsc](../../aspose.diagram/datacolumncollection/sortasc/) { get; set; } | Αν θα ταξινομηθεί η στήλη SortColumn με αύξουσα (1) ή φθίνουσα (0) σειρά. |
-| [SortColumn](../../aspose.diagram/datacolumncollection/sortcolumn/) { get; set; } | Η στήλη στην οποία θα ταξινομηθούν τα δεδομένα. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
+| [SortAsc](../../aspose.diagram/datacolumncollection/sortasc/) { get; set; } | Καθορίζει αν θα ταξινομηθεί η στήλη SortColumn σε αύξουσα (1) ή φθίνουσα (0) σειρά. |
+| [SortColumn](../../aspose.diagram/datacolumncollection/sortcolumn/) { get; set; } | Η στήλη με την οποία θα ταξινομηθούν τα δεδομένα. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Add](../../aspose.diagram/datacolumncollection/add/)(DataColumn) | Προσθέστε τη στήλη δεδομένων στη συλλογή. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Αφαιρεί όλα τα στοιχεία από τη συλλογή. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Υποστηρίζει μια απλή επανάληψη σε μια μη γενική συλλογή. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Υπάρχει στοιχείο στη συλλογή. |
-| [Remove](../../aspose.diagram/datacolumncollection/remove/)(DataColumn) | Αφαιρέστε τη στήλη δεδομένων από τη συλλογή. |
+| [Add](../../aspose.diagram/datacolumncollection/add/)(DataColumn) | Προσθέστε το dataColumn στη συλλογή. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataColumn) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataColumn, IComparer&lt;DataColumn&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, DataColumn, IComparer&lt;DataColumn&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(DataColumn) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataColumn[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataColumn[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, DataColumn[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;DataColumn&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;DataColumn&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;DataColumn&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;DataColumn&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;DataColumn&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;DataColumn&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;DataColumn&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;DataColumn&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;DataColumn&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;DataColumn&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataColumn) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataColumn, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataColumn, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataColumn) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataColumn, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataColumn, int, int) |  |
+| [Remove](../../aspose.diagram/datacolumncollection/remove/)(DataColumn) | Αφαιρέστε το dataColumn από τη συλλογή. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
 ### Δείτε επίσης
 
-* class [Collection](../collection/)
-* χώρος ονομάτων [Aspose.Diagram](../../aspose.diagram/)
-* συνέλευση [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [DataColumn](../datacolumn/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

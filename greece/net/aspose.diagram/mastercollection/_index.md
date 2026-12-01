@@ -1,46 +1,70 @@
 ---
-title: MasterCollection
-second_title: Aspose.Diagram for .NET API Reference
-description: Κύρια συλλογή.
+title: "Κλάση MasterCollection"
+second_title: "Aspose.Diagram for .NET Αναφορά API"
+description: "Κλάση Aspose.Diagram.MasterCollection. Συλλογή Master"
 type: docs
-weight: 2290
 url: /el/net/aspose.diagram/mastercollection/
 ---
 ## MasterCollection class
 
-Κύρια συλλογή.
+Συλλογή Master.
 
 ```csharp
-public class MasterCollection : Collection
+public class MasterCollection : Collection<Master>
 ```
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Λαμβάνει τον αριθμό των στοιχείων που πραγματικά περιέχονται στη συλλογή. |
-| [Item](../../aspose.diagram/mastercollection/item/) { get; } | Παίρνει το στοιχείο στο καθορισμένο ευρετήριο. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
 | [MasterShortcuts](../../aspose.diagram/mastercollection/mastershortcuts/) { get; } | Συλλογή MasterShortcut. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [Add](../../aspose.diagram/mastercollection/add/)(Master) | Προσθέστε το αντικείμενο Master στη συλλογή. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Αφαιρεί όλα τα στοιχεία από τη συλλογή. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Υποστηρίζει μια απλή επανάληψη σε μια μη γενική συλλογή. |
-| [GetMaster](../../aspose.diagram/mastercollection/getmaster/)(int) | Παίρνει το στοιχείο στο καθορισμένο αναγνωριστικό. |
-| [GetMasterByName](../../aspose.diagram/mastercollection/getmasterbyname/)(string) | Λάβετε κύριο με το όνομα. |
-| [GetMaxRelID](../../aspose.diagram/mastercollection/getmaxrelid/)() | λάβετε το μέγιστο rel id στη συλλογή. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Υπάρχει στοιχείο στη συλλογή. |
-| [IsExist](../../aspose.diagram/mastercollection/isexist/#isexist_1)(string) | Υπάρχει master στη συλλογή. |
-| [IsExistRelId](../../aspose.diagram/mastercollection/isexistrelid/)(string) | Υπάρχει το master rel id στη συλλογή. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Master) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Master, IComparer&lt;Master&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, Master, IComparer&lt;Master&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(Master) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Master[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Master[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, Master[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;Master&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;Master&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;Master&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;Master&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;Master&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;Master&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;Master&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;Master&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;Master&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;Master&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [GetMaster](../../aspose.diagram/mastercollection/getmaster/)(int) | Λαμβάνει το στοιχείο με το καθορισμένο ID. |
+| [GetMasterByName](../../aspose.diagram/mastercollection/getmasterbyname/)(string) | Αποκτήστε το master με όνομα. |
+| [GetMaxRelID](../../aspose.diagram/mastercollection/getmaxrelid/)() | Λάβετε το μέγιστο rel id στη συλλογή. |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Master) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Master, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Master, int, int) |  |
+| [IsExist](../../aspose.diagram/mastercollection/isexist/)(string) | Υπάρχει master στη συλλογή. |
+| [IsExistRelId](../../aspose.diagram/mastercollection/isexistrelid/)(string) | Υπάρχει master rel id στη συλλογή. |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Master) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Master, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Master, int, int) |  |
 | [Remove](../../aspose.diagram/mastercollection/remove/)(Master) | Αφαιρέστε το αντικείμενο Master από τη συλλογή. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
 ### Δείτε επίσης
 
-* class [Collection](../collection/)
-* χώρος ονομάτων [Aspose.Diagram](../../aspose.diagram/)
-* συνέλευση [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [Master](../master/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,56 +1,55 @@
 ---
-title: ShapePlaceStyleValue
-second_title: Aspose.Diagram for .NET API Reference
-description: Καθορίζει το στυλ τοποθέτησης για παιδιά.
+title: "Enum ShapePlaceStyleValue"
+second_title: "Aspose.Diagram for .NET Αναφορά API"
+description: "Aspose.Diagram.ShapePlaceStyleValue enum. Καθορίζει το στυλ τοποθέτησης για τα παιδιά"
 type: docs
-weight: 3640
 url: /el/net/aspose.diagram/shapeplacestylevalue/
 ---
 ## ShapePlaceStyleValue enumeration
 
-Καθορίζει το στυλ τοποθέτησης για παιδιά.
+Καθορίζει το στυλ τοποθέτησης για τα παιδιά.
 
 ```csharp
 public enum ShapePlaceStyleValue
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| PlaceDefault | `0` | Θέση προεπιλογής. |
-| PlaceTopToBottom | `1` | Τοποθετήστε από πάνω προς τα κάτω. |
-| PlaceToRight | `2` | Θέση προς τα δεξιά. |
-| PlaceRadial | `3` | Θέση ακτινωτή. |
-| PlaceBottomToTop | `4` | Τοποθετήστε από κάτω προς τα πάνω. |
-| PlaceRightToLeft | `5` | Τοποθετήστε από δεξιά προς τα αριστερά. |
-| PlaceCircular | `6` | Τοποθετήστε κυκλικό. |
-| PlaceCompactDownRight | `7` | Τοποθετήστε το compact κάτω δεξιά. |
-| PlaceCompactRightDown | `8` | Τοποθετήστε το compact ακριβώς κάτω. |
-| PlaceCompactRightUp | `9` | Τοποθετήστε συμπαγή ακριβώς επάνω. |
-| PlaceCompactUpRight | `10` | Τοποθετήστε το compact επάνω δεξιά. |
-| PlaceCompactUpLeft | `11` | Τοποθετήστε συμπαγή επάνω αριστερά. |
-| PlaceCompactLeftUp | `12` | Τοποθετήστε το συμπαγές αριστερά επάνω. |
-| PlaceCompactLeftDown | `13` | Τοποθετήστε το compact αριστερά κάτω. |
-| PlaceCompactDownLeft | `14` | Τοποθετήστε το compact κάτω αριστερά. |
-| PlaceParentDefault | `15` | Τοποθετήστε την προεπιλογή γονέα. |
-| PlaceHierarchyTopToBottomLeft | `16` | Τοποθέτηση ιεραρχίας από πάνω προς τα κάτω αριστερά. |
-| PlaceHierarchyTopToBottomCenter | `17` | Τοποθέτηση ιεραρχίας από πάνω προς τα κάτω στο κέντρο. |
-| PlaceHierarchyTopToBottomRight | `18` | Τοποθέτηση ιεραρχίας από πάνω προς τα κάτω δεξιά. |
-| PlaceHierarchyBottomToLeft | `19` | Τοποθετήστε την ιεραρχία κάτω προς τα αριστερά. |
-| PlaceHierarchyBottomToCenter | `20` | Τοποθετήστε την ιεραρχία από κάτω προς το κέντρο. |
-| PlaceHierarchyBottomToRight | `21` | Τοποθετήστε την ιεραρχία από κάτω προς τα δεξιά. |
-| PlaceHierarchyLeftToRightTop | `22` | Ιεραρχία μέρους από αριστερά προς τα δεξιά επάνω. |
-| PlaceHierarchyLeftToRightMiddle | `23` | Ιεραρχία μέρους από αριστερά προς τα δεξιά στη μέση. |
-| PlaceHierarchyLeftToRightBottom | `24` | ιεραρχία θέσεων από αριστερά προς τα δεξιά κάτω. |
-| PlaceHierarchyRightToLeftTop | `25` | Ιεραρχία μέρους από δεξιά προς τα αριστερά επάνω. |
-| PlaceHierarchyRightToLeftMiddle | `26` | Ιεραρχία μέρους από δεξιά προς τα αριστερά επάνω. |
-| PlaceHierarchyRightToLeftBottom | `27` | Τοποθέτηση ιεραρχίας από δεξιά προς τα αριστερά κάτω. |
-| Undefined | `28` | Undefined. |
+| PlaceDefault | `0` | Τοποθέτηση προεπιλογής. |
+| PlaceTopToBottom | `1` | Τοποθέτηση από πάνω προς τα κάτω. |
+| PlaceToRight | `2` | Τοποθέτηση προς τα δεξιά. |
+| PlaceRadial | `3` | Τοποθέτηση ακτινικά. |
+| PlaceBottomToTop | `4` | Τοποθέτηση από κάτω προς τα πάνω. |
+| PlaceRightToLeft | `5` | Τοποθέτηση από δεξιά προς τα αριστερά. |
+| PlaceCircular | `6` | Τοποθέτηση κυκλικά. |
+| PlaceCompactDownRight | `7` | Τοποθέτηση συμπαγής κάτω δεξιά. |
+| PlaceCompactRightDown | `8` | Τοποθέτηση συμπαγής δεξιά κάτω. |
+| PlaceCompactRightUp | `9` | Τοποθετήστε compact δεξιά πάνω. |
+| PlaceCompactUpRight | `10` | Τοποθετήστε compact πάνω δεξιά. |
+| PlaceCompactUpLeft | `11` | Τοποθετήστε compact πάνω αριστερά. |
+| PlaceCompactLeftUp | `12` | Τοποθετήστε compact αριστερά πάνω. |
+| PlaceCompactLeftDown | `13` | Τοποθετήστε compact αριστερά κάτω. |
+| PlaceCompactDownLeft | `14` | Τοποθετήστε compact κάτω αριστερά. |
+| PlaceParentDefault | `15` | Τοποθετήστε γονική προεπιλογή. |
+| PlaceHierarchyTopToBottomLeft | `16` | Τοποθετήστε ιεραρχία από πάνω προς κάτω αριστερά. |
+| PlaceHierarchyTopToBottomCenter | `17` | Τοποθετήστε ιεραρχία από πάνω προς κάτω κέντρο. |
+| PlaceHierarchyTopToBottomRight | `18` | Τοποθετήστε ιεραρχία από πάνω προς κάτω δεξιά. |
+| PlaceHierarchyBottomToLeft | `19` | Τοποθετήστε ιεραρχία από κάτω προς αριστερά. |
+| PlaceHierarchyBottomToCenter | `20` | Τοποθετήστε ιεραρχία από κάτω προς κέντρο. |
+| PlaceHierarchyBottomToRight | `21` | Τοποθετήστε ιεραρχία από κάτω προς δεξιά. |
+| PlaceHierarchyLeftToRightTop | `22` | Τοποθετήστε ιεραρχία από αριστερά προς δεξιά πάνω. |
+| PlaceHierarchyLeftToRightMiddle | `23` | Τοποθετήστε ιεραρχία από αριστερά προς δεξιά μεσαία. |
+| PlaceHierarchyLeftToRightBottom | `24` | τοποθετήστε ιεραρχία από αριστερά προς δεξιά κάτω. |
+| PlaceHierarchyRightToLeftTop | `25` | Τοποθετήστε ιεραρχία από δεξιά προς αριστερά πάνω. |
+| PlaceHierarchyRightToLeftMiddle | `26` | Τοποθετήστε ιεραρχία από δεξιά προς αριστερά πάνω. |
+| PlaceHierarchyRightToLeftBottom | `27` | Τοποθετήστε ιεραρχία από δεξιά προς αριστερά κάτω. |
+| Undefined | `28` | Απροσδιόριστο. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Diagram](../../aspose.diagram/)
-* συνέλευση [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,14 +1,13 @@
 ---
-title: ConnectShapesViaConnector
-second_title: Aspose.Diagram for .NET API Reference
-description: Συνδέστε σχήματα μέσω σύνδεσης.
+title: "Page.ConnectShapesViaConnector"
+second_title: "Aspose.Diagram for .NET Αναφορά API"
+description: "Μέθοδος Page. Σύνδεση σχημάτων μέσω σύνδεσμου"
 type: docs
-weight: 280
 url: /el/net/aspose.diagram/page/connectshapesviaconnector/
 ---
 ## ConnectShapesViaConnector(Shape, ConnectionPointPlace, Shape, ConnectionPointPlace, Shape) {#connectshapesviaconnector}
 
-Συνδέστε σχήματα μέσω σύνδεσης.
+Συνδέει σχήματα μέσω σύνδεσμου.
 
 ```csharp
 public void ConnectShapesViaConnector(Shape shapeFrom, ConnectionPointPlace placeFrom, 
@@ -17,25 +16,25 @@ public void ConnectShapesViaConnector(Shape shapeFrom, ConnectionPointPlace plac
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| shapeFrom | Shape | Το σχήμα όπου ξεκινά ο σύνδεσμος[`Shape`](../../shape/). |
-| placeFrom | ConnectionPointPlace | Η θέση στο πρώτο σχήμα όπου θα συνδεθεί ο σύνδεσμος[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| shapeTo | Shape | Το σχήμα όπου τελειώνει ο σύνδεσμος[`Shape`](../../shape/). |
-| placeTo | ConnectionPointPlace | Η θέση στο δεύτερο σχήμα όπου θα συνδεθεί ο σύνδεσμος[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| connector | Shape | Το σχήμα με συνδετήρα τύπου Dynamic[`Shape`](../../shape/). |
+| shapeFrom | Shape | Το σχήμα όπου ξεκινά ο σύνδεσμος [`Shape`](../../shape/). |
+| placeFrom | ConnectionPointPlace | Η θέση στο πρώτο σχήμα όπου θα συνδεθεί ο σύνδεσμος [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| shapeTo | Shape | Το σχήμα όπου τελειώνει ο σύνδεσμος [`Shape`](../../shape/). |
+| placeTo | ConnectionPointPlace | Η θέση στο δεύτερο σχήμα όπου θα συνδεθεί ο σύνδεσμος [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| connector | Shape | Το σχήμα με τύπο Dynamic connector [`Shape`](../../shape/). |
 
 ### Δείτε επίσης
 
 * class [Shape](../../shape/)
 * enum [ConnectionPointPlace](../../../aspose.diagram.manipulation/connectionpointplace/)
 * class [Page](../)
-* χώρος ονομάτων [Aspose.Diagram](../../page/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## ConnectShapesViaConnector(long, ConnectionPointPlace, long, ConnectionPointPlace, long) {#connectshapesviaconnector_1}
 
-Συνδέστε σχήματα μέσω σύνδεσης.
+Συνδέει σχήματα μέσω σύνδεσμου.
 
 ```csharp
 public void ConnectShapesViaConnector(long shapeFromId, ConnectionPointPlace placeFrom, 
@@ -44,24 +43,24 @@ public void ConnectShapesViaConnector(long shapeFromId, ConnectionPointPlace pla
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| shapeFromId | Int64 | Το αναγνωριστικό του σχήματος από το οποίο ξεκινά ο σύνδεσμος[`Shape`](../../shape/). |
-| placeFrom | ConnectionPointPlace | Η θέση στο πρώτο σχήμα όπου θα συνδεθεί ο σύνδεσμος[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| shapeToId | Int64 | Το αναγνωριστικό του σχήματος όπου τελειώνει ο σύνδεσμος[`Shape`](../../shape/). |
-| placeTo | ConnectionPointPlace | Η θέση στο δεύτερο σχήμα όπου θα συνδεθεί ο σύνδεσμος[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| connectorId | Int64 | Το αναγνωριστικό σχήματος με σύνδεσμο τύπου Dynamic[`Shape`](../../shape/). |
+| shapeFromId | Int64 | Το ID του σχήματος όπου ξεκινά ο σύνδεσμος [`Shape`](../../shape/). |
+| placeFrom | ConnectionPointPlace | Η θέση στο πρώτο σχήμα όπου θα συνδεθεί ο σύνδεσμος [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| shapeToId | Int64 | Το ID του σχήματος όπου λήγει ο σύνδεσμος [`Shape`](../../shape/). |
+| placeTo | ConnectionPointPlace | Η θέση στο δεύτερο σχήμα όπου θα συνδεθεί ο σύνδεσμος [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| connectorId | Int64 | Το ID του σχήματος με τύπο Δυναμικός σύνδεσμος [`Shape`](../../shape/). |
 
 ### Δείτε επίσης
 
 * enum [ConnectionPointPlace](../../../aspose.diagram.manipulation/connectionpointplace/)
 * class [Page](../)
-* χώρος ονομάτων [Aspose.Diagram](../../page/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## ConnectShapesViaConnector(long, string, long, string, long) {#connectshapesviaconnector_2}
 
-Συνδέστε σχήματα μέσω σύνδεσης.
+Συνδέει σχήματα μέσω σύνδεσμου.
 
 ```csharp
 public void ConnectShapesViaConnector(long shapeFromId, string fromConnectionName, long shapeToId, 
@@ -70,16 +69,16 @@ public void ConnectShapesViaConnector(long shapeFromId, string fromConnectionNam
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| shapeFromId | Int64 | Το αναγνωριστικό του σχήματος από το οποίο ξεκινά ο σύνδεσμος[`Shape`](../../shape/). |
-| fromConnectionName | String | Το όνομα της σύνδεσης στο πρώτο σχήμα όπου θα συνδεθεί ο σύνδεσμος. |
-| shapeToId | Int64 | Το αναγνωριστικό του σχήματος όπου τελειώνει ο σύνδεσμος[`Shape`](../../shape/). |
+| shapeFromId | Int64 | Το ID του σχήματος όπου ξεκινά ο σύνδεσμος [`Shape`](../../shape/). |
+| fromConnectionName | String | Το όνομα σύνδεσης στο πρώτο σχήμα όπου θα συνδεθεί ο σύνδεσμος. |
+| shapeToId | Int64 | Το ID του σχήματος όπου λήγει ο σύνδεσμος [`Shape`](../../shape/). |
 | toConnectionName | String | Το όνομα σύνδεσης στο δεύτερο σχήμα όπου θα συνδεθεί ο σύνδεσμος. |
-| connectorId | Int64 | Το αναγνωριστικό σχήματος με σύνδεσμο τύπου Dynamic[`Shape`](../../shape/). |
+| connectorId | Int64 | Το ID του σχήματος με τύπο Δυναμικός σύνδεσμος [`Shape`](../../shape/). |
 
 ### Δείτε επίσης
 
 * class [Page](../)
-* χώρος ονομάτων [Aspose.Diagram](../../page/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
