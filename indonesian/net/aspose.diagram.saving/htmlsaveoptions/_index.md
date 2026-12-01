@@ -1,14 +1,13 @@
 ---
-title: HTMLSaveOptions
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Memungkinkan untuk menentukan opsi tambahan saat merender halaman diagram ke HTML.
+title: "Kelas HTMLSaveOptions"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Aspose.Diagram.Saving.HTMLSaveOptions kelas. Memungkinkan untuk menentukan opsi tambahan saat merender halaman diagram ke HTML"
 type: docs
-weight: 3240
 url: /id/net/aspose.diagram.saving/htmlsaveoptions/
 ---
 ## HTMLSaveOptions class
 
-Memungkinkan untuk menentukan opsi tambahan saat merender halaman diagram ke HTML.
+Memungkinkan menentukan opsi tambahan saat merender halaman diagram ke HTML.
 
 ```csharp
 public class HTMLSaveOptions : RenderingSaveOptions
@@ -16,39 +15,40 @@ public class HTMLSaveOptions : RenderingSaveOptions
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [HTMLSaveOptions](htmlsaveoptions/)() | Menginisialisasi instance baru dari kelas ini yang dapat digunakan untuk menyimpan dokumen di[`HTML`](../../aspose.diagram/savefileformat/) format. |
+| [HTMLSaveOptions](htmlsaveoptions/)() | Menginisialisasi instance baru dari kelas ini yang dapat digunakan untuk menyimpan dokumen dalam format [`HTML`](../../aspose.diagram/savefileformat/). |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Area](../../aspose.diagram.saving/renderingsaveoptions/area/) { get; set; } | Mendapat atau mengatur luas bentuk yang akan disimpan . |
-| virtual [DefaultFont](../../aspose.diagram.saving/saveoptions/defaultfont/) { get; set; } | Ketika karakter dalam diagram adalah unicode dan tidak diatur dengan nilai font yang benar atau font tidak diinstal secara lokal, mereka mungkin muncul sebagai blok di pdf, gambar atau XPS. Atur DefaultFont seperti MingLiu atau MS Gothic untuk menampilkannya karakter. |
+| [Area](../../aspose.diagram.saving/renderingsaveoptions/area/) { get; set; } | Mendapatkan atau mengatur area bentuk yang akan disimpan. |
+| [Bookmark](../../aspose.diagram.saving/renderingsaveoptions/bookmark/) { get; set; } |  |
+| virtual [DefaultFont](../../aspose.diagram.saving/saveoptions/defaultfont/) { get; set; } | Ketika karakter dalam diagram adalah unicode dan tidak diatur dengan nilai font yang benar atau font tidak terpasang secara lokal, mereka dapat muncul sebagai blok di pdf, gambar, atau XPS. Atur DefaultFont seperti MingLiu atau MS Gothic untuk menampilkan karakter tersebut. |
 | [EmfRenderSetting](../../aspose.diagram.saving/renderingsaveoptions/emfrendersetting/) { get; set; } | Pengaturan untuk merender metafile Emf. |
-| [EnlargePage](../../aspose.diagram.saving/renderingsaveoptions/enlargepage/) { get; set; } | Menentukan apakah memperbesar halaman . |
+| [EnlargePage](../../aspose.diagram.saving/renderingsaveoptions/enlargepage/) { get; set; } | Menentukan apakah memperbesar halaman. |
 | [ExportGuideShapes](../../aspose.diagram.saving/renderingsaveoptions/exportguideshapes/) { get; set; } | Menentukan apakah perlu mengekspor bentuk panduan atau tidak. |
-| [ExportHiddenPage](../../aspose.diagram.saving/htmlsaveoptions/exporthiddenpage/) { get; set; } | Mendefinisikan apakah perlu mengekspor halaman tersembunyi atau tidak. |
-| [IsExportComments](../../aspose.diagram.saving/renderingsaveoptions/isexportcomments/) { get; set; } | Mendefinisikan apakah perlu mengekspor komentar atau tidak. |
-| [PageCount](../../aspose.diagram.saving/htmlsaveoptions/pagecount/) { get; set; } | Mendapat atau menetapkan jumlah halaman yang akan dirender dalam HTML. Defaultnya adalah MaxValue yang berarti semua halaman diagram akan dirender. |
-| [PageIndex](../../aspose.diagram.saving/htmlsaveoptions/pageindex/) { get; set; } | Mendapat atau menyetel indeks berbasis 0 dari halaman pertama yang akan dirender. Standarnya adalah 0. |
-| [PageSize](../../aspose.diagram.saving/renderingsaveoptions/pagesize/) { get; set; } | Mendapat atau mengatur ukuran halaman untuk gambar yang dihasilkan. Bisa jadi[`PageSize`](../pagesize/) atau null. |
-| [Resolution](../../aspose.diagram.saving/htmlsaveoptions/resolution/) { get; set; } | Mendapat atau menyetel resolusi untuk html yang dihasilkan, dalam titik per inci. |
-| [SaveAsSingleFile](../../aspose.diagram.saving/htmlsaveoptions/saveassinglefile/) { get; set; } | Menunjukkan apakah menyimpan html sebagai file tunggal. Nilai defaultnya salah. |
+| [ExportHiddenPage](../../aspose.diagram.saving/htmlsaveoptions/exporthiddenpage/) { get; set; } | Menentukan apakah perlu mengekspor halaman tersembunyi atau tidak. |
+| [IsExportComments](../../aspose.diagram.saving/renderingsaveoptions/isexportcomments/) { get; set; } | Menentukan apakah perlu mengekspor komentar. |
+| [PageCount](../../aspose.diagram.saving/htmlsaveoptions/pagecount/) { get; set; } | Mendapatkan atau mengatur jumlah halaman yang akan dirender dalam HTML. Nilai default adalah MaxValue yang berarti semua halaman diagram akan dirender. |
+| [PageIndex](../../aspose.diagram.saving/htmlsaveoptions/pageindex/) { get; set; } | Mendapatkan atau mengatur indeks berbasis 0 dari halaman pertama yang akan dirender. Nilai default adalah 0. |
+| [PageSize](../../aspose.diagram.saving/renderingsaveoptions/pagesize/) { get; set; } | Mendapatkan atau mengatur ukuran halaman untuk gambar yang dihasilkan. Dapat berupa [`PageSize`](../pagesize/) atau null. |
+| [Resolution](../../aspose.diagram.saving/htmlsaveoptions/resolution/) { get; set; } | Mendapatkan atau mengatur resolusi untuk html yang dihasilkan, dalam dot per inci. |
+| [SaveAsSingleFile](../../aspose.diagram.saving/htmlsaveoptions/saveassinglefile/) { get; set; } | Menunjukkan apakah menyimpan html sebagai satu file. Nilai default adalah false. |
 | [SaveForegroundPagesOnly](../../aspose.diagram.saving/htmlsaveoptions/saveforegroundpagesonly/) { get; set; } | Menentukan apakah semua halaman akan disimpan dalam gambar atau hanya latar depan. |
-| override [SaveFormat](../../aspose.diagram.saving/htmlsaveoptions/saveformat/) { get; set; } | Menentukan format di mana halaman diagram yang dirender akan disimpan jika objek opsi penyimpanan ini digunakan. Bisa jadi[`HTML`](../../aspose.diagram/savefileformat/) hanya. |
-| [SaveTitle](../../aspose.diagram.saving/htmlsaveoptions/savetitle/) { get; set; } | Mendefinisikan apakah perlu mengekspor judul atau tidak. |
-| [SaveToolBar](../../aspose.diagram.saving/htmlsaveoptions/savetoolbar/) { get; set; } | Menentukan apakah menyimpan toolbar Nilai default adalah true. |
-| [Shapes](../../aspose.diagram.saving/renderingsaveoptions/shapes/) { get; set; } | Mendapat atau mengatur bentuk untuk dirender. Hitungan default adalah 0. |
-| [StreamProvider](../../aspose.diagram.saving/htmlsaveoptions/streamprovider/) { get; set; } | Mendapat atau menyetel IStreamProvider untuk mengekspor objek. |
-| [Title](../../aspose.diagram.saving/htmlsaveoptions/title/) { get; set; } | Mendapat atau menetapkan judul diagram untuk dirender dalam HTML. Jika Judul adalah Diagram.DocumentProperties.Title null[`DocumentProperties`](../../aspose.diagram/documentproperties/) akan digunakan sebagai Title. Jika Diagram.DocumentProperties.Title adalah null atau kosong maka nama file Diagram akan digunakan sebagai Title. |
-| [WarningCallback](../../aspose.diagram.saving/saveoptions/warningcallback/) { get; set; } | Mendapat atau menyetel callback peringatan. |
+| override [SaveFormat](../../aspose.diagram.saving/htmlsaveoptions/saveformat/) { get; set; } | Menentukan format di mana halaman diagram yang dirender akan disimpan jika objek opsi penyimpanan ini digunakan. Hanya dapat berupa [`HTML`](../../aspose.diagram/savefileformat/). |
+| [SaveTitle](../../aspose.diagram.saving/htmlsaveoptions/savetitle/) { get; set; } | Menentukan apakah perlu mengekspor judul atau tidak. |
+| [SaveToolBar](../../aspose.diagram.saving/htmlsaveoptions/savetoolbar/) { get; set; } | Menentukan apakah menyimpan toolbar. Nilai default adalah true. |
+| [Shapes](../../aspose.diagram.saving/renderingsaveoptions/shapes/) { get; set; } | Mendapatkan atau mengatur bentuk yang akan dirender. Jumlah default adalah 0. |
+| [StreamProvider](../../aspose.diagram.saving/htmlsaveoptions/streamprovider/) { get; set; } | Mendapatkan atau mengatur IStreamProvider untuk mengekspor objek. |
+| [Title](../../aspose.diagram.saving/htmlsaveoptions/title/) { get; set; } | Mendapatkan atau mengatur judul diagram yang akan dirender dalam HTML. Jika Title bernilai null Diagram.DocumentProperties.Title [`DocumentProperties`](../../aspose.diagram/documentproperties/) akan digunakan sebagai Title. Jika Diagram.DocumentProperties.Title bernilai null atau kosong nama file Diagram akan digunakan sebagai Title. |
+| [WarningCallback](../../aspose.diagram.saving/saveoptions/warningcallback/) { get; set; } | Mendapatkan atau mengatur callback peringatan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [RenderingSaveOptions](../renderingsaveoptions/)
-* ruang nama [Aspose.Diagram.Saving](../../aspose.diagram.saving/)
-* perakitan [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.Saving](../../aspose.diagram.saving/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

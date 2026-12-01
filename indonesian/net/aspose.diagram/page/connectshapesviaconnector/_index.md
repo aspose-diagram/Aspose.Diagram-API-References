@@ -1,9 +1,8 @@
 ---
-title: ConnectShapesViaConnector
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Hubungkan bentuk melalui konektor.
+title: "Page.ConnectShapesViaConnector"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Metode Page. Menghubungkan bentuk melalui konektor"
 type: docs
-weight: 280
 url: /id/net/aspose.diagram/page/connectshapesviaconnector/
 ---
 ## ConnectShapesViaConnector(Shape, ConnectionPointPlace, Shape, ConnectionPointPlace, Shape) {#connectshapesviaconnector}
@@ -15,21 +14,21 @@ public void ConnectShapesViaConnector(Shape shapeFrom, ConnectionPointPlace plac
     Shape shapeTo, ConnectionPointPlace placeTo, Shape connector)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Type | Deskripsi |
 | --- | --- | --- |
-| shapeFrom | Shape | Bentuk tempat konektor dimulai[`Shape`](../../shape/). |
-| placeFrom | ConnectionPointPlace | Lokasi pada bentuk pertama dimana konektor akan dihubungkan[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| shapeTo | Shape | Bentuk tempat konektor berakhir[`Shape`](../../shape/). |
-| placeTo | ConnectionPointPlace | Lokasi pada bentuk kedua dimana konektor akan dihubungkan[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| connector | Shape | Bentuknya dengan tipe konektor Dynamic[`Shape`](../../shape/). |
+| shapeFrom | Shape | Bentuk di mana konektor dimulai [`Shape`](../../shape/). |
+| placeFrom | ConnectionPointPlace | Lokasi pada bentuk pertama di mana konektor akan terhubung [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| shapeTo | Shape | Bentuk di mana konektor berakhir [`Shape`](../../shape/). |
+| placeTo | ConnectionPointPlace | Lokasi pada bentuk kedua di mana konektor akan terhubung [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| connector | Shape | Bentuk dengan tipe Dynamic connector [`Shape`](../../shape/). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Shape](../../shape/)
 * enum [ConnectionPointPlace](../../../aspose.diagram.manipulation/connectionpointplace/)
 * class [Page](../)
-* ruang nama [Aspose.Diagram](../../page/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -42,20 +41,20 @@ public void ConnectShapesViaConnector(long shapeFromId, ConnectionPointPlace pla
     long shapeToId, ConnectionPointPlace placeTo, long connectorId)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Type | Deskripsi |
 | --- | --- | --- |
-| shapeFromId | Int64 | ID bentuk tempat konektor dimulai[`Shape`](../../shape/). |
-| placeFrom | ConnectionPointPlace | Lokasi pada bentuk pertama dimana konektor akan dihubungkan[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| shapeToId | Int64 | ID bentuk tempat konektor berakhir[`Shape`](../../shape/). |
-| placeTo | ConnectionPointPlace | Lokasi pada bentuk kedua dimana konektor akan dihubungkan[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| connectorId | Int64 | ID bentuk dengan jenis konektor Dinamis[`Shape`](../../shape/). |
+| shapeFromId | Int64 | ID shape tempat konektor dimulai [`Shape`](../../shape/). |
+| placeFrom | ConnectionPointPlace | Lokasi pada bentuk pertama di mana konektor akan terhubung [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| shapeToId | Int64 | ID bentuk tempat konektor berakhir [`Shape`](../../shape/). |
+| placeTo | ConnectionPointPlace | Lokasi pada bentuk kedua di mana konektor akan terhubung [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| connectorId | Int64 | ID bentuk dengan tipe Dynamic connector [`Shape`](../../shape/). |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ConnectionPointPlace](../../../aspose.diagram.manipulation/connectionpointplace/)
 * class [Page](../)
-* ruang nama [Aspose.Diagram](../../page/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -68,18 +67,18 @@ public void ConnectShapesViaConnector(long shapeFromId, string fromConnectionNam
     string toConnectionName, long connectorId)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Type | Deskripsi |
 | --- | --- | --- |
-| shapeFromId | Int64 | ID bentuk tempat konektor dimulai[`Shape`](../../shape/). |
-| fromConnectionName | String | Nama sambungan pada bentuk pertama tempat konektor akan dihubungkan. |
-| shapeToId | Int64 | ID bentuk tempat konektor berakhir[`Shape`](../../shape/). |
-| toConnectionName | String | Nama sambungan pada bentuk kedua tempat konektor akan dihubungkan. |
-| connectorId | Int64 | ID bentuk dengan jenis konektor Dinamis[`Shape`](../../shape/). |
+| shapeFromId | Int64 | ID shape tempat konektor dimulai [`Shape`](../../shape/). |
+| fromConnectionName | String | Nama koneksi pada bentuk pertama di mana konektor akan terhubung. |
+| shapeToId | Int64 | ID bentuk tempat konektor berakhir [`Shape`](../../shape/). |
+| toConnectionName | String | Nama koneksi pada bentuk kedua tempat konektor akan terhubung. |
+| connectorId | Int64 | ID bentuk dengan tipe Dynamic connector [`Shape`](../../shape/). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Page](../)
-* ruang nama [Aspose.Diagram](../../page/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

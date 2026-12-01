@@ -1,14 +1,13 @@
 ---
-title: DataRecordSet
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Menyimpan memformat menyegarkan dan memaparkan data yang diminta dari database di Microsoft Visio.
+title: "Kelas DataRecordSet"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Kelas Aspose.Diagram.DataRecordSet. Menyimpan format, menyegarkan, dan mengekspose data yang diambil dari basis data di Microsoft Visio"
 type: docs
-weight: 1140
 url: /id/net/aspose.diagram/datarecordset/
 ---
 ## DataRecordSet class
 
-Menyimpan, memformat, menyegarkan, dan memaparkan data yang diminta dari database di Microsoft Visio.
+Menyimpan, memformat, menyegarkan, dan mengekspor data yang diambil dari basis data di Microsoft Visio.
 
 ```csharp
 public class DataRecordSet
@@ -16,44 +15,44 @@ public class DataRecordSet
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [DataRecordSet](datarecordset/)() | Pembuat. |
+| [DataRecordSet](datarecordset/)() | Konstruktor. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ADOData](../../aspose.diagram/datarecordset/adodata/) { get; set; } | Berisi XML yang sesuai dengan skema XML klasik ADO untuk kumpulan rekaman ADO dan yang mendeskripsikan data dalam kumpulan rekaman data. |
-| [AutoLinkComparison](../../aspose.diagram/datarecordset/autolinkcomparison/) { get; } | Menentukan aturan yang membandingkan kolom dalam elemen DataRecordset induk dengan item data bentuk dari tindakan penautan otomatis terakhir yang berhasil dilakukan di antarmuka pengguna. |
-| [Checksum](../../aspose.diagram/datarecordset/checksum/) { get; set; } | Nilai checksum, dihasilkan oleh Visio, dan berdasarkan properti data-recordset. Tetapkan atribut ini ke 0; Visio menghitung ulang nilai ini saat runtime. |
-| [Command](../../aspose.diagram/datarecordset/command/) { get; set; } | String perintah yang digunakan untuk mengkueri data dari sumber data. |
-| [ConnectionID](../../aspose.diagram/datarecordset/connectionid/) { get; set; } | ID koneksi untuk objek DataConnection terkait. Tidak ada untuk sumber data XML. |
-| [DataColumns](../../aspose.diagram/datarecordset/datacolumns/) { get; } | Berisi semua elemen DataColumn dalam recordset data. |
-| [ID](../../aspose.diagram/datarecordset/id/) { get; set; } | Data recordset ID, unik di dalam dokumen. |
-| [Name](../../aspose.diagram/datarecordset/name/) { get; set; } | Tampilan (atau "ramah") nama recordset data. |
+| [ADOData](../../aspose.diagram/datarecordset/adodata/) { get; set; } | Berisi XML yang sesuai dengan skema XML klasik ADO untuk recordset ADO dan yang menjelaskan data dalam data recordset. |
+| [AutoLinkComparison](../../aspose.diagram/datarecordset/autolinkcomparison/) { get; } | Mendefinisikan aturan yang membandingkan kolom dalam elemen DataRecordset induk dengan item data bentuk dari tindakan penautan otomatis terakhir yang berhasil dilakukan di antarmuka pengguna. |
+| [Checksum](../../aspose.diagram/datarecordset/checksum/) { get; set; } | Nilai checksum, dihasilkan oleh Visio, dan berdasarkan properti data-recordset. Setel atribut ini ke 0; Visio menghitung ulang nilai ini saat runtime. |
+| [Command](../../aspose.diagram/datarecordset/command/) { get; set; } | String perintah yang digunakan untuk mengquery data dari sumber data. |
+| [ConnectionID](../../aspose.diagram/datarecordset/connectionid/) { get; set; } | ID koneksi untuk objek DataConnection yang terkait. Tidak ada untuk sumber data XML. |
+| [DataColumns](../../aspose.diagram/datarecordset/datacolumns/) { get; } | Berisi semua elemen DataColumn dalam data recordset. |
+| [ID](../../aspose.diagram/datarecordset/id/) { get; set; } | ID data recordset, unik dalam dokumen. |
+| [Name](../../aspose.diagram/datarecordset/name/) { get; set; } | Nama tampilan (atau \"friendly\") dari data recordset. |
 | [NextRowID](../../aspose.diagram/datarecordset/nextrowid/) { get; set; } | ID baris Visio berikutnya yang tersedia. |
-| [Options](../../aspose.diagram/datarecordset/options/) { get; set; } | Opsi untuk diterapkan ke kumpulan data. Nilai yang mungkin dapat berupa kombinasi apa pun dari satu atau lebih nilai yang ditampilkan dalam tabel berikut. |
-| [PrimaryKeys](../../aspose.diagram/datarecordset/primarykeys/) { get; } | Mengidentifikasi satu atau lebih kolom primary-key di recordset data. |
-| [RefreshConflicts](../../aspose.diagram/datarecordset/refreshconflicts/) { get; } | Menunjukkan baris dalam kumpulan rekaman data yang ditautkan ke bentuk yang berkonflik setelah kumpulan rekaman data disegarkan. RowID - Menunjukkan baris di kumpulan rekaman data yang ditautkan ke bentuk yang bertentangan setelah kumpulan rekaman data disegarkan. ShapeID - ID Bentuk dari bentuk yang terlibat dalam konflik. PageID - ID Halaman dari bentuk yang terlibat dalam konflik. |
-| [RefreshInterval](../../aspose.diagram/datarecordset/refreshinterval/) { get; set; } | Seberapa sering (dalam menit) Visio menyegarkan kumpulan data secara otomatis. Nilai ini harus 1 atau lebih besar. |
-| [RefreshNoReconciliationUI](../../aspose.diagram/datarecordset/refreshnoreconciliationui/) { get; set; } | Apakah antarmuka pengguna rekonsiliasi data harus dinonaktifkan. Benar (1) untuk menonaktifkan antarmuka pengguna (UI). Salah (0) untuk mengaktifkan UI. |
-| [RefreshOverwriteAll](../../aspose.diagram/datarecordset/refreshoverwriteall/) { get; set; } | Apakah akan menimpa perubahan pengguna untuk membentuk item data dalam bentuk yang ditautkan ke data saat kumpulan data disegarkan. |
-| [ReplaceLinks](../../aspose.diagram/datarecordset/replacelinks/) { get; set; } | Menentukan bagaimana tautan bentuk-data diperlakukan saat bentuk disalin atau dipotong. 1 untuk mengganti tautan yang ada dalam bentuk target. 0 untuk mempertahankan tautan yang ada dalam bentuk target. Jika atribut ini tidak ada, Visio akan menanyakan kepada pengguna apakah akan mengganti tautan yang disalin atau dipotong. |
-| [RowMaps](../../aspose.diagram/datarecordset/rowmaps/) { get; } | Memetakan baris kumpulan data ke bentuk. RowID - ID Baris dari baris, unik di dalam kumpulan catatan data. ShapeID - ID Bentuk dari bentuk yang ditautkan ke data di baris kumpulan data yang diidentifikasi oleh RowID. PageID - ID halaman bentuk yang ditautkan ke data di baris data-recordset yang diidentifikasi oleh RowID. |
-| [RowOrder](../../aspose.diagram/datarecordset/roworder/) { get; set; } | Apakah akan menggunakan urutan baris dalam kumpulan data sebagai kunci utama. Benar (1) jika ID baris ditentukan oleh urutan baris. Salah (0) jika ID baris ditentukan oleh nilai dalam kolom primary key dari kumpulan data. |
-| [TimeRefreshed](../../aspose.diagram/datarecordset/timerefreshed/) { get; set; } | Tanggal dan waktu kumpulan data terakhir disegarkan. |
+| [Options](../../aspose.diagram/datarecordset/options/) { get; set; } | Opsi yang diterapkan pada data recordset. Nilai yang mungkin dapat berupa kombinasi satu atau lebih dari yang ditampilkan dalam tabel berikut. |
+| [PrimaryKeys](../../aspose.diagram/datarecordset/primarykeys/) { get; } | Mengidentifikasi satu atau lebih kolom primary-key dalam data recordset. |
+| [RefreshConflicts](../../aspose.diagram/datarecordset/refreshconflicts/) { get; } | Menunjukkan baris dalam data recordset yang terhubung ke shape yang berada dalam konflik setelah data recordset disegarkan. RowID - Menunjukkan baris dalam data recordset yang terhubung ke shape yang berada dalam konflik setelah data recordset disegarkan. ShapeID - ID Shape dari shape yang terlibat dalam konflik. PageID - ID Halaman dari shape yang terlibat dalam konflik. |
+| [RefreshInterval](../../aspose.diagram/datarecordset/refreshinterval/) { get; set; } | Seberapa sering (dalam menit) Visio menyegarkan data recordset secara otomatis. Nilai ini harus 1 atau lebih. |
+| [RefreshNoReconciliationUI](../../aspose.diagram/datarecordset/refreshnoreconciliationui/) { get; set; } | Apakah antarmuka pengguna data-reconciliation harus dinonaktifkan. True (1) untuk menonaktifkan antarmuka pengguna (UI). False (0) untuk mengaktifkan UI. |
+| [RefreshOverwriteAll](../../aspose.diagram/datarecordset/refreshoverwriteall/) { get; set; } | Apakah menimpa perubahan pengguna pada item data shape dalam shape yang terhubung ke data ketika data recordset disegarkan. |
+| [ReplaceLinks](../../aspose.diagram/datarecordset/replacelinks/) { get; set; } | Mendefinisikan bagaimana tautan shape-data diperlakukan ketika shape disalin atau dipotong. 1 untuk mengganti tautan yang ada pada shape target. 0 untuk mempertahankan tautan yang ada pada shape target. Jika atribut ini tidak ada, Visio menanyakan kepada pengguna apakah akan mengganti tautan pada penyalinan atau pemotongan. |
+| [RowMaps](../../aspose.diagram/datarecordset/rowmaps/) { get; } | Memetakan baris data-recordset ke sebuah shape. RowID - ID Baris dari baris, unik dalam data recordset. ShapeID - ID Shape dari shape yang terhubung ke data dalam baris data-recordset yang diidentifikasi oleh RowID. PageID - ID Halaman dari shape yang terhubung ke data dalam baris data-recordset yang diidentifikasi oleh RowID. |
+| [RowOrder](../../aspose.diagram/datarecordset/roworder/) { get; set; } | Apakah menggunakan urutan baris dalam data recordset sebagai primary key. True (1) jika ID baris ditentukan oleh urutan baris. False (0) jika ID baris ditentukan oleh nilai dalam kolom primary key pada data recordset. |
+| [TimeRefreshed](../../aspose.diagram/datarecordset/timerefreshed/) { get; set; } | Tanggal dan waktu recordset data terakhir diperbarui. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Refresh](../../aspose.diagram/datarecordset/refresh/#refresh)() | Menjalankan string kueri yang terkait dengan DataRecordset yang terhubung (berbasis XML) dan memperbarui bentuk yang ditautkan dengan data baru dari sumber data yang dikembalikan oleh kueri. |
-| [Refresh](../../aspose.diagram/datarecordset/refresh/#refresh_1)(DataConnectionType) | Menjalankan string kueri yang terkait dengan DataRecordset yang terhubung (berbasis XML) dan memperbarui bentuk yang ditautkan dengan data baru dari sumber data yang dikembalikan oleh kueri. |
+| [Refresh](../../aspose.diagram/datarecordset/refresh/#refresh)() | Menjalankan string kueri yang terkait dengan DataRecordset yang terhubung (bukan berbasis XML) dan memperbarui bentuk yang terhubung dengan data baru dari sumber data yang dikembalikan oleh kueri. |
+| [Refresh](../../aspose.diagram/datarecordset/refresh/#refresh_1)(DataConnectionType) | Menjalankan string kueri yang terkait dengan DataRecordset yang terhubung (bukan berbasis XML) dan memperbarui bentuk yang terhubung dengan data baru dari sumber data yang dikembalikan oleh kueri. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Diagram](../../aspose.diagram/)
-* perakitan [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

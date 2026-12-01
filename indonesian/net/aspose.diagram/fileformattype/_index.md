@@ -1,14 +1,13 @@
 ---
-title: FileFormatType
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Menghitung jenis format file spreadsheet
+title: "Enum FileFormatType"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Aspose.Diagram.FileFormatType enum. Mengenumerasi jenis format file spreadsheet"
 type: docs
-weight: 1480
 url: /id/net/aspose.diagram/fileformattype/
 ---
 ## FileFormatType enumeration
 
-Menghitung jenis format file spreadsheet
+Menumerasikan tipe format file spreadsheet
 
 ```csharp
 public enum FileFormatType
@@ -16,61 +15,67 @@ public enum FileFormatType
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| VDX | `0` | format xml MS Visio VDX. |
-| VSD | `1` | format biner MS Visio VSD. |
-| VSX | `2` | format stensil xml MS Visio VSX. |
-| VSS | `3` | format stensil biner MS Visio VSS. |
-| VTX | `4` | format template xml MS Visio VTX. |
-| VST | `5` | Format template biner MS Visio VST. |
-| VDW | `6` | format gambar web MS Visio VDW. |
-| VSDX | `7` | Format file VSDX MS Visio 2013. |
-| VSTX | `8` | Format file Templat VSTX MS Visio 2013. |
+| VDX | `0` | Format xml VDX MS Visio. |
+| VSD | `1` | Format biner MS Visio VSD. |
+| VSX | `2` | Format stensil xml MS Visio VSX. |
+| VSS | `3` | Format stensil biner MS Visio VSS. |
+| VTX | `4` | Format templat xml MS Visio VTX. |
+| VST | `5` | Format templat biner MS Visio VST. |
+| VDW | `6` | Format gambar web MS Visio VDW. |
+| VSDX | `7` | Format file MS Visio 2013 VSDX. |
+| VSTX | `8` | Format file Template MS Visio 2013 VSTX. |
 | VSSX | `9` | Format file MS Visio 2013 VSSX. |
-| CSV | `10` | Merupakan file CSV.  Format file tidak didukung Hanya untuk mendeteksi jenis file. |
-| Xlsx | `11` | Merupakan file xlsx. |
-| Xlsm | `12` | Merupakan file xlsm yang mengaktifkan makro. |
-| Xltx | `13` | Mewakili file xltx templat. |
-| Xltm | `14` | Mewakili file xltm templat yang diaktifkan makro. |
-| Xlam | `15` | Mewakili file xltm templat yang mendukung addinMacro. |
-| TabDelimited | `16` | Merupakan file teks yang dibatasi tab. |
-| Html | `17` | Merupakan file html. |
-| ODS | `18` | Merupakan file ods. |
-| Excel97To2003 | `19` | Merupakan file xls Excel97-2003. |
-| Excel2003XML | `20` | Merupakan file xml Excel 2003. |
-| Xlsb | `21` | Merupakan file xlsb. |
-| Unknown | `255` | Merupakan format yang tidak dikenali, tidak dapat dimuat. |
-| Pdf | `22` | Merupakan file Pdf. |
-| XPS | `23` | Merupakan file XPS. |
-| TIFF | `24` | Merupakan file TIFF. |
-| SVG | `25` | Merupakan file svg. |
-| Docx | `26` | Merupakan file docx. |
+| CSV | `10` | Mewakili file CSV. Format file tidak didukung, hanya untuk mendeteksi jenis file. |
+| Xlsx | `11` | Mewakili file xlsx. |
+| Xlsm | `12` | Mewakili file xlsm yang mengaktifkan makro. |
+| Xltx | `13` | Mewakili file template xltx. |
+| Xltm | `14` | Mewakili file template xltm yang mendukung makro. |
+| Xlam | `15` | Mewakili file template xltm yang mendukung makro addin. |
+| TabDelimited | `16` | Mewakili file teks yang dipisahkan tab. |
+| Html | `17` | Mewakili file html. |
+| ODS | `18` | Mewakili file ods. |
+| Excel97To2003 | `19` | Mewakili file xls Excel97-2003. |
+| Excel2003XML | `20` | Mewakili file xml Excel 2003. |
+| Xlsb | `21` | Mewakili file xlsb. |
+| Unknown | `255` | Mewakili format yang tidak dikenali, tidak dapat dimuat. |
+| Pdf | `22` | Mewakili file Pdf. |
+| XPS | `23` | Mewakili file XPS. |
+| TIFF | `24` | Mewakili file TIFF. |
+| SVG | `25` | Mewakili file svg. |
+| Docx | `26` | Mewakili file docx. |
 | Dif | `27` | Format Pertukaran Data. |
-| Doc | `28` | Merupakan file doc. |
-| Ppt | `29` | Merupakan file ppt. |
-| MapiMessage | `30` | Merupakan file email. |
-| MSEquation | `31` | Merupakan objek MS Equation 3.0. |
-| Ole10Native | `32` | Mewakili objek asli tersemat. |
-| Docm | `33` | Merupakan file docm. |
-| Dotx | `34` | Merupakan file dotx. |
-| Dotm | `35` | Merupakan file dotm. |
-| Pptm | `36` | Merupakan file pptm. |
-| Potx | `37` | Merupakan file Potx. |
-| Potm | `38` | Merupakan file Potm. |
-| Ppsx | `39` | Merupakan file ppsx. |
-| Ppsm | `40` | Merupakan file ppsm. |
-| Ooxml | `41` | Merupakan file xml terbuka kantor (seperti xlsx, docx, pptx, dll). |
-| VSDM | `42` | Format file VSDM MS Visio 2013. |
+| Doc | `28` | Mewakili file doc. |
+| Ppt | `29` | Mewakili file ppt. |
+| MapiMessage | `30` | Mewakili file email. |
+| MSEquation | `31` | Mewakili objek MS Equation 3.0. |
+| Ole10Native | `32` | Mewakili objek native yang disematkan. |
+| Docm | `33` | Mewakili file docm. |
+| Dotx | `34` | Mewakili file dotx. |
+| Dotm | `35` | Mewakili file dotm. |
+| Pptm | `36` | Mewakili file pptm. |
+| Potx | `37` | Mewakili file Potx. |
+| Potm | `38` | Mewakili file Potm. |
+| Ppsx | `39` | Mewakili file ppsx. |
+| Ppsm | `40` | Mewakili file ppsm. |
+| Ooxml | `41` | Mewakili file Office Open XML (seperti xlsx, docx, pptx, dll). |
+| VSDM | `42` | Format file MS Visio 2013 VSDM. |
 | VSSM | `43` | Format file MS Visio 2013 VSSM. |
 | VSTM | `44` | Format file MS Visio 2013 VSTM. |
-| XML | `45` | Merupakan file xml sederhana. |
-| SLDX | `46` | Merupakan file sldx. |
-| Pptx | `47` | Merupakan file pptx. |
+| XML | `45` | Mewakili file xml sederhana. |
+| SLDX | `46` | Mewakili file sldx. |
+| Pptx | `47` | Mewakili file pptx. |
+| Bmp | `54` | Mewakili file BMP. |
+| Emf | `258` | Windows Enhanced Metafile. |
+| Wmf | `259` | Windows Metafile. |
+| Jpg | `261` | JPEG JFIF. |
+| Png | `262` | Portable Network Graphics. |
+| Gif | `322` | Gif |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Diagram](../../aspose.diagram/)
-* perakitan [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

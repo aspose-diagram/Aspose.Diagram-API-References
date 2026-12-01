@@ -1,14 +1,13 @@
 ---
-title: ActiveXControl
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Merupakan kontrol ActiveX.
+title: "Class ActiveXControl"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Aspose.Diagram.ActiveXControls.ActiveXControl class. Mewakili kontrol ActiveX."
 type: docs
-weight: 40
 url: /id/net/aspose.diagram.activexcontrols/activexcontrol/
 ---
 ## ActiveXControl class
 
-Merupakan kontrol ActiveX.
+Mewakili kontrol ActiveX.
 
 ```csharp
 public abstract class ActiveXControl : ActiveXControlBase
@@ -16,26 +15,26 @@ public abstract class ActiveXControl : ActiveXControlBase
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Mendapat dan menyetel warna ole latar belakang. |
-| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | Mendapat dan menyetel data biner dari kontrol. |
-| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Mendapat dan menyetel warna ole latar depan. |
-| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Mendapat dan mengatur ketinggian kontrol dalam satuan poin. |
-| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Mendapatkan dan menyetel mode run-time default Editor Metode Input untuk kontrol saat menerima fokus. |
-| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Menunjukkan apakah kontrol akan mengubah ukuran secara otomatis untuk menampilkan seluruh isinya. |
-| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | Menunjukkan apakah kontrol dapat menerima fokus dan merespons peristiwa yang dibuat pengguna. |
-| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | Menunjukkan apakah data dalam kontrol dikunci untuk pengeditan. |
-| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | Menunjukkan apakah kontrolnya transparan. |
-| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Mendapatkan dan menyetel ikon khusus untuk ditampilkan sebagai penunjuk tetikus untuk kontrol. |
-| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Mendapat dan menyetel jenis ikon yang ditampilkan sebagai penunjuk tetikus untuk kontrol. |
-| abstract [Type](../../aspose.diagram.activexcontrols/activexcontrolbase/type/) { get; } | Mendapatkan jenis kontrol ActiveX. |
-| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Mendapat dan mengatur lebar kontrol dalam satuan titik. |
+| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Mendapatkan dan mengatur warna ole latar belakang. |
+| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | Mendapatkan dan mengatur data biner kontrol. |
+| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Mendapatkan dan mengatur warna ole latar depan. |
+| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Mendapatkan dan mengatur tinggi kontrol dalam satuan poin. |
+| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Mendapatkan dan mengatur mode run-time default dari Input Method Editor untuk kontrol saat menerima fokus. |
+| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Menunjukkan apakah kontrol akan secara otomatis mengubah ukuran untuk menampilkan seluruh isinya. |
+| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | Menunjukkan apakah kontrol dapat menerima fokus dan merespons peristiwa yang dihasilkan pengguna. |
+| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | Menunjukkan apakah data dalam kontrol terkunci untuk penyuntingan. |
+| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | Menunjukkan apakah kontrol transparan. |
+| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Mendapatkan dan mengatur ikon khusus untuk ditampilkan sebagai penunjuk mouse untuk kontrol. |
+| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Mendapatkan dan mengatur tipe ikon yang ditampilkan sebagai penunjuk mouse untuk kontrol. |
+| abstract [Type](../../aspose.diagram.activexcontrols/activexcontrolbase/type/) { get; } | Mendapatkan tipe kontrol ActiveX. |
+| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Mendapatkan dan mengatur lebar kontrol dalam satuan poin. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ActiveXControlBase](../activexcontrolbase/)
-* ruang nama [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
-* perakitan [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
