@@ -1,14 +1,13 @@
 ---
-title: Misc
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Berisi berbagai elemen bentuk dan grup seperti elemen yang mengontrol penyorotan dan visibilitas pemilihan.
+title: "Kelas Misc"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Kelas Aspose.Diagram.Misc. Berisi berbagai elemen bentuk dan grup seperti yang mengontrol penyorotan pemilihan dan visibilitas."
 type: docs
-weight: 2360
 url: /id/net/aspose.diagram/misc/
 ---
 ## Misc class
 
-Berisi berbagai elemen bentuk dan grup, seperti elemen yang mengontrol penyorotan dan visibilitas pemilihan.
+Berisi berbagai elemen bentuk dan grup, seperti yang mengontrol penyorotan pemilihan dan visibilitas.
 
 ```csharp
 public class Misc
@@ -16,34 +15,34 @@ public class Misc
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BegTrigger](../../aspose.diagram/misc/begtrigger/) { get; } | Berisi rumus pemicu yang dihasilkan oleh Microsoft Visio yang menentukan apakah akan memindahkan titik awal bentuk 1-D untuk menjaga hubungannya dengan bentuk lain. |
-| [Calendar](../../aspose.diagram/misc/calendar/) { get; } | Menentukan kalender yang digunakan untuk properti kustom, kolom teks, dan formula elemen. |
+| [BegTrigger](../../aspose.diagram/misc/begtrigger/) { get; } | Berisi rumus pemicu yang dihasilkan oleh Microsoft Visio yang menentukan apakah memindahkan titik awal bentuk 1-D untuk mempertahankan koneksinya ke bentuk lain. |
+| [Calendar](../../aspose.diagram/misc/calendar/) { get; } | Menentukan kalender yang digunakan untuk properti khusus, bidang teks, dan formula elemen. |
 | [Comment](../../aspose.diagram/misc/comment/) { get; } | Berisi teks komentar dalam format string untuk sebuah bentuk. |
-| [Del](../../aspose.diagram/misc/del/) { get; set; } | Bendera yang menunjukkan apakah elemen telah dihapus secara lokal. Nilai 1 menunjukkan bahwa elemen telah dihapus secara lokal. |
+| [Del](../../aspose.diagram/misc/del/) { get; set; } | Bendera yang menunjukkan apakah elemen telah dihapus secara lokal. Nilai 1 menunjukkan bahwa elemen tersebut dihapus secara lokal. |
 | [DropOnPageScale](../../aspose.diagram/misc/droponpagescale/) { get; } | Menentukan persentase skala bentuk ketika dijatuhkan pada halaman gambar. |
-| [DynFeedback](../../aspose.diagram/misc/dynfeedback/) { get; } | Menentukan jenis umpan balik visual yang diberikan kepada pengguna saat mereka menyeret konektor |
-| [EndTrigger](../../aspose.diagram/misc/endtrigger/) { get; } | Berisi formula pemicu yang dibuat oleh Microsoft Visio. Rumus pemicu ini menentukan apakah akan memindahkan titik akhir bentuk 1-D untuk mempertahankan hubungannya dengan bentuk lain. |
-| [GlueType](../../aspose.diagram/misc/gluetype/) { get; } | Menentukan apakah lem dinamis (bentuk-ke-bentuk) diperbolehkan saat menghubungkan ke bentuk |
-| [HideText](../../aspose.diagram/misc/hidetext/) { get; } | Menyembunyikan teks untuk bentuk. Anda dapat melihat teks, mengedit properti, dan menerapkan gaya ke teks di blok teks, meskipun perubahan tidak akan muncul hingga Anda menentukan elemen HideText sebagai 0. |
-| [IsDropSource](../../aspose.diagram/misc/isdropsource/) { get; } | Menentukan apakah bentuk dapat ditambahkan ke grup dengan menjatuhkannya ke grup |
-| [IsReplaceLockShapeData](../../aspose.diagram/misc/isreplacelockshapedata/) { get; } | Menunjukkan apakah nilai sel tertentu dalam bentuk master menimpa nilai (termasuk nilai lokal) dari bentuk yang diganti selama operasi penggantian bentuk. |
-| [LangID](../../aspose.diagram/misc/langid/) { get; } | Menunjukkan ID lokal (LCID) bahasa tempat rumus sel, teks, properti khusus, atau komentar dimasukkan. |
-| [LocalizeMerge](../../aspose.diagram/misc/localizemerge/) { get; } | Menentukan apakah bentuk dilokalkan (apakah elemen LangIDnya disetel ulang) saat disalin di antara dokumen. |
-| [NoAlignBox](../../aspose.diagram/misc/noalignbox/) { get; } | Menentukan apakah persegi panjang pemilihan ditampilkan saat bentuk dipilih. |
-| [NoCtlHandles](../../aspose.diagram/misc/noctlhandles/) { get; } | Menentukan apakah gagang kontrol ditampilkan saat bentuk dipilih. |
-| [NoLiveDynamics](../../aspose.diagram/misc/nolivedynamics/) { get; } | Menentukan apakah suatu bentuk mengubah ukuran atau memutar secara dinamis saat pengguna memanipulasinya. |
+| [DynFeedback](../../aspose.diagram/misc/dynfeedback/) { get; } | Menentukan jenis umpan balik visual yang diberikan kepada pengguna saat mereka menyeret konektor. |
+| [EndTrigger](../../aspose.diagram/misc/endtrigger/) { get; } | Berisi rumus pemicu yang dihasilkan oleh Microsoft Visio. Rumus pemicu ini menentukan apakah memindahkan titik akhir bentuk 1-D untuk mempertahankan koneksinya ke bentuk lain. |
+| [GlueType](../../aspose.diagram/misc/gluetype/) { get; } | Menentukan apakah lem dinamis (bentuk-ke-bentuk) diizinkan saat menghubungkan ke sebuah bentuk. |
+| [HideText](../../aspose.diagram/misc/hidetext/) { get; } | Menyembunyikan teks untuk sebuah bentuk. Anda dapat melihat teks, mengedit properti, dan menerapkan gaya pada teks dalam blok teks, meskipun perubahan tidak akan muncul sampai Anda menentukan elemen HideText sebagai 0. |
+| [IsDropSource](../../aspose.diagram/misc/isdropsource/) { get; } | Menentukan apakah bentuk dapat ditambahkan ke grup dengan menjatuhkannya ke dalam grup. |
+| [IsReplaceLockShapeData](../../aspose.diagram/misc/isreplacelockshapedata/) { get; } | Menunjukkan apakah nilai sel yang ditentukan dalam bentuk master menimpa nilai (termasuk nilai lokal) dari bentuk yang diganti selama operasi penggantian bentuk. |
+| [LangID](../../aspose.diagram/misc/langid/) { get; } | Menunjukkan ID lokal (LCID) bahasa di mana formula sel, teks, properti khusus, atau komentar dimasukkan. |
+| [LocalizeMerge](../../aspose.diagram/misc/localizemerge/) { get; } | Menentukan apakah bentuk dilokalisasi (apakah elemen LangID mereka direset) ketika disalin antar dokumen. |
+| [NoAlignBox](../../aspose.diagram/misc/noalignbox/) { get; } | Menentukan apakah persegi pilihan ditampilkan ketika bentuk dipilih. |
+| [NoCtlHandles](../../aspose.diagram/misc/noctlhandles/) { get; } | Menentukan apakah pegangan kontrol ditampilkan ketika bentuk dipilih. |
+| [NoLiveDynamics](../../aspose.diagram/misc/nolivedynamics/) { get; } | Menentukan apakah sebuah bentuk secara dinamis mengubah ukuran atau berputar saat pengguna memanipulasinya. |
 | [NonPrinting](../../aspose.diagram/misc/nonprinting/) { get; } | Menentukan apakah bentuk yang dipilih dapat dicetak. |
-| [NoObjHandles](../../aspose.diagram/misc/noobjhandles/) { get; } | Menentukan apakah gagang pemilihan ditampilkan saat bentuk dipilih. |
-| [ObjType](../../aspose.diagram/misc/objtype/) { get; } | Menentukan apakah objek dapat ditempatkan atau dirutekan dalam diagram saat Anda menggunakan Microsoft Visio untuk menata bentuk pada halaman gambar. |
-| [ShapeKeywords](../../aspose.diagram/misc/shapekeywords/) { get; } | Berisi kata kunci pencarian yang telah ditetapkan ke bentuk master kustom. |
-| [UpdateAlignBox](../../aspose.diagram/misc/updatealignbox/) { get; } | Menentukan apakah akan menghitung ulang persegi panjang pemilihan bentuk setiap kali tuas kontrol dipindahkan. |
-| [WalkPreference](../../aspose.diagram/misc/walkpreference/) { get; } | Menentukan apakah titik akhir bentuk 1-D berpindah ke titik sambungan horizontal atau vertikal pada bentuk yang direkatkan, menggunakan lem dinamis, saat bentuk dipindahkan ke posisi yang tidak jelas. |
+| [NoObjHandles](../../aspose.diagram/misc/noobjhandles/) { get; } | Menentukan apakah pegangan seleksi ditampilkan ketika bentuk dipilih. |
+| [ObjType](../../aspose.diagram/misc/objtype/) { get; } | Menentukan apakah objek dapat ditempatkan atau dirutekan dalam diagram ketika Anda menggunakan Microsoft Visio untuk menata bentuk pada halaman gambar. |
+| [ShapeKeywords](../../aspose.diagram/misc/shapekeywords/) { get; } | Berisi kata kunci pencarian yang telah ditetapkan ke bentuk master khusus. |
+| [UpdateAlignBox](../../aspose.diagram/misc/updatealignbox/) { get; } | Menentukan apakah harus menghitung ulang persegi pilihan bentuk setiap kali pegangan kontrol dipindahkan. |
+| [WalkPreference](../../aspose.diagram/misc/walkpreference/) { get; } | Menentukan apakah titik akhir dari bentuk 1-D bergerak ke titik sambungan horizontal atau vertikal pada bentuk yang ditempelkan, menggunakan lem dinamis, ketika bentuk dipindahkan ke posisi yang ambigu. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Diagram](../../aspose.diagram/)
-* perakitan [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

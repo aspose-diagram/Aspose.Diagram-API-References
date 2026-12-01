@@ -1,51 +1,50 @@
 ---
-title: Aspose.Diagram.ActiveXControls
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: 
+title: "Aspose.Diagram.ActiveXControls"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Namespace Aspose.Diagram.ActiveXControls menyediakan kelas yang memungkinkan menggambar dan mengakses ActiveXControl"
 type: docs
-weight: 20
 url: /id/net/aspose.diagram.activexcontrols/
 ---
-
+Namespace **Aspose.Diagram.ActiveXControls** menyediakan kelas yang memungkinkan menggambar dan mengakses ActiveXControl.
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
-| [ActiveXControl](./activexcontrol/) | Merupakan kontrol ActiveX. |
-| [ActiveXControlBase](./activexcontrolbase/) | Merupakan kontrol ActiveX. |
-| [CheckBoxActiveXControl](./checkboxactivexcontrol/) | Mewakili kontrol ActiveX Kotak Centang. |
-| [ComboBoxActiveXControl](./comboboxactivexcontrol/) | Merupakan kontrol ComboBox ActiveX. |
-| [CommandButtonActiveXControl](./commandbuttonactivexcontrol/) | Merupakan tombol perintah. |
-| [ImageActiveXControl](./imageactivexcontrol/) | Merupakan kontrol gambar. |
-| [LabelActiveXControl](./labelactivexcontrol/) | Merupakan label kontrol ActiveX. |
-| [ListBoxActiveXControl](./listboxactivexcontrol/) | Merupakan kontrol ListBox ActiveX. |
-| [RadioButtonActiveXControl](./radiobuttonactivexcontrol/) | Merupakan kontrol RadioButton ActiveX. |
-| [ScrollBarActiveXControl](./scrollbaractivexcontrol/) | Merupakan kontrol ScrollBar. |
-| [SpinButtonActiveXControl](./spinbuttonactivexcontrol/) | Merupakan kontrol SpinButton. |
-| [TextBoxActiveXControl](./textboxactivexcontrol/) | Merupakan kotak teks kontrol ActiveX. |
-| [ToggleButtonActiveXControl](./togglebuttonactivexcontrol/) | Merupakan kontrol ToggleButton ActiveX. |
+| [ActiveXControl](./activexcontrol/) | Mewakili kontrol ActiveX. |
+| [ActiveXControlBase](./activexcontrolbase/) | Mewakili kontrol ActiveX. |
+| [CheckBoxActiveXControl](./checkboxactivexcontrol/) | Mewakili kontrol ActiveX CheckBox. |
+| [ComboBoxActiveXControl](./comboboxactivexcontrol/) | Mewakili kontrol ActiveX ComboBox. |
+| [CommandButtonActiveXControl](./commandbuttonactivexcontrol/) | Mewakili tombol perintah. |
+| [ImageActiveXControl](./imageactivexcontrol/) | Mewakili kontrol gambar. |
+| [LabelActiveXControl](./labelactivexcontrol/) | Mewakili kontrol ActiveX label. |
+| [ListBoxActiveXControl](./listboxactivexcontrol/) | Mewakili kontrol ActiveX ListBox. |
+| [RadioButtonActiveXControl](./radiobuttonactivexcontrol/) | Mewakili kontrol ActiveX RadioButton. |
+| [ScrollBarActiveXControl](./scrollbaractivexcontrol/) | Mewakili kontrol ScrollBar. |
+| [SpinButtonActiveXControl](./spinbuttonactivexcontrol/) | Mewakili kontrol SpinButton. |
+| [TextBoxActiveXControl](./textboxactivexcontrol/) | Mewakili kontrol ActiveX kotak teks. |
+| [ToggleButtonActiveXControl](./togglebuttonactivexcontrol/) | Mewakili kontrol ActiveX ToggleButton. |
 | [UnknownControl](./unknowncontrol/) | Kontrol tidak diketahui. |
-## Pencacahan
+## Enumerasi
 
-| Pencacahan | Keterangan |
+| Enumerasi | Deskripsi |
 | --- | --- |
-| [ActiveXPersistenceType](./activexpersistencetype/) | Mewakili metode persistensi untuk mempertahankan kontrol ActiveX. |
-| [CheckValueType](./checkvaluetype/) | Mewakili jenis nilai centang dari kotak centang. |
-| [ControlBorderType](./controlbordertype/) | Mewakili tipe batas kontrol ActiveX. |
+| [ActiveXPersistenceType](./activexpersistencetype/) | Mewakili metode persistensi untuk menyimpan kontrol ActiveX. |
+| [CheckValueType](./checkvaluetype/) | Mewakili tipe nilai centang dari kotak centang. |
+| [ControlBorderType](./controlbordertype/) | Mewakili tipe batas dari kontrol ActiveX. |
 | [ControlCaptionAlignmentType](./controlcaptionalignmenttype/) | Mewakili posisi Caption relatif terhadap kontrol. |
-| [ControlListStyle](./controlliststyle/) | Merupakan tampilan visual dari daftar di ListBox atau ComboBox. |
-| [ControlMatchEntryType](./controlmatchentrytype/) | Menampilkan bagaimana ListBox atau ComboBox mencari daftarnya saat pengguna mengetik. |
-| [ControlMousePointerType](./controlmousepointertype/) | Mewakili jenis ikon yang ditampilkan sebagai penunjuk tetikus untuk kontrol. |
-| [ControlPictureAlignmentType](./controlpicturealignmenttype/) | Mewakili perataan gambar di dalam Formulir atau Gambar. |
-| [ControlPicturePositionType](./controlpicturepositiontype/) | Mewakili lokasi gambar kontrol relatif terhadap keterangannya. |
+| [ControlListStyle](./controlliststyle/) | Mewakili tampilan visual daftar dalam ListBox atau ComboBox. |
+| [ControlMatchEntryType](./controlmatchentrytype/) | Mewakili cara ListBox atau ComboBox mencari dalam daftar saat pengguna mengetik. |
+| [ControlMousePointerType](./controlmousepointertype/) | Mewakili tipe ikon yang ditampilkan sebagai pointer mouse untuk kontrol. |
+| [ControlPictureAlignmentType](./controlpicturealignmenttype/) | Mewakili perataan gambar di dalam Form atau Image. |
+| [ControlPicturePositionType](./controlpicturepositiontype/) | Mewakili lokasi gambar kontrol relatif terhadap caption-nya. |
 | [ControlPictureSizeMode](./controlpicturesizemode/) | Mewakili cara menampilkan gambar. |
-| [ControlScrollBarType](./controlscrollbartype/) | Mewakili jenis bilah gulir. |
-| [ControlScrollOrientation](./controlscrollorientation/) | Mewakili jenis orientasi gulir |
-| [ControlSpecialEffectType](./controlspecialeffecttype/) | Mewakili jenis efek khusus. |
-| [ControlType](./controltype/) | Mewakili semua jenis kontrol ActiveX. |
-| [DropButtonStyle](./dropbuttonstyle/) | Merupakan simbol yang ditampilkan pada tombol drop. |
-| [InputMethodEditorMode](./inputmethodeditormode/) | Mewakili mode run-time default Editor Metode Masukan. |
-| [ShowDropButtonType](./showdropbuttontype/) | Menentukan waktu untuk menampilkan tombol jatuhkan |
+| [ControlScrollBarType](./controlscrollbartype/) | Mewakili tipe bilah gulir. |
+| [ControlScrollOrientation](./controlscrollorientation/) | Mewakili tipe orientasi gulir |
+| [ControlSpecialEffectType](./controlspecialeffecttype/) | Mewakili tipe efek khusus. |
+| [ControlType](./controltype/) | Mewakili semua tipe kontrol ActiveX. |
+| [DropButtonStyle](./dropbuttonstyle/) | Mewakili simbol yang ditampilkan pada tombol drop. |
+| [InputMethodEditorMode](./inputmethodeditormode/) | Mewakili mode runtime default dari Input Method Editor. |
+| [ShowDropButtonType](./showdropbuttontype/) | Menentukan kapan tombol drop ditampilkan |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
