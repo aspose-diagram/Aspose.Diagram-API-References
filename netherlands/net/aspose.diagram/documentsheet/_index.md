@@ -1,9 +1,8 @@
 ---
-title: DocumentSheet
-second_title: Aspose.Diagram voor .NET API-referentie
-description: Specificeert de ShapeSheetstructuur van een document.
+title: "Klasse DocumentSheet"
+second_title: "Aspose.Diagram voor .NET API-referentie"
+description: "Aspose.Diagram.DocumentSheet klasse. Specificeert een documenten ShapeSheet-structuur"
 type: docs
-weight: 1260
 url: /nl/net/aspose.diagram/documentsheet/
 ---
 ## DocumentSheet class
@@ -19,26 +18,26 @@ public class DocumentSheet
 | Naam | Beschrijving |
 | --- | --- |
 | [Annotations](../../aspose.diagram/documentsheet/annotations/) { get; } | Bevat elementen die informatie bevatten over opmerkingen die in een documentpagina zijn ingevoegd. |
-| [ConnectionABCDs](../../aspose.diagram/documentsheet/connectionabcds/) { get; } | Bevat een verzameling ConnectionABCD-elementen. |
-| [Connections](../../aspose.diagram/documentsheet/connections/) { get; } | Bevat een verzameling verbindingselementen. |
-| [DocProps](../../aspose.diagram/documentsheet/docprops/) { get; } | Bevat elementen die de kwaliteit, het bereik en het uitvoerformaat van het document bepalen. |
-| [FillStyle](../../aspose.diagram/documentsheet/fillstyle/) { get; set; } | StyleSheet-element waarvan deze stijl de opvulopmaak overneemt. |
-| [Foreign](../../aspose.diagram/documentsheet/foreign/) { get; } | Bevat elementen die de breedte en hoogte specificeren van een object uit een ander programma dat wordt gebruikt in een Microsoft Visio-document. Bevat ook elementen die aangeven hoe ver de afbeelding van het object is verschoven binnen de grenzen. |
-| [ForeignData](../../aspose.diagram/documentsheet/foreigndata/) { get; } | Bevat een MIME (Multipurpose Internet Mail Extensions) gecodeerde BLOB van afbeeldingsgegevens, zoals Windows-metabestand, bitmap of OLE-gegevens. |
-| [Hyperlinks](../../aspose.diagram/documentsheet/hyperlinks/) { get; } | Bevat een verzameling hyperlinkelementen. |
-| [LineStyle](../../aspose.diagram/documentsheet/linestyle/) { get; set; } | StyleSheet-element waarvan deze stijl lijnopmaak overneemt. |
+| [ConnectionABCDs](../../aspose.diagram/documentsheet/connectionabcds/) { get; } | Bevat een collectie van ConnectionABCD-elementen. |
+| [Connections](../../aspose.diagram/documentsheet/connections/) { get; } | Bevat een collectie van Connection-elementen. |
+| [DocProps](../../aspose.diagram/documentsheet/docprops/) { get; } | Bevat elementen die de previewkwaliteit, reikwijdte en uitvoerformaat van het document regelen. |
+| [FillStyle](../../aspose.diagram/documentsheet/fillstyle/) { get; set; } | StyleSheet-element waaruit deze stijl de opvulopmaak erft. |
+| [Foreign](../../aspose.diagram/documentsheet/foreign/) { get; } | Bevat elementen die de breedte en hoogte specificeren van een object uit een ander programma dat in een Microsoft Visio-document wordt gebruikt. Bevat ook elementen die de afstand specificeren waarmee de afbeelding van het object binnen zijn randen wordt verplaatst. |
+| [ForeignData](../../aspose.diagram/documentsheet/foreigndata/) { get; } | Bevat een MIME (Multipurpose Internet Mail Extensions) gecodeerde BLOB met afbeeldingsgegevens, zoals Windows-metabestand, bitmap of OLE-gegevens. |
+| [Hyperlinks](../../aspose.diagram/documentsheet/hyperlinks/) { get; } | Bevat een verzameling van Hyperlink-elementen. |
+| [LineStyle](../../aspose.diagram/documentsheet/linestyle/) { get; set; } | StyleSheet-element waaruit deze stijl de lijnopmaak erft. |
 | [Name](../../aspose.diagram/documentsheet/name/) { get; set; } | De naam van het element. |
 | [NameU](../../aspose.diagram/documentsheet/nameu/) { get; set; } | De universele naam van het element. |
-| [Props](../../aspose.diagram/documentsheet/props/) { get; } | Bevat een verzameling Prop-elementen. |
-| [Reviewers](../../aspose.diagram/documentsheet/reviewers/) { get; } | Bevat elementen die identificerende informatie bevatten over een documentrevisor. |
-| [Scratchs](../../aspose.diagram/documentsheet/scratchs/) { get; } | Bevat een verzameling Scratch-elementen. |
-| [TextStyle](../../aspose.diagram/documentsheet/textstyle/) { get; set; } | StyleSheet-element waarvan deze stijl tekstopmaak overneemt. |
-| [UniqueID](../../aspose.diagram/documentsheet/uniqueid/) { get; set; } | Een GUID (globally unique identifier) die de vorm identificeert. |
-| [Users](../../aspose.diagram/documentsheet/users/) { get; } | Bevat een verzameling gebruikerselementen. |
+| [Props](../../aspose.diagram/documentsheet/props/) { get; } | Bevat een verzameling van Prop-elementen. |
+| [Reviewers](../../aspose.diagram/documentsheet/reviewers/) { get; } | Bevat elementen die identificerende informatie over een documentbeoordelaar bevatten. |
+| [Scratchs](../../aspose.diagram/documentsheet/scratchs/) { get; } | Bevat een verzameling van Scratch-elementen. |
+| [TextStyle](../../aspose.diagram/documentsheet/textstyle/) { get; set; } | StyleSheet-element waaruit deze stijl de tekstopmaak erft. |
+| [UniqueID](../../aspose.diagram/documentsheet/uniqueid/) { get; set; } | Een GUID (globaal unieke identifier) die de vorm identificeert. |
+| [Users](../../aspose.diagram/documentsheet/users/) { get; } | Bevat een verzameling van User-elementen. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Diagram](../../aspose.diagram/)
-* montage [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

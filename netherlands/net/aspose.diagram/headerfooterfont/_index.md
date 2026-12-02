@@ -1,14 +1,13 @@
 ---
-title: HeaderFooterFont
-second_title: Aspose.Diagram voor .NET API-referentie
-description: Specificeert het lettertype dat wordt gebruikt voor de kop en voettekst.
+title: "Klasse HeaderFooterFont"
+second_title: "Aspose.Diagram voor .NET API-referentie"
+description: "Aspose.Diagram.HeaderFooterFont klasse. Specificeert het lettertype dat wordt gebruikt voor de kop‑ en voetteksten"
 type: docs
-weight: 1850
 url: /nl/net/aspose.diagram/headerfooterfont/
 ---
 ## HeaderFooterFont class
 
-Specificeert het lettertype dat wordt gebruikt voor de kop- en voettekst.
+Specificeert het lettertype dat wordt gebruikt voor de tekst in de kop- en voettekst.
 
 ```csharp
 public class HeaderFooterFont
@@ -18,24 +17,24 @@ public class HeaderFooterFont
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CharSet](../../aspose.diagram/headerfooterfont/charset/) { get; set; } | Specificeert de tekenset van het lettertype. Gelijk aan het veld GDI LOGFONT lfCharSet. |
-| [ClipPrecision](../../aspose.diagram/headerfooterfont/clipprecision/) { get; set; } | Specificeert de uitknipprecisie van het lettertype. Gelijk aan het veld GDI LOGFONT lfClipPrecision. |
-| [Escapement](../../aspose.diagram/headerfooterfont/escapement/) { get; set; } | Specificeert het escapement attribuut van het lettertype. Equivalent aan het veld GDI LOGFONT lfEscapement. |
-| [FaceName](../../aspose.diagram/headerfooterfont/facename/) { get; set; } | Specificeert het type face name attribuut van het font. Gelijk aan het veld GDI LOGFONT lfFaceName. |
-| [Height](../../aspose.diagram/headerfooterfont/height/) { get; set; } | Specificeert de hoogte van het lettertype. Gelijk aan het veld GDI LOGFONT lfHeight. |
-| [Italic](../../aspose.diagram/headerfooterfont/italic/) { get; set; } | Specificeert het gewicht van het lettertype. Gelijk aan het veld GDI LOGFONT lfWeight. |
-| [Orientation](../../aspose.diagram/headerfooterfont/orientation/) { get; set; } | Specificeert de richting van het lettertype. Equivalent aan het veld GDI LOGFONT lfOrientation. |
-| [OutPrecision](../../aspose.diagram/headerfooterfont/outprecision/) { get; set; } | Specificeert het uitvoerprecisiekenmerk van het lettertype. Gelijk aan het veld GDI LOGFONT lfOutPrecision. |
-| [PitchAndFamily](../../aspose.diagram/headerfooterfont/pitchandfamily/) { get; set; } | Specificeert de toonhoogte en familie van het lettertype. Gelijk aan het veld GDI LOGFONT lfPitchAndFamily. |
-| [Quality](../../aspose.diagram/headerfooterfont/quality/) { get; set; } | Specificeert de uitvoerkwaliteit van het lettertype. Gelijk aan het veld GDI LOGFONT lfQuality. |
-| [StrikeOut](../../aspose.diagram/headerfooterfont/strikeout/) { get; set; } | Geeft aan of het lettertype een doorgestreept lettertype is. Gelijk aan het veld GDI LOGFONT lfStrikeOut. |
-| [Underline](../../aspose.diagram/headerfooterfont/underline/) { get; set; } | Geeft aan of het lettertype onderstreept is. Equivalent aan het veld GDI LOGFONT lfUnderline. |
-| [Weight](../../aspose.diagram/headerfooterfont/weight/) { get; set; } | Specificeert het gewicht van het lettertype. Gelijk aan het veld GDI LOGFONT lfWeight. |
-| [Width](../../aspose.diagram/headerfooterfont/width/) { get; set; } | Specificeert de breedte van het lettertype. Gelijk aan het veld GDI LOGFONT lfWidth. |
+| [CharSet](../../aspose.diagram/headerfooterfont/charset/) { get; set; } | Specificeert de tekenset van het lettertype. Equivalent aan het GDI LOGFONT lfCharSet‑veld. |
+| [ClipPrecision](../../aspose.diagram/headerfooterfont/clipprecision/) { get; set; } | Specificeert de knipprecisie van het lettertype. Equivalent aan het GDI LOGFONT lfClipPrecision‑veld. |
+| [Escapement](../../aspose.diagram/headerfooterfont/escapement/) { get; set; } | Specificeert het escapement‑attribuut van het lettertype. Equivalent aan het GDI LOGFONT lfEscapement‑veld. |
+| [FaceName](../../aspose.diagram/headerfooterfont/facename/) { get; set; } | Specificeert het type‑naam‑attribuut van het lettertype. Equivalent aan het GDI LOGFONT lfFaceName‑veld. |
+| [Height](../../aspose.diagram/headerfooterfont/height/) { get; set; } | Specificeert de hoogte van het lettertype. Equivalent aan het GDI LOGFONT lfHeight‑veld. |
+| [Italic](../../aspose.diagram/headerfooterfont/italic/) { get; set; } | Specificeert het gewicht van het lettertype. Gelijk aan het GDI LOGFONT lfWeight-veld. |
+| [Orientation](../../aspose.diagram/headerfooterfont/orientation/) { get; set; } | Specificeert de oriëntatie van het lettertype. Gelijk aan het GDI LOGFONT lfOrientation-veld. |
+| [OutPrecision](../../aspose.diagram/headerfooterfont/outprecision/) { get; set; } | Specificeert het uitvoerprecisie‑attribuut van het lettertype. Gelijk aan het GDI LOGFONT lfOutPrecision-veld. |
+| [PitchAndFamily](../../aspose.diagram/headerfooterfont/pitchandfamily/) { get; set; } | Specificeert de pitch en familie van het lettertype. Gelijk aan het GDI LOGFONT lfPitchAndFamily-veld. |
+| [Quality](../../aspose.diagram/headerfooterfont/quality/) { get; set; } | Specificeert de uitvoerkwaliteit van het lettertype. Gelijk aan het GDI LOGFONT lfQuality-veld. |
+| [StrikeOut](../../aspose.diagram/headerfooterfont/strikeout/) { get; set; } | Specificeert of het lettertype een doorstreept lettertype is. Gelijk aan het GDI LOGFONT lfStrikeOut-veld. |
+| [Underline](../../aspose.diagram/headerfooterfont/underline/) { get; set; } | Specificeert of het lettertype onderstreept is. Gelijk aan het GDI LOGFONT lfUnderline-veld. |
+| [Weight](../../aspose.diagram/headerfooterfont/weight/) { get; set; } | Specificeert het gewicht van het lettertype. Gelijk aan het GDI LOGFONT lfWeight-veld. |
+| [Width](../../aspose.diagram/headerfooterfont/width/) { get; set; } | Specificeert de breedte van het lettertype. Gelijk aan het GDI LOGFONT lfWidth-veld. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Diagram](../../aspose.diagram/)
-* montage [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

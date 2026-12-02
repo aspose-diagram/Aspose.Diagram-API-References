@@ -1,14 +1,13 @@
 ---
-title: UnknownControl
-second_title: Aspose.Diagram voor .NET API-referentie
-description: Controle onbekend.
+title: "Class UnknownControl"
+second_title: "Aspose.Diagram voor .NET API-referentie"
+description: "Aspose.Diagram.ActiveXControls.UnknownControl class. Onbekende controle"
 type: docs
-weight: 340
 url: /nl/net/aspose.diagram.activexcontrols/unknowncontrol/
 ---
 ## UnknownControl class
 
-Controle onbekend.
+Onbekende besturingselement.
 
 ```csharp
 public class UnknownControl : ActiveXControl
@@ -18,22 +17,22 @@ public class UnknownControl : ActiveXControl
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Haalt de oude kleur van de achtergrond op en stelt deze in. |
-| override [Data](../../aspose.diagram.activexcontrols/unknowncontrol/data/) { get; } | Haalt de binaire gegevens van het besturingselement op en stelt deze in. |
-| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Haalt de ole-kleur van de voorgrond op en stelt deze in. |
-| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Haalt de hoogte van het besturingselement op en stelt deze in in punteneenheid. |
-| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Haalt de standaard runtime-modus van de Input Method Editor op en stelt deze in voor het besturingselement terwijl het focus krijgt. |
-| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Geeft aan of het besturingselement automatisch wordt aangepast om de volledige inhoud weer te geven. |
+| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Haalt op en stelt de OLE-kleur van de achtergrond in. |
+| override [Data](../../aspose.diagram.activexcontrols/unknowncontrol/data/) { get; } | Haalt op en stelt de binaire gegevens van het besturingselement in. |
+| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Haalt op en stelt de OLE-kleur van de voorgrond in. |
+| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Haalt op en stelt de hoogte van het besturingselement in punten in. |
+| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Haalt op en stelt de standaard runtime-modus van de Input Method Editor voor het besturingselement in wanneer het de focus krijgt. |
+| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Geeft aan of het besturingselement automatisch van grootte verandert om de volledige inhoud weer te geven. |
 | [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | Geeft aan of het besturingselement de focus kan ontvangen en kan reageren op door de gebruiker gegenereerde gebeurtenissen. |
-| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | Geeft aan of gegevens in het besturingselement zijn vergrendeld voor bewerking. |
+| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | Geeft aan of gegevens in het besturingselement vergrendeld zijn voor bewerking. |
 | [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | Geeft aan of het besturingselement transparant is. |
-| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Haalt een aangepast pictogram op en stelt het in om weer te geven als de muisaanwijzer voor het besturingselement. |
-| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Haalt het type pictogram op dat wordt weergegeven als de muisaanwijzer voor het besturingselement en stelt het in. |
-| [PersistenceType](../../aspose.diagram.activexcontrols/unknowncontrol/persistencetype/) { get; } | Haalt de persistentiemethode op om een ActiveX-besturingselement te behouden. |
+| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Haalt op en stelt een aangepast pictogram in dat als muiscursor voor het besturingselement wordt weergegeven. |
+| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Haalt op en stelt het type pictogram in dat als muiscursor voor het besturingselement wordt weergegeven. |
+| [PersistenceType](../../aspose.diagram.activexcontrols/unknowncontrol/persistencetype/) { get; } | Haalt de persistentiemethode op om een ActiveX-controle te behouden. |
 | override [Type](../../aspose.diagram.activexcontrols/unknowncontrol/type/) { get; } | Haalt het type van het ActiveX-besturingselement op. |
-| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Haalt de breedte van het besturingselement op en stelt deze in als punteenheid. |
+| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Haalt de breedte van het besturingselement op en stelt deze in eenheden van punten in. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
@@ -42,7 +41,7 @@ public class UnknownControl : ActiveXControl
 ### Zie ook
 
 * class [ActiveXControl](../activexcontrol/)
-* naamruimte [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
-* montage [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
