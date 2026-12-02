@@ -1,14 +1,13 @@
 ---
-title: Layout
-second_title: .NET API 참조용 Aspose.Diagram
-description: 모양 배치 및 커넥터 라우팅 설정을 제어하는 요소를 포함합니다.
+title: "클래스 레이아웃"
+second_title: "Aspose.Diagram용 .NET API 참조"
+description: "Aspose.Diagram.Layout 클래스. 도형 배치와 커넥터 라우팅 설정을 제어하는 요소를 포함합니다"
 type: docs
-weight: 2050
 url: /ko/net/aspose.diagram/layout/
 ---
 ## Layout class
 
-모양 배치 및 커넥터 라우팅 설정을 제어하는 요소를 포함합니다.
+도형 배치 및 커넥터 라우팅 설정을 제어하는 요소를 포함합니다.
 
 ```csharp
 public class Layout
@@ -18,29 +17,35 @@ public class Layout
 
 | 이름 | 설명 |
 | --- | --- |
-| [ConFixedCode](../../aspose.diagram/layout/confixedcode/) { get; } | 커넥터가 다시 라우팅되는 시기를 결정합니다. |
-| [ConLineJumpCode](../../aspose.diagram/layout/conlinejumpcode/) { get; } | 두 커넥터가 교차할 때 커넥터가 점프하는지 여부를 결정합니다. |
-| [ConLineJumpDirX](../../aspose.diagram/layout/conlinejumpdirx/) { get; } | 동적 커넥터의 수평 세그먼트에서 발생하는 라인 점프의 라인 점프 방향을 결정합니다. |
-| [ConLineJumpDirY](../../aspose.diagram/layout/conlinejumpdiry/) { get; } | 동적 커넥터의 수직 세그먼트에서 발생하는 라인 점프의 라인 점프 방향을 결정합니다. |
-| [ConLineJumpStyle](../../aspose.diagram/layout/conlinejumpstyle/) { get; } | 동적 커넥터의 라인 점프에 대한 라인 점프 스타일을 결정합니다. |
+| [ConFixedCode](../../aspose.diagram/layout/confixedcode/) { get; } | 커넥터가 재경로 지정되는 시점을 결정합니다. |
+| [ConLineJumpCode](../../aspose.diagram/layout/conlinejumpcode/) { get; } | 두 커넥터가 교차할 때 커넥터가 점프하는지 여부를 결정합니다, |
+| [ConLineJumpDirX](../../aspose.diagram/layout/conlinejumpdirx/) { get; } | 동적 커넥터의 수평 구간에서 발생하는 라인 점프의 방향을 결정합니다. |
+| [ConLineJumpDirY](../../aspose.diagram/layout/conlinejumpdiry/) { get; } | 동적 커넥터의 수직 세그먼트에서 발생하는 라인 점프의 방향을 결정합니다. |
+| [ConLineJumpStyle](../../aspose.diagram/layout/conlinejumpstyle/) { get; } | 동적 커넥터의 라인 점프 스타일을 결정합니다. |
 | [ConLineRouteExt](../../aspose.diagram/layout/conlinerouteext/) { get; } | 커넥터의 모양을 결정합니다. |
-| [Del](../../aspose.diagram/layout/del/) { get; set; } | 요소가 로컬에서 삭제되었는지 여부를 나타내는 플래그입니다. 값 1은 요소가 로컬에서 삭제되었음을 나타냅니다. |
-| [DisplayLevel](../../aspose.diagram/layout/displaylevel/) { get; } | 모양에 대한 표시 레벨 밴드(Z 순서 그룹화의 상대 범위)를 결정합니다. |
-| [Relationships](../../aspose.diagram/layout/relationships/) { get; } | 컨테이너, 목록, 콜아웃 및 모양 간의 관계를 저장합니다. |
-| [ShapeFixedCode](../../aspose.diagram/layout/shapefixedcode/) { get; } | 배치 가능한 모양에 대한 배치 동작을 지정합니다. |
-| [ShapePermeablePlace](../../aspose.diagram/layout/shapepermeableplace/) { get; } | 사용자가 모양 배치(모양 메뉴)를 선택할 때 배치 가능한 모양을 모양 위에 배치할 수 있는지 여부를 지정합니다. |
-| [ShapePermeableX](../../aspose.diagram/layout/shapepermeablex/) { get; } | 커넥터가 셰이프를 통해 가로로 라우팅할 수 있는지 여부를 지정합니다. |
-| [ShapePermeableY](../../aspose.diagram/layout/shapepermeabley/) { get; } | 커넥터가 셰이프를 통해 수직으로 라우팅할 수 있는지 여부를 지정합니다. |
-| [ShapePlaceFlip](../../aspose.diagram/layout/shapeplaceflip/) { get; } | 사용자가 도형 배치(도형 메뉴)를 선택할 때 배치 가능한 도형이 페이지에서 어떻게 뒤집거나 회전하는지 지정합니다. |
-| [ShapePlaceStyle](../../aspose.diagram/layout/shapeplacestyle/) { get; set; } | 자식에 대한 배치 스타일을 결정합니다. |
-| [ShapePlowCode](../../aspose.diagram/layout/shapeplowcode/) { get; } | 드로잉 페이지에서 셰이프 근처로 다른 배치 가능한 셰이프를 끌 때 배치 가능한 셰이프를 이동할지 여부를 지정합니다. |
-| [ShapeRouteStyle](../../aspose.diagram/layout/shaperoutestyle/) { get; } | 드로잉 페이지에서 커넥터의 라우팅 스타일과 방향을 지정합니다. |
-| [ShapeSplit](../../aspose.diagram/layout/shapesplit/) { get; } | 이 모양이 분할 가능한 모양을 분할할 수 있는지 여부를 결정합니다. |
-| [ShapeSplittable](../../aspose.diagram/layout/shapesplittable/) { get; } | 이 1D 모양을 분할할 수 있는지 여부를 결정합니다. |
+| [Del](../../aspose.diagram/layout/del/) { get; set; } | 요소가 로컬에서 삭제되었는지 여부를 나타내는 플래그입니다. 값이 1이면 요소가 로컬에서 삭제된 것을 의미합니다. |
+| [DisplayLevel](../../aspose.diagram/layout/displaylevel/) { get; } | 도형에 대한 표시 레벨 밴드( Z-순서 그룹화의 상대 범위)를 결정합니다. |
+| [Relationships](../../aspose.diagram/layout/relationships/) { get; } | 컨테이너, 리스트, 콜아웃 및 도형 간의 관계를 저장합니다. |
+| [ShapeFixedCode](../../aspose.diagram/layout/shapefixedcode/) { get; } | 배치 가능한 도형에 대한 배치 동작을 지정합니다. |
+| [ShapePermeablePlace](../../aspose.diagram/layout/shapepermeableplace/) { get; } | 사용자가 레이아웃 도형(Lay Out Shapes) (도형 메뉴)을 선택할 때 배치 가능한 도형을 다른 도형 위에 배치할 수 있는지 여부를 지정합니다. |
+| [ShapePermeableX](../../aspose.diagram/layout/shapepermeablex/) { get; } | 커넥터가 도형을 가로로 통과하도록 라우팅할 수 있는지 여부를 지정합니다. |
+| [ShapePermeableY](../../aspose.diagram/layout/shapepermeabley/) { get; } | 커넥터가 도형을 세로로 통과하도록 라우팅할 수 있는지 여부를 지정합니다. |
+| [ShapePlaceFlip](../../aspose.diagram/layout/shapeplaceflip/) { get; } | 사용자가 레이아웃 도형(Lay Out Shapes) (도형 메뉴)을 선택할 때 페이지에서 배치 가능한 도형이 어떻게 뒤집히고/또는 회전하는지를 지정합니다. |
+| [ShapePlaceStyle](../../aspose.diagram/layout/shapeplacestyle/) { get; set; } | 자식 요소의 배치 스타일을 결정합니다. |
+| [ShapePlowCode](../../aspose.diagram/layout/shapeplowcode/) { get; } | 그리기 페이지에서 다른 배치 가능한 도형을 해당 도형 근처로 끌어올 때 배치 가능한 도형이 멀어지는지 여부를 지정합니다. |
+| [ShapeRouteStyle](../../aspose.diagram/layout/shaperoutestyle/) { get; } | 그리기 페이지에서 연결선의 라우팅 스타일 및 방향을 지정합니다. |
+| [ShapeSplit](../../aspose.diagram/layout/shapesplit/) { get; } | 이 도형이 분할 가능한 도형을 분할할 수 있는지 여부를 결정합니다. |
+| [ShapeSplittable](../../aspose.diagram/layout/shapesplittable/) { get; } | 이 1차원 도형을 분할할 수 있는지 여부를 결정합니다. |
 
-### 또한보십시오
+## 메서드
 
-* 네임스페이스 [Aspose.Diagram](../../aspose.diagram/)
-* 집회 [Aspose.Diagram](../../)
+| 이름 | 설명 |
+| --- | --- |
+| [Clone](../../aspose.diagram/layout/clone/)() | 이 인스턴스의 깊은 복사본을 생성합니다. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+### 또 보기
+
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
+
+
