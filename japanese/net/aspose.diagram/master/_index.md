@@ -1,56 +1,55 @@
 ---
-title: Master
-second_title: Aspose.Diagram for .NET API リファレンス
-description: ドキュメントのマスターを定義する要素が含まれていますマスターは図面を作成するために繰り返し使用するステンシル上の形状です図形をステンシルから図面ページにドラッグすると図形はそのマスター シェイプのインスタンスになりマスター シェイプのローカル コピーがドキュメントに含まれます
+title: "クラス Master"
+second_title: "Aspose.Diagram for .NET API リファレンス"
+description: "Aspose.Diagram.Master クラス。ドキュメントのマスターを定義する要素を含みます。マスターとは、ステンシル上の形状で、図面を作成する際に繰り返し使用するものです。ステンシルから形状を描画ページへドラッグすると、その形状はそのマスターのインスタンスとなり、マスターのローカルコピーがドキュメントに含まれます。"
 type: docs
-weight: 2280
 url: /ja/net/aspose.diagram/master/
 ---
 ## Master class
 
-ドキュメントのマスターを定義する要素が含まれています。マスターは、図面を作成するために繰り返し使用するステンシル上の形状です。図形をステンシルから図面ページにドラッグすると、図形はそのマスター シェイプのインスタンスになり、マスター シェイプのローカル コピーがドキュメントに含まれます。
+ドキュメントのマスターを定義する要素を含みます。マスターはステンシル上のシェイプで、図面作成時に繰り返し使用します。ステンシルからシェイプを描画ページにドラッグすると、そのシェイプはマスターのインスタンスとなり、マスターのローカルコピーがドキュメントに含まれます。
 
 ```csharp
 public class Master : IDisposable
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Master](master/)() | コンストラクター. |
+| [Master](master/)() | コンストラクタ。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AlignName](../../aspose.diagram/master/alignname/) { get; set; } | ステンシル ウィンドウ内のマスタ シェイプのテキストを左、右、中央のいずれに配置するかを指定します。 |
-| [BaseID](../../aspose.diagram/master/baseid/) { get; set; } | ドキュメント間でマスターを識別する GUID (グローバル一意識別子)。 |
-| [Connects](../../aspose.diagram/master/connects/) { get; } | 図面内の 2 つの図形間の接続ごとに Connect 要素が含まれます。 |
-| [Hidden](../../aspose.diagram/master/hidden/) { get; set; } | ユーザー インターフェイスでマスターを非表示にするかどうかを指定します。 |
-| [Icon](../../aspose.diagram/master/icon/) { get; set; } | ドキュメント内の Master または MasterShortcut 要素の MIME (Multipurpose Internet Mail Extensions) でエンコードされたバイナリ アイコン (.ico 形式) を指定します。 |
-| [IconSize](../../aspose.diagram/master/iconsize/) { get; set; } | 要素のアイコンのサイズ. |
-| [IconUpdate](../../aspose.diagram/master/iconupdate/) { get; set; } | マスター自体からアイコンを自動生成するかどうかを指定します。 |
-| [ID](../../aspose.diagram/master/id/) { get; set; } | 親要素内の要素の一意の ID. |
-| [MatchByName](../../aspose.diagram/master/matchbyname/) { get; set; } | MatchByName 属性は、マスターのインスタンスが図面ページにドロップされたときに、Microsoft Visio がドキュメント マスターが既に存在するかどうかを判断する方法を決定します。インスタンスがスタンドアロンのステンシル ファイルからドラッグされた場合でも、ドキュメント マスターに加えられた変更をマスターの新しいインスタンスに適用できます。 |
-| [Name](../../aspose.diagram/master/name/) { get; set; } | 要素の名前。 |
-| [NameU](../../aspose.diagram/master/nameu/) { get; set; } | 要素の汎用名. |
-| [PageSheet](../../aspose.diagram/master/pagesheet/) { get; } | Page 要素または Master 要素のページ シートを定義する要素が含まれています。 |
-| [PatternFlags](../../aspose.diagram/master/patternflags/) { get; set; } | PatternFlags 属性は、マスターがカスタム パターンとして動作するかどうかを決定します. |
-| [Prompt](../../aspose.diagram/master/prompt/) { get; set; } | 要素のステータス バーとツール ヒント プロンプト。 |
-| [Shapes](../../aspose.diagram/master/shapes/) { get; } | Shape オブジェクトのコレクション。 |
-| [UniqueID](../../aspose.diagram/master/uniqueid/) { get; set; } | ドキュメント内のマスターを識別する GUID. |
+| [AlignName](../../aspose.diagram/master/alignname/) { get; set; } | ステンシルウィンドウ内のマスターのテキストが左揃え、右揃え、または中央揃えかどうかを指定します。 |
+| [BaseID](../../aspose.diagram/master/baseid/) { get; set; } | ドキュメント間でマスターを識別する GUID（グローバル一意識別子）です。 |
+| [Connects](../../aspose.diagram/master/connects/) { get; } | 図面内の 2 つの形状間の各接続に対して Connect 要素を含みます。 |
+| [Hidden](../../aspose.diagram/master/hidden/) { get; set; } | ユーザーインターフェイスでマスターが非表示かどうかを指定します。 |
+| [Icon](../../aspose.diagram/master/icon/) { get; set; } | ドキュメント内の Master または MasterShortcut 要素のための MIME（マルチパーパスインターネットメール拡張）エンコードされたバイナリアイコン（.ico 形式）を指定します。 |
+| [IconSize](../../aspose.diagram/master/iconsize/) { get; set; } | 要素のアイコンのサイズです。 |
+| [IconUpdate](../../aspose.diagram/master/iconupdate/) { get; set; } | アイコンがマスター自体から自動的に生成されるかどうかを指定します。 |
+| [ID](../../aspose.diagram/master/id/) { get; set; } | 親要素内での要素の一意の ID です。 |
+| [MatchByName](../../aspose.diagram/master/matchbyname/) { get; set; } | MatchByName 属性は、マスターのインスタンスが描画ページにドロップされたときに、Microsoft Visio がドキュメントマスターが既に存在するかどうかを判断する方法を決定します。この属性により、スタンドアロンのステンシルファイルからインスタンスがドラッグされた場合でも、ドキュメントマスターに加えた変更がマスターの新しいインスタンスに適用されます。 |
+| [Name](../../aspose.diagram/master/name/) { get; set; } | 要素の名前です。 |
+| [NameU](../../aspose.diagram/master/nameu/) { get; set; } | 要素のユニバーサル名です。 |
+| [PageSheet](../../aspose.diagram/master/pagesheet/) { get; } | Page または Master 要素のページシートを定義する要素を含みます。 |
+| [PatternFlags](../../aspose.diagram/master/patternflags/) { get; set; } | PatternFlags 属性は、マスターがカスタムパターンとして動作するかどうかを決定します。 |
+| [Prompt](../../aspose.diagram/master/prompt/) { get; set; } | 要素のステータスバーとツールチップのプロンプトです。 |
+| [Shapes](../../aspose.diagram/master/shapes/) { get; } | Shape オブジェクトのコレクションです。 |
+| [UniqueID](../../aspose.diagram/master/uniqueid/) { get; set; } | ドキュメント内のマスターを識別する GUID。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| [Clone](../../aspose.diagram/master/clone/)() | このインスタンスのディープ コピーを作成します。 |
-| [Dispose](../../aspose.diagram/master/dispose/)() | アンマネージ リソースの解放、解放、または リセットに関連するアプリケーション定義のタスクを実行します。 |
+| [Clone](../../aspose.diagram/master/clone/)() | このインスタンスのディープコピーを作成します。 |
+| [Dispose](../../aspose.diagram/master/dispose/)() | アンマネージド リソースの解放、リリース、またはリセットに関連するアプリケーション定義のタスクを実行します。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Diagram](../../aspose.diagram/)
-* 組み立て [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

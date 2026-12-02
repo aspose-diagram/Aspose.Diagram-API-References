@@ -1,0 +1,22 @@
+---
+title: "PdfBookmarkEntry.Text"
+second_title: "Aspose.Diagram for .NET API リファレンス"
+description: "PdfBookmarkEntry プロパティ。ブックマークのタイトル"
+type: docs
+url: /ja/net/aspose.diagram.saving/pdfbookmarkentry/text/
+---
+## PdfBookmarkEntry.Text property
+
+ブックマークのタイトル。
+
+```csharp
+public string Text { get; set; }
+```
+
+### 関連項目
+
+* class [PdfBookmarkEntry](../)
+* namespace [Aspose.Diagram.Saving](../../pdfbookmarkentry/)
+* assembly [Aspose.Diagram](../../../)
+
+
