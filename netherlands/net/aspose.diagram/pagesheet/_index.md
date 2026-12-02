@@ -1,14 +1,13 @@
 ---
-title: PageSheet
-second_title: Aspose.Diagram voor .NET API-referentie
-description: Bevat elementen die het paginablad definiëren voor een Page of Masterelement.
+title: "Klasse PageSheet"
+second_title: "Aspose.Diagram voor .NET API-referentie"
+description: "Aspose.Diagram.PageSheet klasse. Bevat elementen die het paginasheet definiëren voor een Pagina- of Master‑element"
 type: docs
-weight: 2570
 url: /nl/net/aspose.diagram/pagesheet/
 ---
 ## PageSheet class
 
-Bevat elementen die het paginablad definiëren voor een Page- of Master-element.
+Bevat elementen die het paginasheet definiëren voor een Pagina- of Master‑element.
 
 ```csharp
 public class PageSheet
@@ -18,37 +17,37 @@ public class PageSheet
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Acts](../../aspose.diagram/pagesheet/acts/) { get; } | Bevat een verzameling Act-elementen. |
+| [Acts](../../aspose.diagram/pagesheet/acts/) { get; } | Bevat een verzameling van Act‑elementen. |
 | [Annotations](../../aspose.diagram/pagesheet/annotations/) { get; } | Bevat elementen die informatie bevatten over opmerkingen die in een documentpagina zijn ingevoegd. |
-| [ConnectionABCDs](../../aspose.diagram/pagesheet/connectionabcds/) { get; } | Bevat een verzameling ConnectionABCD-elementen. |
-| [Connections](../../aspose.diagram/pagesheet/connections/) { get; } | Bevat een verzameling verbindingselementen. |
-| [FillStyle](../../aspose.diagram/pagesheet/fillstyle/) { get; set; } | StyleSheet-element waarvan de PageSheet opvulopmaak overneemt. |
-| [Foreign](../../aspose.diagram/pagesheet/foreign/) { get; } | Bevat elementen die de breedte en hoogte specificeren van een object uit een ander programma dat wordt gebruikt in een Microsoft Visio-document. Bevat ook elementen die aangeven hoe ver de afbeelding van het object is verschoven binnen de grenzen. |
-| [ForeignData](../../aspose.diagram/pagesheet/foreigndata/) { get; } | Bevat een MIME (Multipurpose Internet Mail Extensions) gecodeerde BLOB van afbeeldingsgegevens, zoals Windows-metabestand, bitmap of OLE-gegevens. |
-| [Hyperlinks](../../aspose.diagram/pagesheet/hyperlinks/) { get; } | Bevat een verzameling hyperlinkelementen. |
-| [Layers](../../aspose.diagram/pagesheet/layers/) { get; } | Bevat een verzameling laagelementen. |
-| [LineStyle](../../aspose.diagram/pagesheet/linestyle/) { get; set; } | StyleSheet-element waarvan de PageSheet lijnopmaak overneemt. |
-| [PageLayout](../../aspose.diagram/pagesheet/pagelayout/) { get; } | Bevat een diagram dat de paginalay-outinstellingen voor vormen en verbindingslijnen bepaalt, zoals de afstand tussen alle vormen op de pagina, de afstand tussen alle verbindingslijnen op de pagina en de routeringsstijl voor alle verbindingslijnen op de pagina. |
-| [PageProps](../../aspose.diagram/pagesheet/pageprops/) { get; } | Bevat diagram dat pagina-attributen beheert, zoals de paginabreedte, hoogte en schaal. |
+| [ConnectionABCDs](../../aspose.diagram/pagesheet/connectionabcds/) { get; } | Bevat een collectie van ConnectionABCD-elementen. |
+| [Connections](../../aspose.diagram/pagesheet/connections/) { get; } | Bevat een collectie van Connection-elementen. |
+| [FillStyle](../../aspose.diagram/pagesheet/fillstyle/) { get; set; } | StyleSheet‑element waaruit de PageSheet opvulopmaak erft. |
+| [Foreign](../../aspose.diagram/pagesheet/foreign/) { get; } | Bevat elementen die de breedte en hoogte specificeren van een object uit een ander programma dat in een Microsoft Visio-document wordt gebruikt. Bevat ook elementen die de afstand specificeren waarmee de afbeelding van het object binnen zijn randen wordt verplaatst. |
+| [ForeignData](../../aspose.diagram/pagesheet/foreigndata/) { get; } | Bevat een MIME (Multipurpose Internet Mail Extensions) gecodeerde BLOB met afbeeldingsgegevens, zoals Windows-metabestand, bitmap of OLE-gegevens. |
+| [Hyperlinks](../../aspose.diagram/pagesheet/hyperlinks/) { get; } | Bevat een verzameling van Hyperlink-elementen. |
+| [Layers](../../aspose.diagram/pagesheet/layers/) { get; } | Bevat een verzameling van Layer‑elementen. |
+| [LineStyle](../../aspose.diagram/pagesheet/linestyle/) { get; set; } | StyleSheet‑element waaruit de PageSheet lijnopmaak erft. |
+| [PageLayout](../../aspose.diagram/pagesheet/pagelayout/) { get; } | Bevat Diagram dat de paginalay-outinstellingen voor vormen en connectoren beheert, zoals de afstand tussen alle vormen op de pagina, de afstand tussen alle connectoren op de pagina en de routeringsstijl voor alle connectoren op de pagina. |
+| [PageProps](../../aspose.diagram/pagesheet/pageprops/) { get; } | Bevat Diagram dat paginaparameters regelt, zoals paginabreedte, -hoogte en schaal. |
 | [PrintProps](../../aspose.diagram/pagesheet/printprops/) { get; } | Bevat elementen die bepalen hoe de tekenpagina wordt opgemaakt (weergegeven) op de printerpagina. |
-| [Props](../../aspose.diagram/pagesheet/props/) { get; } | Bevat een verzameling Prop-elementen. |
+| [Props](../../aspose.diagram/pagesheet/props/) { get; } | Bevat een verzameling van Prop-elementen. |
 | [RulerGrid](../../aspose.diagram/pagesheet/rulergrid/) { get; } | Bevat elementen die de instellingen van de linialen en het raster van de pagina specificeren. |
-| [Scratchs](../../aspose.diagram/pagesheet/scratchs/) { get; } | Bevat een verzameling Scratch-elementen. |
-| [SmartTagDefs](../../aspose.diagram/pagesheet/smarttagdefs/) { get; } | Bevat een verzameling SmartTagDef-elementen. |
-| [TextStyle](../../aspose.diagram/pagesheet/textstyle/) { get; set; } | StyleSheet-element waarvan de PageSheet tekstopmaak overneemt. |
-| [UniqueID](../../aspose.diagram/pagesheet/uniqueid/) { get; set; } | Een GUID (globally unique identifier) voor het element. |
-| [Users](../../aspose.diagram/pagesheet/users/) { get; } | Bevat een verzameling gebruikerselementen. |
-| [XForm](../../aspose.diagram/pagesheet/xform/) { get; } | Bevat elementen die algemene positioneringsinformatie over een vorm specificeren. |
+| [Scratchs](../../aspose.diagram/pagesheet/scratchs/) { get; } | Bevat een verzameling van Scratch-elementen. |
+| [SmartTagDefs](../../aspose.diagram/pagesheet/smarttagdefs/) { get; } | Bevat een verzameling van SmartTagDef‑elementen. |
+| [TextStyle](../../aspose.diagram/pagesheet/textstyle/) { get; set; } | StyleSheet‑element waaruit de PageSheet tekstopmaak erft. |
+| [UniqueID](../../aspose.diagram/pagesheet/uniqueid/) { get; set; } | Een GUID (globaal unieke identifier) voor het element. |
+| [Users](../../aspose.diagram/pagesheet/users/) { get; } | Bevat een verzameling van User-elementen. |
+| [XForm](../../aspose.diagram/pagesheet/xform/) { get; } | Bevat elementen die algemene positioneringsinformatie over een shape specificeren. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Copy](../../aspose.diagram/pagesheet/copy/)(PageSheet) | Kopieert het paginablad van een bronobject. |
+| [Copy](../../aspose.diagram/pagesheet/copy/)(PageSheet) | Kopieert pagesheet van een bronobject. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Diagram](../../aspose.diagram/)
-* montage [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

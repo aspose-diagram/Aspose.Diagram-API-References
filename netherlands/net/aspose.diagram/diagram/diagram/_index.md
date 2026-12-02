@@ -1,14 +1,13 @@
 ---
-title: Diagram
-second_title: Aspose.Diagram voor .NET API-referentie
-description: De standaard constructeur.
+title: "Diagram.Diagram"
+second_title: "Aspose.Diagram voor .NET API-referentie"
+description: "Diagram-constructeur. De standaardconstructor"
 type: docs
-weight: 10
 url: /nl/net/aspose.diagram/diagram/diagram/
 ---
 ## Diagram() {#constructor}
 
-De standaard constructeur.
+De standaardconstructor.
 
 ```csharp
 public Diagram()
@@ -17,14 +16,14 @@ public Diagram()
 ### Zie ook
 
 * class [Diagram](../)
-* naamruimte [Aspose.Diagram](../../diagram/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string) {#constructor_4}
 
-Public class constructor, laadt het diagram uit het bestand.
+Publieke klasse‑constructor, laadt het diagram vanuit het bestand.
 
 ```csharp
 public Diagram(string filename)
@@ -37,14 +36,14 @@ public Diagram(string filename)
 ### Zie ook
 
 * class [Diagram](../)
-* naamruimte [Aspose.Diagram](../../diagram/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream) {#constructor_1}
 
-Constructor van de openbare klasse, laadt het diagram uit de stream.
+Publieke klasse‑constructor, laadt het diagram vanuit de stream.
 
 ```csharp
 public Diagram(Stream stream)
@@ -52,19 +51,19 @@ public Diagram(Stream stream)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | De datastroom. |
+| stroom | Stroom | De gegevensstroom. |
 
 ### Zie ook
 
 * class [Diagram](../)
-* naamruimte [Aspose.Diagram](../../diagram/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadFileFormat) {#constructor_5}
 
-Constructor van openbare klasse, laadt het diagram uit het bestand met behulp van een vooraf gedefinieerd formaat.
+Publieke klasse‑constructor, laadt het diagram vanuit het bestand met een vooraf gedefinieerd formaat.
 
 ```csharp
 public Diagram(string filename, LoadFileFormat format)
@@ -73,20 +72,20 @@ public Diagram(string filename, LoadFileFormat format)
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | filename | String | De bestandsnaam. |
-| format | LoadFileFormat | Het bestandsformaat. |
+| formaat | LoadFileFormat | Het bestandsformaat. |
 
 ### Zie ook
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* naamruimte [Aspose.Diagram](../../diagram/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadFileFormat) {#constructor_2}
 
-Constructor van openbare klasse, laadt het diagram uit de stream met behulp van een vooraf gedefinieerd formaat.
+Publieke klasse‑constructor, laadt het diagram vanuit de stream met een vooraf gedefinieerd formaat.
 
 ```csharp
 public Diagram(Stream stream, LoadFileFormat format)
@@ -94,21 +93,21 @@ public Diagram(Stream stream, LoadFileFormat format)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | De datastroom. |
-| format | LoadFileFormat | De data[`bestandsformaat laden`](../../loadfileformat/). |
+| stroom | Stroom | De gegevensstroom. |
+| format | LoadFileFormat | De gegevens [`load file format`](../../loadfileformat/). |
 
 ### Zie ook
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* naamruimte [Aspose.Diagram](../../diagram/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadOptions) {#constructor_6}
 
-Constructor van openbare klasse, laadt het diagram uit het bestand met behulp van vooraf gedefinieerde laadbestandsopties.
+Publieke klasse‑constructor, laadt het diagram vanuit het bestand met vooraf gedefinieerde laad‑bestandopties.
 
 ```csharp
 public Diagram(string filename, LoadOptions options)
@@ -117,20 +116,20 @@ public Diagram(string filename, LoadOptions options)
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | filename | String | De bestandsnaam. |
-| options | LoadOptions | De data[`laad opties`](../../loadoptions/). |
+| options | LoadOptions | De gegevens [`load options`](../../loadoptions/). |
 
 ### Zie ook
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* naamruimte [Aspose.Diagram](../../diagram/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadOptions) {#constructor_3}
 
-Constructor van de openbare klasse, laadt het diagram uit de stream met behulp van vooraf gedefinieerde laadbestandsopties.
+Publieke klasse‑constructor, laadt het diagram vanuit de stream met vooraf gedefinieerde laad‑bestandopties.
 
 ```csharp
 public Diagram(Stream stream, LoadOptions options)
@@ -138,14 +137,14 @@ public Diagram(Stream stream, LoadOptions options)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | De datastroom. |
-| options | LoadOptions | De data[`laad opties`](../../loadoptions/). |
+| stroom | Stroom | De gegevensstroom. |
+| options | LoadOptions | De gegevens [`load options`](../../loadoptions/). |
 
 ### Zie ook
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* naamruimte [Aspose.Diagram](../../diagram/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
