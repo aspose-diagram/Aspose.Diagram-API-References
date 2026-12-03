@@ -1,132 +1,131 @@
 ---
-title: AddMaster
-second_title: Aspose.Diagram for .NET API Referansı
-description: Masterın Adına veya NameU. ye göre kaynak diyagramdan diyagrama master ekler
+title: "Diagram.AddMaster"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Diagram yöntemi. Kaynak diyagramdan master'ı, master'ın Name veya NameU değeriyle diyagrama ekler"
 type: docs
-weight: 310
 url: /tr/net/aspose.diagram/diagram/addmaster/
 ---
 ## AddMaster(Diagram, string) {#addmaster}
 
-Master'ın Adına veya NameU. 'ye göre kaynak diyagramdan diyagrama master ekler
+Kaynak diyagramdan, master'ın Adı veya NameU'su ile diyagrama ekler.
 
 ```csharp
 public int AddMaster(Diagram srcDiagram, string masterName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| srcDiagram | Diagram | kaynak şeması. |
-| masterName | String | Master's Name veya NameU. |
+| srcDiagram | Diyagram | kaynak diyagram. |
+| masterName | Dize | Master'ın Adı veya NameU. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu diyagramdaki ana koleksiyon içindeki ana kimliğin benzersiz kimliği.
+Bu diyagramdaki master koleksiyonunda master'ın benzersiz kimliği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(Stream, string) {#addmaster_2}
 
-Master'ın Adına veya NameU. 'ye göre şablon akışından diyagrama master ekler
+Şablon akışından, master'ın Adı veya NameU'su ile diyagrama ekler.
 
 ```csharp
 public int AddMaster(Stream templateStream, string masterName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| templateStream | Stream | şablon akışı. |
-| masterName | String | Master's Name veya NameU. |
+| templateStream | Akış | şablon akışı. |
+| masterName | Dize | Master'ın Adı veya NameU. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu diyagramdaki ana koleksiyon içindeki ana kimliğin benzersiz kimliği.
+Bu diyagramdaki master koleksiyonunda master'ın benzersiz kimliği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(Stream, int) {#addmaster_1}
 
-Ana kimliğine göre şablon akışından diyagrama ana öğe ekler.
+Şablon akışından, master'ın kimliğiyle diyagrama ekler.
 
 ```csharp
 public int AddMaster(Stream templateStream, int masterID)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| templateStream | Stream | şablon akışı. |
-| masterID | Int32 | Şablondaki master koleksiyonu içindeki master'ın benzersiz kimliği. |
+| templateStream | Akış | şablon akışı. |
+| masterID | Int32 | Şablondaki master koleksiyonunda master'ın benzersiz kimliği. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu diyagramdaki ana koleksiyon içindeki ana kimliğin benzersiz kimliği.
+Bu diyagramdaki master koleksiyonunda master'ın benzersiz kimliği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(string, string) {#addmaster_4}
 
-Master'ın Adı veya NameU. ile şablon dosyasından diyagrama master ekler
+Şablon dosyasından, master'ın Adı veya NameU'su ile diyagrama ekler.
 
 ```csharp
 public int AddMaster(string templateFilePath, string masterName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| templateFilePath | String | Şablon dosyasının yolu (vdx, vst veya vsd formatında olabilir). |
-| masterName | String | Master's Name veya NameU. |
+| templateFilePath | Dize | Şablon dosyasının yolu (vdx, vst veya vsd formatında olabilir). |
+| masterName | Dize | Master'ın Adı veya NameU. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu diyagramdaki ana koleksiyon içindeki ana kimliğin benzersiz kimliği.
+Bu diyagramdaki master koleksiyonunda master'ın benzersiz kimliği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(string, int) {#addmaster_3}
 
-Ana kimliğine göre şablon dosyasından diyagrama ana bilgisayar ekler.
+Şablon dosyasından, master'ın kimliğiyle diyagrama ekler.
 
 ```csharp
 public int AddMaster(string templateFilePath, int masterID)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| templateFilePath | String | Şablon dosyasının yolu (vdx, vst veya vsd formatında olabilir). |
-| masterID | Int32 | Şablondaki master koleksiyonu içindeki master'ın benzersiz kimliği. |
+| templateFilePath | Dize | Şablon dosyasının yolu (vdx, vst veya vsd formatında olabilir). |
+| masterID | Int32 | Şablondaki master koleksiyonunda master'ın benzersiz kimliği. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Bu diyagramdaki ana koleksiyon içindeki ana kimliğin benzersiz kimliği.
+Bu diyagramdaki master koleksiyonunda master'ın benzersiz kimliği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

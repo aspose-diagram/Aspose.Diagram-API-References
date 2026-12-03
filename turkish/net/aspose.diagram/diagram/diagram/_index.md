@@ -1,151 +1,150 @@
 ---
-title: Diagram
-second_title: Aspose.Diagram for .NET API Referansı
-description: Default_Constructor
+title: "Diagram.Diagram"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Diagram yapıcı. Varsayılan yapıcı"
 type: docs
-weight: 10
 url: /tr/net/aspose.diagram/diagram/diagram/
 ---
 ## Diagram() {#constructor}
 
-Default_Constructor
+Varsayılan yapıcı.
 
 ```csharp
 public Diagram()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string) {#constructor_4}
 
-Genel sınıf yapıcısı, diyagramı dosyadan yükler.
+Public class constructor, dosyadan diyagramı yükler.
 
 ```csharp
 public Diagram(string filename)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | String | Dosya adı. |
+| filename | Dize | Dosya adı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream) {#constructor_1}
 
-Genel sınıf yapıcısı, diyagramı akıştan yükler.
+Public class constructor, akıştan diyagramı yükler.
 
 ```csharp
 public Diagram(Stream stream)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| stream | Stream | Veri akışı. |
+| akış | Akış | Veri akışı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadFileFormat) {#constructor_5}
 
-Genel sınıf oluşturucu, önceden tanımlanmış biçimi kullanarak diyagramı dosyadan yükler.
+Public class constructor, önceden tanımlı formatı kullanarak dosyadan diyagramı yükler.
 
 ```csharp
 public Diagram(string filename, LoadFileFormat format)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | String | Dosya adı. |
-| format | LoadFileFormat | Dosya biçimi. |
+| filename | Dize | Dosya adı. |
+| biçim | LoadFileFormat | Dosya biçimi. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadFileFormat) {#constructor_2}
 
-Genel sınıf yapıcısı, önceden tanımlanmış biçimi kullanarak diyagramı akıştan yükler.
+Public class constructor, önceden tanımlı formatı kullanarak akıştan diyagramı yükler.
 
 ```csharp
 public Diagram(Stream stream, LoadFileFormat format)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| stream | Stream | Veri akışı. |
-| format | LoadFileFormat | Veri[`dosya biçimini yükle`](../../loadfileformat/). |
+| akış | Akış | Veri akışı. |
+| format | LoadFileFormat | Veri [`load file format`](../../loadfileformat/). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadOptions) {#constructor_6}
 
-Genel sınıf oluşturucu, önceden tanımlanmış yükleme dosyası seçeneklerini kullanarak diyagramı dosyadan yükler.
+Public class constructor, önceden tanımlı dosya yükleme seçeneklerini kullanarak dosyadan diyagramı yükler.
 
 ```csharp
 public Diagram(string filename, LoadOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| filename | String | Dosya adı. |
-| options | LoadOptions | Veri[`yükleme seçenekleri`](../../loadoptions/). |
+| filename | Dize | Dosya adı. |
+| options | LoadOptions | Veri [`load options`](../../loadoptions/). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadOptions) {#constructor_3}
 
-Genel sınıf oluşturucu, önceden tanımlanmış yükleme dosyası seçeneklerini kullanarak diyagramı akıştan yükler.
+Public class constructor, önceden tanımlı dosya yükleme seçeneklerini kullanarak akıştan diyagramı yükler.
 
 ```csharp
 public Diagram(Stream stream, LoadOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| stream | Stream | Veri akışı. |
-| options | LoadOptions | Veri[`yükleme seçenekleri`](../../loadoptions/). |
+| akış | Akış | Veri akışı. |
+| options | LoadOptions | Veri [`load options`](../../loadoptions/). |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

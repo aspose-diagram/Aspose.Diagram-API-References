@@ -1,9 +1,8 @@
 ---
-title: FormatTxtCollection
-second_title: Aspose.Diagram for .NET API Referansı
-description: Bir şeklin metnini içeren FormatTxt koleksiyonu.
+title: "Sınıf FormatTxtCollection"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.FormatTxtCollection sınıfı. Şeklin metnini içeren FormatTxt koleksiyonu."
 type: docs
-weight: 1640
 url: /tr/net/aspose.diagram/formattxtcollection/
 ---
 ## FormatTxtCollection class
@@ -11,32 +10,57 @@ url: /tr/net/aspose.diagram/formattxtcollection/
 Bir şeklin metnini içeren FormatTxt koleksiyonu.
 
 ```csharp
-public class FormatTxtCollection : Collection
+public class FormatTxtCollection : Collection<FormatTxt>
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Koleksiyonda fiilen bulunan öğelerin sayısını alır. |
-| [Item](../../aspose.diagram/formattxtcollection/item/) { get; } | Belirtilen dizindeki öğeyi alır. |
-| [Text](../../aspose.diagram/formattxtcollection/text/) { get; } | Biçimlendirmeli bir şeklin metnini içerir. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
+| [Text](../../aspose.diagram/formattxtcollection/text/) { get; } | Şeklin metnini biçimlendirme ile içerir. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Add](../../aspose.diagram/formattxtcollection/add/)(FormatTxt) | Koleksiyona FormatTxt nesnesini ekleyin. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Koleksiyondaki tüm öğeleri kaldırır. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Jenerik olmayan bir koleksiyon üzerinde basit yinelemeyi destekler. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Koleksiyonda mevcut bir öğedir. |
-| [Remove](../../aspose.diagram/formattxtcollection/remove/)(FormatTxt) | Koleksiyondan FormatTxt nesnesini kaldırın. |
-| [SetWholeText](../../aspose.diagram/formattxtcollection/setwholetext/)(string) | Bir şeklin metnini biçimlendirmeden ayarlayın. |
+| [Add](../../aspose.diagram/formattxtcollection/add/)(FormatTxt) | FormatTxt nesnesini koleksiyona ekle. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(FormatTxt) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(FormatTxt, IComparer&lt;FormatTxt&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, FormatTxt, IComparer&lt;FormatTxt&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(FormatTxt) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(FormatTxt[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(FormatTxt[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, FormatTxt[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;FormatTxt&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;FormatTxt&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;FormatTxt&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;FormatTxt&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;FormatTxt&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;FormatTxt&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;FormatTxt&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;FormatTxt&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;FormatTxt&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;FormatTxt&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(FormatTxt) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(FormatTxt, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(FormatTxt, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(FormatTxt) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(FormatTxt, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(FormatTxt, int, int) |  |
+| [Remove](../../aspose.diagram/formattxtcollection/remove/)(FormatTxt) | FormatTxt nesnesini koleksiyondan kaldır. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
+| [SetWholeText](../../aspose.diagram/formattxtcollection/setwholetext/)(string) | Şeklin metnini biçimlendirme olmadan ayarla. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Collection](../collection/)
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [FormatTxt](../formattxt/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

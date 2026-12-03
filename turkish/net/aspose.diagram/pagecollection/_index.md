@@ -1,9 +1,8 @@
 ---
-title: PageCollection
-second_title: Aspose.Diagram for .NET API Referansı
-description: Sayfa koleksiyonu.
+title: "Sınıf PageCollection"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.PageCollection sınıfı. Sayfa koleksiyonu"
 type: docs
-weight: 2500
 url: /tr/net/aspose.diagram/pagecollection/
 ---
 ## PageCollection class
@@ -11,33 +10,58 @@ url: /tr/net/aspose.diagram/pagecollection/
 Sayfa koleksiyonu.
 
 ```csharp
-public class PageCollection : Collection, IDisposable
+public class PageCollection : Collection<Page>, IDisposable
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Koleksiyonda fiilen bulunan öğelerin sayısını alır. |
-| [Item](../../aspose.diagram/pagecollection/item/) { get; } | Belirtilen dizindeki öğeyi alır. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Add](../../aspose.diagram/pagecollection/add/)(Page) | Sayfayı koleksiyona ekleyin. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Koleksiyondaki tüm öğeleri kaldırır. |
-| [Dispose](../../aspose.diagram/pagecollection/dispose/)() | Yönetilmeyen kaynakları serbest bırakma, serbest bırakma veya sıfırlama ile ilişkili uygulama tanımlı görevleri gerçekleştirir. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Jenerik olmayan bir koleksiyon üzerinde basit yinelemeyi destekler. |
+| [Add](../../aspose.diagram/pagecollection/add/)(Page) | Sayfayı koleksiyona ekle. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Page) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Page, IComparer&lt;Page&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, Page, IComparer&lt;Page&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(Page) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Page[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Page[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, Page[], int, int) |  |
+| [Dispose](../../aspose.diagram/pagecollection/dispose/)() | Uygulama tanımlı, yönetilmeyen kaynakların serbest bırakılması, salınması veya sıfırlanmasıyla ilgili görevleri yürütür. |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;Page&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;Page&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;Page&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;Page&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;Page&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;Page&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;Page&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;Page&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;Page&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;Page&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
 | [GetPage](../../aspose.diagram/pagecollection/getpage/#getpage)(int) | Belirtilen ID'deki öğeyi alır. |
-| [GetPage](../../aspose.diagram/pagecollection/getpage/#getpage_1)(string) | Belirtilen addaki öğeyi alır. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Koleksiyonda mevcut bir öğedir. |
-| [Remove](../../aspose.diagram/pagecollection/remove/)(Page) | Sayfayı koleksiyondan kaldırın. |
+| [GetPage](../../aspose.diagram/pagecollection/getpage/#getpage_1)(string) | Belirtilen isimdeki öğeyi alır. |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Page) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Page, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Page, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Page) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Page, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Page, int, int) |  |
+| [Remove](../../aspose.diagram/pagecollection/remove/)(Page) | Sayfayı koleksiyondan kaldır. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Collection](../collection/)
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [Page](../page/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

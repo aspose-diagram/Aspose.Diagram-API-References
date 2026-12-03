@@ -1,48 +1,47 @@
 ---
-title: UnknownControl
-second_title: Aspose.Diagram for .NET API Referansı
-description: Bilinmeyen kontrol.
+title: "Class UnknownControl"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.ActiveXControls.UnknownControl class. Bilinmeyen kontrol"
 type: docs
-weight: 340
 url: /tr/net/aspose.diagram.activexcontrols/unknowncontrol/
 ---
 ## UnknownControl class
 
-Bilinmeyen kontrol.
+Bilinmeyen denetim.
 
 ```csharp
 public class UnknownControl : ActiveXControl
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Arka planın ole rengini alır ve ayarlar. |
-| override [Data](../../aspose.diagram.activexcontrols/unknowncontrol/data/) { get; } | Kontrolün ikili verilerini alır ve ayarlar. |
+| override [Data](../../aspose.diagram.activexcontrols/unknowncontrol/data/) { get; } | Denetimin ikili verisini alır ve ayarlar. |
 | virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Ön planın ole rengini alır ve ayarlar. |
-| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Kontrolün yüksekliğini nokta birimi cinsinden alır ve ayarlar. |
-| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Odaklandıkça denetim için Giriş Yöntemi Düzenleyicisinin varsayılan çalışma zamanı modunu alır ve ayarlar. |
-| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Denetimin tüm içeriğini görüntülemek için otomatik olarak yeniden boyutlandırılıp boyutlandırılmayacağını belirtir. |
-| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | Denetimin odağı alıp alamayacağını ve kullanıcı tarafından oluşturulan olaylara yanıt verip veremeyeceğini belirtir. |
+| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Denetimin yüksekliğini puan biriminde alır ve ayarlar. |
+| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Denetim odaklandığında Input Method Editor'ün varsayılan çalışma zamanı modunu alır ve ayarlar. |
+| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Denetimin tüm içeriğini göstermek için otomatik olarak yeniden boyutlandırılıp yeniden boyutlandırılmayacağını gösterir. |
+| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | Denetimin odağı alıp kullanıcı tarafından oluşturulan olaylara yanıt verip veremeyeceğini gösterir. |
 | [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | Denetimdeki verilerin düzenleme için kilitli olup olmadığını gösterir. |
-| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | Kontrolün şeffaf olup olmadığını gösterir. |
-| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Kontrol için fare işaretçisi olarak görüntülenecek özel bir simge alır ve ayarlar. |
-| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Kontrol için fare işaretçisi olarak görüntülenen simge türünü alır ve ayarlar. |
-| [PersistenceType](../../aspose.diagram.activexcontrols/unknowncontrol/persistencetype/) { get; } | Bir ActiveX kontrolünü devam ettirmek için kalıcılık yöntemini alır. |
+| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | Denetimin şeffaf olup olmadığını gösterir. |
+| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Denetim için fare imleci olarak gösterilecek özel bir simgeyi alır ve ayarlar. |
+| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Denetim için fare imleci olarak gösterilen simge türünü alır ve ayarlar. |
+| [PersistenceType](../../aspose.diagram.activexcontrols/unknowncontrol/persistencetype/) { get; } | Bir ActiveX kontrolünü kalıcı kılmak için kullanılan kalıcılık yöntemini alır. |
 | override [Type](../../aspose.diagram.activexcontrols/unknowncontrol/type/) { get; } | ActiveX denetiminin türünü alır. |
-| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Nokta biriminde kontrolün genişliğini alır ve ayarlar. |
+| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Denetimin genişliğini nokta biriminde alır ve ayarlar. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [GetRelationshipData](../../aspose.diagram.activexcontrols/unknowncontrol/getrelationshipdata/)(string) | İlişki verilerini alır. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [ActiveXControl](../activexcontrol/)
-* ad alanı [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
-* toplantı [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

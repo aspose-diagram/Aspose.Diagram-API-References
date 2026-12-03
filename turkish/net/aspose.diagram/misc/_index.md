@@ -1,49 +1,48 @@
 ---
-title: Misc
-second_title: Aspose.Diagram for .NET API Referansı
-description: Seçim vurgulamayı ve görünürlüğü kontrol edenler gibi çeşitli şekil ve grup öğelerini içerir.
+title: "Sınıf Misc"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.Misc sınıfı. Şekil ve grupların seçim vurgulama ve görünürlüğünü kontrol eden öğeler gibi çeşitli öğeleri içerir."
 type: docs
-weight: 2360
 url: /tr/net/aspose.diagram/misc/
 ---
 ## Misc class
 
-Seçim vurgulamayı ve görünürlüğü kontrol edenler gibi çeşitli şekil ve grup öğelerini içerir.
+Seçim vurgulama ve görünürlüğü kontrol edenler gibi şekil ve grup öğelerinin çeşitli bileşenlerini içerir.
 
 ```csharp
 public class Misc
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [BegTrigger](../../aspose.diagram/misc/begtrigger/) { get; } | Başka bir şekille bağlantısını sürdürmek için 1-B şeklin başlangıç noktasının taşınıp taşınmayacağını belirleyen, Microsoft Visio tarafından oluşturulan bir tetikleyici formül içerir. |
+| [BegTrigger](../../aspose.diagram/misc/begtrigger/) { get; } | Microsoft Visio tarafından oluşturulan bir tetikleme formülünü içerir; bu formül, bir 1-D şeklin başlangıç noktasının başka bir şekle bağlantısını sürdürmek için hareket edip etmeyeceğini belirler. |
 | [Calendar](../../aspose.diagram/misc/calendar/) { get; } | Özel özellikler, metin alanları ve öğe formülleri için kullanılan takvimi belirler. |
-| [Comment](../../aspose.diagram/misc/comment/) { get; } | Bir şekil için dize biçiminde yorum metnini içerir. |
-| [Del](../../aspose.diagram/misc/del/) { get; set; } | Öğenin yerel olarak silinip silinmediğini gösteren bir işaret. 1 değeri, öğenin yerel olarak silindiğini gösterir. |
-| [DropOnPageScale](../../aspose.diagram/misc/droponpagescale/) { get; } | Çizim sayfasına bırakıldığında şeklin ölçeklenme yüzdesini belirler. |
-| [DynFeedback](../../aspose.diagram/misc/dynfeedback/) { get; } | Kullanıcılara bir bağlayıcıyı sürüklediklerinde sağlanan görsel geri bildirimin türünü belirtir |
-| [EndTrigger](../../aspose.diagram/misc/endtrigger/) { get; } | Microsoft Visio tarafından oluşturulan bir tetikleyici formül içerir. Bu tetikleyici formül, başka bir şekille bağlantısını sürdürmek için 1 boyutlu bir şeklin bitiş noktasının taşınıp taşınmayacağını belirler. |
-| [GlueType](../../aspose.diagram/misc/gluetype/) { get; } | Bir shape öğesine bağlanırken dinamik (şekilden şekle) yapıştırıcıya izin verilip verilmediğini belirtir. |
-| [HideText](../../aspose.diagram/misc/hidetext/) { get; } | Bir şeklin metnini gizler. HideText öğesini 0. olarak belirleyene kadar değişiklikler görünmese de, metin bloğundaki metni görüntüleyebilir, özellikleri düzenleyebilir ve metne stiller uygulayabilirsiniz. |
-| [IsDropSource](../../aspose.diagram/misc/isdropsource/) { get; } | Şeklin group üzerine bırakılarak bir gruba eklenip eklenemeyeceğini belirtir. |
-| [IsReplaceLockShapeData](../../aspose.diagram/misc/isreplacelockshapedata/) { get; } | Ana şekildeki belirtilen hücrelerin değerlerinin, şekil değiştirme işlemi sırasında değiştirilen şeklin değerlerinin (yerel değerler dahil) üzerine yazıp yazmadığını gösterir. |
-| [LangID](../../aspose.diagram/misc/langid/) { get; } | Hücre formülünün, metnin, özel özelliğin veya yorumun girildiği dilin yerel ayar kimliğini (LCID) belirtir. |
-| [LocalizeMerge](../../aspose.diagram/misc/localizemerge/) { get; } | Belgeler arasında kopyalandıklarında şekillerin yerelleştirilip yerelleştirilmediğini (LangIDelement değerlerinin sıfırlanıp sıfırlanmadığını) belirler. |
-| [NoAlignBox](../../aspose.diagram/misc/noalignbox/) { get; } | Şekil seçildiğinde seçim dikdörtgeninin görüntülenip görüntülenmeyeceğini belirtir. |
-| [NoCtlHandles](../../aspose.diagram/misc/noctlhandles/) { get; } | Şekil seçildiğinde kontrol tutamaçlarının görüntülenip görüntülenmeyeceğini belirtir. |
-| [NoLiveDynamics](../../aspose.diagram/misc/nolivedynamics/) { get; } | Bir şeklin, kullanıcı üzerinde değişiklik yaptıkça dinamik olarak yeniden boyutlandırılacağını veya döndürüleceğini belirtir. |
-| [NonPrinting](../../aspose.diagram/misc/nonprinting/) { get; } | Seçilen şeklin yazdırılıp yazdırılamayacağını belirtir. |
-| [NoObjHandles](../../aspose.diagram/misc/noobjhandles/) { get; } | Şekil seçildiğinde seçim tutamaçlarının görüntülenip görüntülenmeyeceğini belirtir. |
-| [ObjType](../../aspose.diagram/misc/objtype/) { get; } | Çizim sayfasında şekilleri düzenlemek için Microsoft Visio kullandığınızda, nesnelerin diyagramlarda yerleştirilebilir mi yoksa yönlendirilebilir mi olduğunu belirtir. |
-| [ShapeKeywords](../../aspose.diagram/misc/shapekeywords/) { get; } | Özel ana şekillere atanmış arama anahtar sözcüklerini içerir. |
-| [UpdateAlignBox](../../aspose.diagram/misc/updatealignbox/) { get; } | Bir kontrol kolu hareket ettirildiğinde şeklin seçim dikdörtgeninin yeniden hesaplanıp hesaplanmayacağını belirtir. |
-| [WalkPreference](../../aspose.diagram/misc/walkpreference/) { get; } | Şekil belirsiz bir konuma taşındığında, 1 boyutlu bir şeklin uç noktasının dinamik yapıştırıcı kullanılarak yapıştırıldığı şekildeki yatay veya dikey bir bağlantı noktasına hareket edip etmediğini belirtir. |
+| [Comment](../../aspose.diagram/misc/comment/) { get; } | Bir şekil için yorum metnini dize biçiminde içerir. |
+| [Del](../../aspose.diagram/misc/del/) { get; set; } | Öğenin yerel olarak silinip silinmediğini gösteren bir bayrak. 1 değeri, öğenin yerel olarak silindiğini gösterir. |
+| [DropOnPageScale](../../aspose.diagram/misc/droponpagescale/) { get; } | Bir şekil çizim sayfasına bırakıldığında ölçeklendirileceği yüzdeyi belirler. |
+| [DynFeedback](../../aspose.diagram/misc/dynfeedback/) { get; } | Kullanıcıların bir bağlayıcıyı sürüklediğinde sağlanan görsel geri bildirim türünü belirtir. |
+| [EndTrigger](../../aspose.diagram/misc/endtrigger/) { get; } | Microsoft Visio tarafından oluşturulan bir tetikleme formülünü içerir. Bu tetikleme formülü, bir 1-D şeklin uç noktasının başka bir şekle bağlantısını sürdürmek için hareket edip etmeyeceğini belirler. |
+| [GlueType](../../aspose.diagram/misc/gluetype/) { get; } | Bir şekle bağlanırken dinamik (şekil-şekil) yapışkanın izin verilip verilmeyeceğini belirtir. |
+| [HideText](../../aspose.diagram/misc/hidetext/) { get; } | Bir şeklin metnini gizler. Metni görüntüleyebilir, özellikleri düzenleyebilir ve metin bloğundaki metne stiller uygulayabilirsiniz; ancak değişiklikler HideText öğesini 0 olarak belirtinceye kadar görünmez. |
+| [IsDropSource](../../aspose.diagram/misc/isdropsource/) { get; } | Şeklin, grup üzerine bırakılarak bir gruba eklenip eklenemeyeceğini belirtir. |
+| [IsReplaceLockShapeData](../../aspose.diagram/misc/isreplacelockshapedata/) { get; } | Bir şekil değiştirme işlemi sırasında, ana şekildeki belirtilen hücrelerin değerlerinin (yerel değerler dahil) değiştirilen şeklin değerlerinin üzerine yazılıp yazılmayacağını gösterir. |
+| [LangID](../../aspose.diagram/misc/langid/) { get; } | Hücre formülü, metin, özel özellik veya yorumun girildiği dilin yerel kimliğini (LCID) gösterir. |
+| [LocalizeMerge](../../aspose.diagram/misc/localizemerge/) { get; } | Şekillerin belgeler arasında kopyalandığında yerelleştirilip yerelleştirilmeyeceğini (LangID öğelerinin sıfırlanıp sıfırlanmayacağını) belirler. |
+| [NoAlignBox](../../aspose.diagram/misc/noalignbox/) { get; } | Şekil seçildiğinde seçim dikdörtgeninin gösterilip gösterilmeyeceğini belirtir. |
+| [NoCtlHandles](../../aspose.diagram/misc/noctlhandles/) { get; } | Şekil seçildiğinde kontrol tutamaçlarının gösterilip gösterilmeyeceğini belirtir. |
+| [NoLiveDynamics](../../aspose.diagram/misc/nolivedynamics/) { get; } | Kullanıcı şekli manipüle ederken şeklin dinamik olarak yeniden boyutlandırılıp döndürülüp döndürülmeyeceğini belirtir. |
+| [NonPrinting](../../aspose.diagram/misc/nonprinting/) { get; } | Seçili bir şeklin yazdırılıp yazdırılamayacağını belirtir. |
+| [NoObjHandles](../../aspose.diagram/misc/noobjhandles/) { get; } | Şekil seçildiğinde seçim tutamaçlarının gösterilip gösterilmeyeceğini belirtir. |
+| [ObjType](../../aspose.diagram/misc/objtype/) { get; } | Microsoft Visio'yu kullanarak şekilleri çizim sayfasına yerleştirirken nesnelerin diyagramlarda yerleştirilebilir mi yoksa yönlendirilebilir mi olduğunu belirtir. |
+| [ShapeKeywords](../../aspose.diagram/misc/shapekeywords/) { get; } | Özel ana şekillere atanmış arama anahtar kelimelerini içerir. |
+| [UpdateAlignBox](../../aspose.diagram/misc/updatealignbox/) { get; } | Bir kontrol tutamağı hareket ettirildiğinde şeklin seçim dikdörtgeninin yeniden hesaplanıp hesaplanmayacağını belirtir. |
+| [WalkPreference](../../aspose.diagram/misc/walkpreference/) { get; } | Bir 1-D şeklin uç noktasının, şekil belirsiz bir konuma taşındığında dinamik yapıştırma kullanılarak yapıştığı şeklin yatay veya dikey bağlantı noktasına hareket edip etmeyeceğini belirtir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
