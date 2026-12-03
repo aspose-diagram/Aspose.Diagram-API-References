@@ -1,0 +1,32 @@
+﻿---
+title: clone method
+second_title: Aspose.Diagram for Python via .NET API References
+description: 
+type: docs
+weight: 20
+url: /id/python-net/aspose.diagram/relmoveto/clone/
+is_root: false
+---
+
+## clone() {#}
+
+Creates deep copy of this instance.
+
+### Returns 
+
+
+
+
+
+```python
+def clone(self):
+    ...
+```
+
+
+
+
+
+### See Also
+* module [aspose.diagram](../../)
+* class [RelMoveTo](/diagram/python-net/aspose.diagram/relmoveto)
