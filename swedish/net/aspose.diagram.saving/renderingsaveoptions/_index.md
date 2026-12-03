@@ -1,14 +1,13 @@
 ---
-title: RenderingSaveOptions
-second_title: Aspose.Diagram för .NET API-referens
-description: Detta är en abstrakt basklass för klasser som tillåter användaren att ange ytterligare alternativ när ett diagram sparas i ett visst format.
+title: "Klass RenderingSaveOptions"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "Aspose.Diagram.Saving.RenderingSaveOptions-klass. Detta är en abstrakt basklass för klasser som låter användaren ange ytterligare alternativ när ett diagram sparas i ett specifikt format"
 type: docs
-weight: 3450
 url: /sv/net/aspose.diagram.saving/renderingsaveoptions/
 ---
 ## RenderingSaveOptions class
 
-Detta är en abstrakt basklass för klasser som tillåter användaren att ange ytterligare alternativ när ett diagram sparas i ett visst format.
+Detta är en abstrakt basklass för klasser som tillåter användaren att ange ytterligare alternativ när ett diagram sparas i ett specifikt format.
 
 ```csharp
 public abstract class RenderingSaveOptions : SaveOptions
@@ -16,23 +15,24 @@ public abstract class RenderingSaveOptions : SaveOptions
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Area](../../aspose.diagram.saving/renderingsaveoptions/area/) { get; set; } | Hämtar eller ställer in området för formerna kommer att sparas . |
-| virtual [DefaultFont](../../aspose.diagram.saving/saveoptions/defaultfont/) { get; set; } | När tecknen i diagrammet är unicode och inte är inställda med korrekt teckensnittsvärde eller typsnittet inte är installerat lokalt, kan de visas som block i pdf, bild eller XPS. Ställ in standardfont som MingLiu eller MS Gothic för att visa dessa tecken. |
-| [EmfRenderSetting](../../aspose.diagram.saving/renderingsaveoptions/emfrendersetting/) { get; set; } | Inställning för rendering av Emf-metafil. |
-| [EnlargePage](../../aspose.diagram.saving/renderingsaveoptions/enlargepage/) { get; set; } | Anger om förstora sidan . |
-| [ExportGuideShapes](../../aspose.diagram.saving/renderingsaveoptions/exportguideshapes/) { get; set; } | Definierar om du behöver exportera guideformerna eller inte. |
-| [IsExportComments](../../aspose.diagram.saving/renderingsaveoptions/isexportcomments/) { get; set; } | Definierar om kommentarerna behöver exporteras eller inte. |
-| [PageSize](../../aspose.diagram.saving/renderingsaveoptions/pagesize/) { get; set; } | Hämtar eller ställer in sidstorleken för de genererade bilderna. Kan vara[`PageSize`](../pagesize/) eller null. |
-| virtual [SaveFormat](../../aspose.diagram.saving/saveoptions/saveformat/) { get; set; } | Anger formatet som dokumentet kommer att sparas i om detta sparaalternativ-objekt används. |
-| [Shapes](../../aspose.diagram.saving/renderingsaveoptions/shapes/) { get; set; } | Hämtar eller ställer in former att rendera. Standardantalet är 0. |
-| [WarningCallback](../../aspose.diagram.saving/saveoptions/warningcallback/) { get; set; } | Får eller ställer in varningsåteruppringning. |
+| [Area](../../aspose.diagram.saving/renderingsaveoptions/area/) { get; set; } | Hämtar eller anger området som formerna kommer att sparas. |
+| [Bookmark](../../aspose.diagram.saving/renderingsaveoptions/bookmark/) { get; set; } |  |
+| virtual [DefaultFont](../../aspose.diagram.saving/saveoptions/defaultfont/) { get; set; } | När tecken i diagrammet är Unicode och inte har rätt teckensnittsvärde eller teckensnittet inte är installerat lokalt, kan de visas som block i pdf, bild eller XPS. Ange DefaultFont, till exempel MingLiu eller MS Gothic, för att visa dessa tecken. |
+| [EmfRenderSetting](../../aspose.diagram.saving/renderingsaveoptions/emfrendersetting/) { get; set; } | Inställning för rendering av Emf‑metafil. |
+| [EnlargePage](../../aspose.diagram.saving/renderingsaveoptions/enlargepage/) { get; set; } | Anger om sidan ska förstoras. |
+| [ExportGuideShapes](../../aspose.diagram.saving/renderingsaveoptions/exportguideshapes/) { get; set; } | Definierar om guideformer ska exporteras eller inte. |
+| [IsExportComments](../../aspose.diagram.saving/renderingsaveoptions/isexportcomments/) { get; set; } | Definierar om kommentarer ska exporteras. |
+| [PageSize](../../aspose.diagram.saving/renderingsaveoptions/pagesize/) { get; set; } | Hämtar eller anger sidstorleken för de genererade bilderna. Kan vara [`PageSize`](../pagesize/) eller null. |
+| virtual [SaveFormat](../../aspose.diagram.saving/saveoptions/saveformat/) { get; set; } | Anger formatet som dokumentet ska sparas i om detta spara-alternativobjekt används. |
+| [Shapes](../../aspose.diagram.saving/renderingsaveoptions/shapes/) { get; set; } | Hämtar eller anger former som ska renderas. Standardantalet är 0. |
+| [WarningCallback](../../aspose.diagram.saving/saveoptions/warningcallback/) { get; set; } | Hämtar eller anger varnings‑callback. |
 
 ### Se även
 
 * class [SaveOptions](../saveoptions/)
-* namnutrymme [Aspose.Diagram.Saving](../../aspose.diagram.saving/)
-* hopsättning [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.Saving](../../aspose.diagram.saving/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

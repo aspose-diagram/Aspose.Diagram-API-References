@@ -1,14 +1,13 @@
 ---
-title: AddMaster
-second_title: Aspose.Diagram för .NET API-referens
-description: Lägger till master till diagram från källdiagram efter masters namn eller NameU.
+title: "Diagram.AddMaster"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "Diagram metod. Lägger till master i diagrammet från källdiagrammet via masterns Name eller NameU"
 type: docs
-weight: 310
 url: /sv/net/aspose.diagram/diagram/addmaster/
 ---
 ## AddMaster(Diagram, string) {#addmaster}
 
-Lägger till master till diagram från källdiagram efter masters namn eller NameU.
+Lägger till master i diagrammet från källdiagrammet med masterens Name eller NameU.
 
 ```csharp
 public int AddMaster(Diagram srcDiagram, string masterName)
@@ -17,23 +16,23 @@ public int AddMaster(Diagram srcDiagram, string masterName)
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
 | srcDiagram | Diagram | källdiagram. |
-| masterName | String | Mästarens namn eller NamnU. |
+| masterName | Sträng | Mästarens namn eller NameU. |
 
 ### Returvärde
 
-Masterns unika ID inom mastersamlingen i detta diagram.
+Det unika ID:t för master inom master-samlingen i detta diagram.
 
 ### Se även
 
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(Stream, string) {#addmaster_2}
 
-Lägger till master till diagram från mallström efter masters namn eller NamnU.
+Lägger till master i diagrammet från mallströmmen med masterens Name eller NameU.
 
 ```csharp
 public int AddMaster(Stream templateStream, string masterName)
@@ -41,24 +40,24 @@ public int AddMaster(Stream templateStream, string masterName)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| templateStream | Stream | mallström. |
-| masterName | String | Mästarens namn eller NamnU. |
+| templateStream | Ström | mallström. |
+| masterName | Sträng | Mästarens namn eller NameU. |
 
 ### Returvärde
 
-Masterns unika ID inom mastersamlingen i detta diagram.
+Det unika ID:t för master inom master-samlingen i detta diagram.
 
 ### Se även
 
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(Stream, int) {#addmaster_1}
 
-Lägger till master till diagram från mallström efter masters ID.
+Lägger till master i diagrammet från mallströmmen med masterens ID.
 
 ```csharp
 public int AddMaster(Stream templateStream, int masterID)
@@ -66,24 +65,24 @@ public int AddMaster(Stream templateStream, int masterID)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| templateStream | Stream | mallström. |
-| masterID | Int32 | Det unika ID:t för master inom masters samling i mall. |
+| templateStream | Ström | mallström. |
+| masterID | Int32 | Det unika ID:t för master inom master-samlingen i mallen. |
 
 ### Returvärde
 
-Masterns unika ID inom mastersamlingen i detta diagram.
+Det unika ID:t för master inom master-samlingen i detta diagram.
 
 ### Se även
 
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(string, string) {#addmaster_4}
 
-Lägger till master till diagram från mallfil efter masters namn eller NamnU.
+Lägger till master i diagrammet från mallfilen med masterens Name eller NameU.
 
 ```csharp
 public int AddMaster(string templateFilePath, string masterName)
@@ -91,24 +90,24 @@ public int AddMaster(string templateFilePath, string masterName)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| templateFilePath | String | Sökväg till mallfil (kan vara vdx-, vst- eller vsd-format). |
-| masterName | String | Mästarens namn eller NamnU. |
+| templateFilePath | Sträng | Sökväg till mallfil (kan vara vdx-, vst- eller vsd-format). |
+| masterName | Sträng | Mästarens namn eller NameU. |
 
 ### Returvärde
 
-Masterns unika ID inom mastersamlingen i detta diagram.
+Det unika ID:t för master inom master-samlingen i detta diagram.
 
 ### Se även
 
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(string, int) {#addmaster_3}
 
-Lägger till master till diagram från mallfil efter masters ID.
+Lägger till master i diagrammet från mallfilen med masterens ID.
 
 ```csharp
 public int AddMaster(string templateFilePath, int masterID)
@@ -116,17 +115,17 @@ public int AddMaster(string templateFilePath, int masterID)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| templateFilePath | String | Sökväg till mallfil (kan vara vdx-, vst- eller vsd-format). |
-| masterID | Int32 | Det unika ID:t för master inom masters samling i mall. |
+| templateFilePath | Sträng | Sökväg till mallfil (kan vara vdx-, vst- eller vsd-format). |
+| masterID | Int32 | Det unika ID:t för master inom master-samlingen i mallen. |
 
 ### Returvärde
 
-Masterns unika ID inom mastersamlingen i detta diagram.
+Det unika ID:t för master inom master-samlingen i detta diagram.
 
 ### Se även
 
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,14 +1,13 @@
 ---
-title: SmartTagDef
-second_title: Aspose.Diagram för .NET API-referens
-description: Innehåller element som innehåller information för varje smart tagg som definierats för en form eller sida.
+title: "Klass SmartTagDef"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "Aspose.Diagram.SmartTagDef klass. Innehåller element som innehåller information för varje smart tag som definierats för en form eller sida"
 type: docs
-weight: 3750
 url: /sv/net/aspose.diagram/smarttagdef/
 ---
 ## SmartTagDef class
 
-Innehåller element som innehåller information för varje smart tagg som definierats för en form eller sida.
+Innehåller element som innehåller information för varje smart tag som definierats för en form eller sida.
 
 ```csharp
 public class SmartTagDef
@@ -16,31 +15,31 @@ public class SmartTagDef
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [SmartTagDef](smarttagdef/)() | Konstruktör. |
+| [SmartTagDef](smarttagdef/)() | Konstruktor. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ButtonFace](../../aspose.diagram/smarttagdef/buttonface/) { get; } | Den innehåller ID för knappansiktsbilden som visas på smart-taggen-knappen. |
-| [Del](../../aspose.diagram/smarttagdef/del/) { get; set; } | En flagga som indikerar om elementet har tagits bort lokalt. Ett värde på 1 indikerar att elementet togs bort lokalt. |
-| [Description](../../aspose.diagram/smarttagdef/description/) { get; } | Beskrivningselement innehåller en sträng som beskriver den smarta taggen, som visas som ett verktygstips när användaren pausar musen över taggen. |
-| [Disabled](../../aspose.diagram/smarttagdef/disabled/) { get; } | Inaktiverat element avgör om den smarta taggen visas i ritfönstret. |
-| [DisplayMode](../../aspose.diagram/smarttagdef/displaymode/) { get; } | DisplayMode-elementet avgör om den smarta taggen visas när användaren pausar musen över taggen, när formen väljs eller hela tiden. |
-| [ID](../../aspose.diagram/smarttagdef/id/) { get; set; } | Elementets unika ID i dess överordnade element. |
+| [ButtonFace](../../aspose.diagram/smarttagdef/buttonface/) { get; } | Den innehåller ID:t för knappens ansiktsbild som visas på smart‑tag‑knappen. |
+| [Del](../../aspose.diagram/smarttagdef/del/) { get; set; } | En flagga som indikerar om elementet har raderats lokalt. Ett värde på 1 indikerar att elementet raderades lokalt. |
+| [Description](../../aspose.diagram/smarttagdef/description/) { get; } | Description‑elementet innehåller en sträng som beskriver smart‑taggen, som visas som ett verktygstips när användaren håller musen över taggen. |
+| [Disabled](../../aspose.diagram/smarttagdef/disabled/) { get; } | Disabled‑elementet bestämmer om smart‑taggen visas i ritfönstret. |
+| [DisplayMode](../../aspose.diagram/smarttagdef/displaymode/) { get; } | DisplayMode‑elementet bestämmer om smart‑taggen visas när användaren håller musen över taggen, när formen är markerad, eller hela tiden. |
+| [ID](../../aspose.diagram/smarttagdef/id/) { get; set; } | Det unika ID:t för elementet inom dess överordnade element. |
 | [Name](../../aspose.diagram/smarttagdef/name/) { get; set; } | Namnet på elementet. |
 | [NameU](../../aspose.diagram/smarttagdef/nameu/) { get; set; } | Det universella namnet på elementet. |
-| [TagName](../../aspose.diagram/smarttagdef/tagname/) { get; } | Den innehåller namnet på den smarta taggen som används som en nyckel för att associera den smarta taggen med dess åtgärder. |
-| [X](../../aspose.diagram/smarttagdef/x/) { get; } | X-koordinatpositionen i formens lokala koordinater som den smarta etikettknappen är placerad runt. |
-| [XJustify](../../aspose.diagram/smarttagdef/xjustify/) { get; } | X-offset för smart-tagg-knappen i förhållande till punkten som definieras av X- och Y-elementen. |
-| [Y](../../aspose.diagram/smarttagdef/y/) { get; } | Y-koordinatpositionen i formens lokala koordinater som den smarta etikettknappen är placerad runt. |
-| [YJustify](../../aspose.diagram/smarttagdef/yjustify/) { get; } | Anger y-offset för smart-tagg-knappen i förhållande till punkten som definieras av X- och Y-elementen. |
+| [TagName](../../aspose.diagram/smarttagdef/tagname/) { get; } | Den innehåller namnet på smart‑taggen som används som nyckel för att associera smart‑taggen med dess åtgärder. |
+| [X](../../aspose.diagram/smarttagdef/x/) { get; } | X‑koordinatpositionen i formens lokala koordinater runt vilken smart‑tag‑knappen placeras. |
+| [XJustify](../../aspose.diagram/smarttagdef/xjustify/) { get; } | X‑offseten för smart‑tag‑knappen relativt till punkten som definieras av X‑ och Y‑elementen. |
+| [Y](../../aspose.diagram/smarttagdef/y/) { get; } | Y‑koordinatpositionen i formens lokala koordinater runt vilken smart‑tag‑knappen placeras. |
+| [YJustify](../../aspose.diagram/smarttagdef/yjustify/) { get; } | Anger y‑offseten för smart‑tag‑knappen relativt till den punkt som definieras av X‑ och Y‑elementen. |
 
 ### Se även
 
-* namnutrymme [Aspose.Diagram](../../aspose.diagram/)
-* hopsättning [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
