@@ -1,14 +1,13 @@
 ---
-title: ConnectShapesViaConnector
-second_title: Aspose.Diagram för .NET API-referens
-description: Anslut former via kontakten.
+title: "Page.ConnectShapesViaConnector"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "Page-metod. Anslut former via anslutning"
 type: docs
-weight: 280
 url: /sv/net/aspose.diagram/page/connectshapesviaconnector/
 ---
 ## ConnectShapesViaConnector(Shape, ConnectionPointPlace, Shape, ConnectionPointPlace, Shape) {#connectshapesviaconnector}
 
-Anslut former via kontakten.
+Koppla ihop former via anslutare.
 
 ```csharp
 public void ConnectShapesViaConnector(Shape shapeFrom, ConnectionPointPlace placeFrom, 
@@ -17,25 +16,25 @@ public void ConnectShapesViaConnector(Shape shapeFrom, ConnectionPointPlace plac
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| shapeFrom | Shape | Formen där kontakten börjar[`Shape`](../../shape/). |
-| placeFrom | ConnectionPointPlace | Platsen på den första formen där kontakten kommer att anslutas[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| shapeTo | Shape | Formen där kontakten slutar[`Shape`](../../shape/). |
-| placeTo | ConnectionPointPlace | Platsen på den andra formen där kontakten ska anslutas[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| connector | Shape | Formen med typ Dynamisk kontakt[`Shape`](../../shape/). |
+| shapeFrom | Shape | Formen där anslutningen börjar [`Shape`](../../shape/). |
+| placeFrom | ConnectionPointPlace | Platsen på den första formen där anslutningen kommer att kopplas [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| shapeTo | Shape | Formen där anslutningen slutar [`Shape`](../../shape/). |
+| placeTo | ConnectionPointPlace | Platsen på den andra formen där anslutningen kommer att kopplas [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| connector | Shape | Formen med typen Dynamic connector [`Shape`](../../shape/). |
 
 ### Se även
 
 * class [Shape](../../shape/)
 * enum [ConnectionPointPlace](../../../aspose.diagram.manipulation/connectionpointplace/)
 * class [Page](../)
-* namnutrymme [Aspose.Diagram](../../page/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## ConnectShapesViaConnector(long, ConnectionPointPlace, long, ConnectionPointPlace, long) {#connectshapesviaconnector_1}
 
-Anslut former via kontakten.
+Koppla ihop former via anslutare.
 
 ```csharp
 public void ConnectShapesViaConnector(long shapeFromId, ConnectionPointPlace placeFrom, 
@@ -44,24 +43,24 @@ public void ConnectShapesViaConnector(long shapeFromId, ConnectionPointPlace pla
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| shapeFromId | Int64 | ID för formen där kontakten börjar[`Shape`](../../shape/). |
-| placeFrom | ConnectionPointPlace | Platsen på den första formen där kontakten kommer att anslutas[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| shapeToId | Int64 | ID för formen där kontakten slutar[`Shape`](../../shape/). |
-| placeTo | ConnectionPointPlace | Platsen på den andra formen där kontakten ska anslutas[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| connectorId | Int64 | Formens ID med typen Dynamisk anslutning[`Shape`](../../shape/). |
+| shapeFromId | Int64 | ID för formen där anslutningen börjar [`Shape`](../../shape/). |
+| placeFrom | ConnectionPointPlace | Platsen på den första formen där anslutningen kommer att kopplas [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| shapeToId | Int64 | ID för formen där anslutningen slutar [`Shape`](../../shape/). |
+| placeTo | ConnectionPointPlace | Platsen på den andra formen där anslutningen kommer att kopplas [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| connectorId | Int64 | ID för formen med typen Dynamisk anslutning [`Shape`](../../shape/). |
 
 ### Se även
 
 * enum [ConnectionPointPlace](../../../aspose.diagram.manipulation/connectionpointplace/)
 * class [Page](../)
-* namnutrymme [Aspose.Diagram](../../page/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## ConnectShapesViaConnector(long, string, long, string, long) {#connectshapesviaconnector_2}
 
-Anslut former via kontakten.
+Koppla ihop former via anslutare.
 
 ```csharp
 public void ConnectShapesViaConnector(long shapeFromId, string fromConnectionName, long shapeToId, 
@@ -70,16 +69,16 @@ public void ConnectShapesViaConnector(long shapeFromId, string fromConnectionNam
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| shapeFromId | Int64 | ID för formen där kontakten börjar[`Shape`](../../shape/). |
-| fromConnectionName | String | Anslutningsnamnet på den första formen där kontakten ska anslutas. |
-| shapeToId | Int64 | ID för formen där kontakten slutar[`Shape`](../../shape/). |
-| toConnectionName | String | Anslutningsnamnet på den andra formen där kontakten ska anslutas. |
-| connectorId | Int64 | Formens ID med typen Dynamisk anslutning[`Shape`](../../shape/). |
+| shapeFromId | Int64 | ID för formen där anslutningen börjar [`Shape`](../../shape/). |
+| fromConnectionName | Sträng | Anslutningsnamnet på den första formen där anslutningen kommer att kopplas. |
+| shapeToId | Int64 | ID för formen där anslutningen slutar [`Shape`](../../shape/). |
+| toConnectionName | Sträng | Anslutningsnamnet på den andra formen där anslutningen kommer att kopplas . |
+| connectorId | Int64 | ID för formen med typen Dynamisk anslutning [`Shape`](../../shape/). |
 
 ### Se även
 
 * class [Page](../)
-* namnutrymme [Aspose.Diagram](../../page/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

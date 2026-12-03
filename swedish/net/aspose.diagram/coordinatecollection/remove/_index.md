@@ -1,9 +1,8 @@
 ---
-title: Remove
-second_title: Aspose.Diagram för .NET API-referens
-description: Ta bort Coordinateobjektet från samlingen.
+title: "CoordinateCollection.Remove"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "CoordinateCollection-metoden. Ta bort Coordinate-objektet från samlingen"
 type: docs
-weight: 180
 url: /sv/net/aspose.diagram/coordinatecollection/remove/
 ---
 ## Remove(Coordinate) {#remove_1}
@@ -18,8 +17,8 @@ public void Remove(Coordinate item)
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -35,8 +34,8 @@ public void Remove(MoveTo item)
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -52,8 +51,8 @@ public void Remove(LineTo item)
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -69,8 +68,8 @@ public void Remove(ArcTo item)
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -86,8 +85,8 @@ public void Remove(InfiniteLine item)
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -103,8 +102,8 @@ public void Remove(Ellipse item)
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -120,8 +119,8 @@ public void Remove(EllipticalArcTo item)
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -137,8 +136,8 @@ public void Remove(SplineStart item)
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -154,8 +153,8 @@ public void Remove(SplineKnot item)
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -171,14 +170,14 @@ public void Remove(PolylineTo item)
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(NURBSTo) {#remove_7}
 
-Ta bort NURBSto-objektet från samlingen.
+Ta bort NURBSTo-objektet från samlingen.
 
 ```csharp
 public void Remove(NURBSTo item)
@@ -188,8 +187,8 @@ public void Remove(NURBSTo item)
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -205,8 +204,8 @@ public void Remove(RelCubBezTo item)
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -222,8 +221,8 @@ public void Remove(RelQuadBezTo item)
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -239,8 +238,8 @@ public void Remove(RelMoveTo item)
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -256,8 +255,8 @@ public void Remove(RelLineTo item)
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -273,7 +272,7 @@ public void Remove(RelEllipticalArcTo item)
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

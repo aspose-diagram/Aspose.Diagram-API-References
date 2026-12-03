@@ -1,9 +1,8 @@
 ---
-title: Add
-second_title: Aspose.Diagram för .NET API-referens
-description: Lägg till Coordinateobjektet i samlingen.
+title: "CoordinateCollection.Add"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "CoordinateCollection-metoden. Lägg till Coordinate-objektet i samlingen"
 type: docs
-weight: 170
 url: /sv/net/aspose.diagram/coordinatecollection/add/
 ---
 ## Add(Coordinate) {#add_1}
@@ -18,8 +17,8 @@ public int Add(Coordinate item)
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -35,8 +34,8 @@ public int Add(MoveTo item)
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -52,8 +51,8 @@ public int Add(LineTo item)
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -69,8 +68,8 @@ public int Add(ArcTo item)
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -86,8 +85,8 @@ public int Add(InfiniteLine item)
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -103,8 +102,8 @@ public int Add(Ellipse item)
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -120,8 +119,8 @@ public int Add(EllipticalArcTo item)
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -137,8 +136,8 @@ public int Add(SplineStart item)
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -154,8 +153,8 @@ public int Add(SplineKnot item)
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -171,14 +170,14 @@ public int Add(PolylineTo item)
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(NURBSTo) {#add_7}
 
-Lägg till NURBSto-objektet i samlingen.
+Lägg till NURBSTo-objektet i samlingen.
 
 ```csharp
 public int Add(NURBSTo item)
@@ -188,8 +187,8 @@ public int Add(NURBSTo item)
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -205,8 +204,8 @@ public int Add(RelCubBezTo item)
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -222,8 +221,8 @@ public int Add(RelQuadBezTo item)
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -239,8 +238,8 @@ public int Add(RelMoveTo item)
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -256,8 +255,8 @@ public int Add(RelLineTo item)
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -273,7 +272,7 @@ public int Add(RelEllipticalArcTo item)
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* namnutrymme [Aspose.Diagram](../../coordinatecollection/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

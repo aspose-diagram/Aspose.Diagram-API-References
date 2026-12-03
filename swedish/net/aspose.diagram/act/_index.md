@@ -1,14 +1,13 @@
 ---
-title: Act
-second_title: Aspose.Diagram för .NET API-referens
-description: Definierar anpassade kommandonamn som visas på ett objekts genvägsmeny och anger de åtgärder som kommandona utför.
+title: "Klass Act"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "Aspose.Diagram.Act-klass. Definierar anpassade kommandonamn som visas i ett objekts snabbmeny och specificerar de åtgärder som kommandona utför."
 type: docs
-weight: 20
 url: /sv/net/aspose.diagram/act/
 ---
 ## Act class
 
-Definierar anpassade kommandonamn som visas på ett objekts genvägsmeny och anger de åtgärder som kommandona utför.
+Definierar anpassade kommandonamn som visas i ett objekts snabbmeny och specificerar de åtgärder som kommandona utför.
 
 ```csharp
 public class Act
@@ -16,40 +15,40 @@ public class Act
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Act](act/)() | Konstruktör. |
+| [Act](act/)() | Konstruktor. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Action](../../aspose.diagram/act/action/) { get; } | Innehåller formeln som ska köras när en användare klickar på kommandonamnet som definieras i motsvarande menyelement. |
-| [BeginGroup](../../aspose.diagram/act/begingroup/) { get; } | Indikerar om en separator har infogats i menyn ovanför denna åtgärd. |
-| [ButtonFace](../../aspose.diagram/act/buttonface/) { get; } | Den identifierar ikonen som visas bredvid ett objekt på en genvägsmeny. |
-| [Checked](../../aspose.diagram/act/checked/) { get; } | Bestämmer om en bockmarkering visas bredvid kommandonamnet på en forms genvägsmeny. |
-| [Del](../../aspose.diagram/act/del/) { get; set; } | En flagga som indikerar om elementet har tagits bort lokalt. Ett värde på 1 indikerar att elementet togs bort lokalt. |
-| [Disabled](../../aspose.diagram/act/disabled/) { get; } | Inaktiverat element avgör om kommandonamnet visas på snabbmenyn. |
-| [FlyoutChild](../../aspose.diagram/act/flyoutchild/) { get; } | Bestämmer om åtgärdsraden är en underordnad meny för den sista raden ovanför den som inte är ett underordnad underordnad. |
-| [ID](../../aspose.diagram/act/id/) { get; set; } | Elementets unika ID i dess överordnade element. |
-| [Invisible](../../aspose.diagram/act/invisible/) { get; } | Invisible element indikerar om åtgärden är synlig på smart taggen eller genvägsmenyn. |
-| [IX](../../aspose.diagram/act/ix/) { get; set; } | Det nollbaserade indexet för elementet inom dess överordnade element. |
-| [Menu](../../aspose.diagram/act/menu/) { get; } | Anger namnet på kommandot som visas på genvägsmenyn för en form eller sida. |
+| [Action](../../aspose.diagram/act/action/) { get; } | Innehåller formeln som ska köras när en användare klickar på kommandonamnet som definieras i motsvarande Menyelement. |
+| [BeginGroup](../../aspose.diagram/act/begingroup/) { get; } | Indikerar om en avgränsare har infogats i menyn ovanför denna åtgärd. |
+| [ButtonFace](../../aspose.diagram/act/buttonface/) { get; } | Den identifierar ikonen som visas bredvid ett objekt i en snabbmeny. |
+| [Checked](../../aspose.diagram/act/checked/) { get; } | Bestämmer om en bockmarkering visas bredvid kommandonamnet i en formens snabbmeny. |
+| [Del](../../aspose.diagram/act/del/) { get; set; } | En flagga som indikerar om elementet har raderats lokalt. Ett värde på 1 indikerar att elementet raderades lokalt. |
+| [Disabled](../../aspose.diagram/act/disabled/) { get; } | Inaktiverat element bestämmer om kommandonamnet visas i snabbmenyn. |
+| [FlyoutChild](../../aspose.diagram/act/flyoutchild/) { get; } | Bestämmer om åtgärdsraden är en underordnad flyout-meny till den sista raden ovanför den som inte är ett flyout-barn. |
+| [ID](../../aspose.diagram/act/id/) { get; set; } | Det unika ID:t för elementet inom dess överordnade element. |
+| [Invisible](../../aspose.diagram/act/invisible/) { get; } | Osynligt element indikerar om åtgärden är synlig på smarttaggen eller i snabbmenyn. |
+| [IX](../../aspose.diagram/act/ix/) { get; set; } | Det nollbaserade indexet för elementet inom dess förälderelement. |
+| [Menu](../../aspose.diagram/act/menu/) { get; } | Anger namnet på kommandot som visas i snabbmenyn för en form eller sida. |
 | [Name](../../aspose.diagram/act/name/) { get; set; } | Namnet på elementet. |
 | [NameU](../../aspose.diagram/act/nameu/) { get; set; } | Det universella namnet på elementet. |
-| [ReadOnly](../../aspose.diagram/act/readonly/) { get; } | Avgör om åtgärden på en smart tagg eller genvägsmeny är skrivskyddad. |
-| [SortKey](../../aspose.diagram/act/sortkey/) { get; } | Den anger ett nummer som bestämmer ordningen på åtgärder som visas på en genväg eller smart tag-meny. |
-| [TagName](../../aspose.diagram/act/tagname/) { get; } | Den innehåller namnet på den smarta taggen som åtgärden är associerad med. |
+| [ReadOnly](../../aspose.diagram/act/readonly/) { get; } | Bestämmer om åtgärden på en smarttag eller snabbmeny är skrivskyddad. |
+| [SortKey](../../aspose.diagram/act/sortkey/) { get; } | Den specificerar ett tal som bestämmer ordningen för åtgärder som visas i en snabb- eller smarttag-meny. |
+| [TagName](../../aspose.diagram/act/tagname/) { get; } | Den innehåller namnet på smarttaggen som åtgärden är associerad med. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Clone](../../aspose.diagram/act/clone/)() | Skapar en djup kopia av denna instans. |
+| [Clone](../../aspose.diagram/act/clone/)() | Skapar en djup kopia av detta objekt. |
 
 ### Se även
 
-* namnutrymme [Aspose.Diagram](../../aspose.diagram/)
-* hopsättning [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
