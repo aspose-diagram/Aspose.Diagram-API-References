@@ -1,45 +1,44 @@
 ---
-title: XForm
-second_title: Aspose.Diagram for .NET API Referansı
-description: Bir şeklin desen ağırlık ve renk gibi çizgi niteliklerini kontrol eden öğeleri içerir. Bu öğeler satır uçlarının biçimlendirilip biçimlendirilmediğini örneğin bir ok başıyla satır sonu biçimlerinin boyutunu satıra uygulanan yuvarlama dairesinin yarıçapını ve satır başlığı stilini yuvarlak veya kare belirler.
+title: "XForm sınıfı"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.XForm sınıfı. Şekil için desen kalınlığı ve renk gibi çizgi özelliklerini kontrol eden öğeleri içerir. Bu öğeler, çizgi uçlarının örneğin bir ok başı ile biçimlendirilip biçimlendirilmediğini, çizgi uç formatının yarıçapını, çizgiye uygulanan yuvarlama çemberinin boyutunu ve çizgi uç stilinin yuvarlak mı kare mi olduğunu belirler."
 type: docs
-weight: 4430
 url: /tr/net/aspose.diagram/xform/
 ---
 ## XForm class
 
-Bir şeklin desen, ağırlık ve renk gibi çizgi niteliklerini kontrol eden öğeleri içerir. Bu öğeler, satır uçlarının biçimlendirilip biçimlendirilmediğini (örneğin, bir ok başıyla), satır sonu biçimlerinin boyutunu, satıra uygulanan yuvarlama dairesinin yarıçapını ve satır başlığı stilini (yuvarlak veya kare) belirler.
+Bir şeklin çizgi özelliklerini (örneğin desen, kalınlık ve renk) kontrol eden öğeleri içerir. Bu öğeler, çizgi uçlarının biçimlendirilip biçimlendirilmediğini (örneğin bir ok ucu ile), çizgi uç biçimlerinin boyutunu, çizgiye uygulanan yuvarlama dairesinin yarıçapını ve çizgi uç stili (yuvarlak veya kare) belirler.
 
 ```csharp
 public class XForm : ICloneable
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Angle](../../aspose.diagram/xform/angle/) { get; set; } | Ebeveynine göre şeklin mevcut dönüş açısını temsil eder. |
-| [Del](../../aspose.diagram/xform/del/) { get; set; } | Öğenin yerel olarak silinip silinmediğini gösteren bir işaret. 1 değeri, öğenin yerel olarak silindiğini gösterir. |
-| [FlipX](../../aspose.diagram/xform/flipx/) { get; set; } | Şeklin yatay olarak döndürülüp çevrilmediğini gösterir |
-| [FlipY](../../aspose.diagram/xform/flipy/) { get; set; } | Şeklin dikey olarak döndürülüp çevrilmediğini gösterir. |
-| [Height](../../aspose.diagram/xform/height/) { get; set; } | Çizim birimlerinde şeklin yüksekliğini belirtir. |
-| [LocPinX](../../aspose.diagram/xform/locpinx/) { get; set; } | Şeklin kaynağına göre şeklin piminin (dönme merkezi) x koordinatını belirtir. LocPinX'i belirlemek için varsayılan formül şudur: F='Width* 0.5'. |
-| [LocPinY](../../aspose.diagram/xform/locpiny/) { get; set; } | Şeklin kaynağına göre şeklin piminin (dönme merkezi) y koordinatını belirtir. LocPinY'yi belirlemek için varsayılan formül şudur: F='Yükseklik * 0,5'. |
-| [PinPos](../../aspose.diagram/xform/pinpos/) { get; set; } | Shape 'nin sabitleme konumunu belirtir |
-| [PinX](../../aspose.diagram/xform/pinx/) { get; set; } | Ebeveyninin orijinine göre şeklin piminin (dönme merkezi) x koordinatını belirtir. |
-| [PinY](../../aspose.diagram/xform/piny/) { get; set; } | Ebeveyninin orijinine göre şeklin iğnesinin (dönme merkezi) y koordinatını belirtir. |
-| [ResizeMode](../../aspose.diagram/xform/resizemode/) { get; set; } | Bir grupta yer aldığında şekil için mevcut yeniden boyutlandırma davranış ayarını belirtir. |
-| [Width](../../aspose.diagram/xform/width/) { get; set; } | Çizim birimlerinde ilişkili şeklin genişliğini içerir. |
+| [Angle](../../aspose.diagram/xform/angle/) { get; set; } | Şeklin, üst öğesine göre mevcut dönüş açısını temsil eder. |
+| [Del](../../aspose.diagram/xform/del/) { get; set; } | Öğenin yerel olarak silinip silinmediğini gösteren bir bayrak. 1 değeri, öğenin yerel olarak silindiğini gösterir. |
+| [FlipX](../../aspose.diagram/xform/flipx/) { get; set; } | Şeklin yatay olarak çevrilip çevrilmediğini gösterir |
+| [FlipY](../../aspose.diagram/xform/flipy/) { get; set; } | Şeklin dikey olarak çevrilip çevrilmediğini gösterir. |
+| [Height](../../aspose.diagram/xform/height/) { get; set; } | Şeklin yüksekliğini çizim birimlerinde belirtir. |
+| [LocPinX](../../aspose.diagram/xform/locpinx/) { get; set; } | Şeklin kökenine göre pin (dönme merkezi) x koordinatını belirtir. LocPinX'i belirlemek için varsayılan formül: F='Width* 0.5'. |
+| [LocPinY](../../aspose.diagram/xform/locpiny/) { get; set; } | Şeklin kökenine göre pin (dönme merkezi) y koordinatını belirtir. LocPinY'i belirlemek için varsayılan formül: F='Height * 0.5'. |
+| [PinPos](../../aspose.diagram/xform/pinpos/) { get; set; } | Şeklin pin konumunu belirtir |
+| [PinX](../../aspose.diagram/xform/pinx/) { get; set; } | Üst öğenin kökenine göre şeklin pin (dönme merkezi) x koordinatını belirtir. |
+| [PinY](../../aspose.diagram/xform/piny/) { get; set; } | Üst öğenin kökenine göre şeklin pin (dönme merkezi) y koordinatını belirtir. |
+| [ResizeMode](../../aspose.diagram/xform/resizemode/) { get; set; } | Bir grup içinde bulunduğunda şekil için geçerli yeniden boyutlandırma davranışı ayarını belirtir. |
+| [Width](../../aspose.diagram/xform/width/) { get; set; } | İlgili şeklin genişliğini çizim birimlerinde içerir. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Clone](../../aspose.diagram/xform/clone/)() | Bu örneğin derin kopyasını oluşturur. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

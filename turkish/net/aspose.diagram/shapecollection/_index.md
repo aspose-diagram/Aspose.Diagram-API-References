@@ -1,47 +1,71 @@
 ---
-title: ShapeCollection
-second_title: Aspose.Diagram for .NET API Referansı
-description: Şekil Koleksiyonu.
+title: "Sınıf ShapeCollection"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.ShapeCollection sınıfı. Şekillerin koleksiyonu"
 type: docs
-weight: 3580
 url: /tr/net/aspose.diagram/shapecollection/
 ---
 ## ShapeCollection class
 
-Şekil Koleksiyonu.
+Şekiller koleksiyonu.
 
 ```csharp
-public class ShapeCollection : Collection
+public class ShapeCollection : Collection<Shape>
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Koleksiyonda fiilen bulunan öğelerin sayısını alır. |
-| [Item](../../aspose.diagram/shapecollection/item/) { get; } | Belirtilen dizindeki öğeyi alır. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Add](../../aspose.diagram/shapecollection/add/)(Shape) | Koleksiyondaki şekli ekleyin. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Koleksiyondaki tüm öğeleri kaldırır. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Jenerik olmayan bir koleksiyon üzerinde basit yinelemeyi destekler. |
+| [Add](../../aspose.diagram/shapecollection/add/)(Shape) | Koleksiyondaki şekli ekle. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Shape) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Shape, IComparer&lt;Shape&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, Shape, IComparer&lt;Shape&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(Shape) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Shape[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Shape[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, Shape[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;Shape&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;Shape&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;Shape&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;Shape&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;Shape&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;Shape&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;Shape&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;Shape&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;Shape&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;Shape&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
 | [GetShape](../../aspose.diagram/shapecollection/getshape/#getshape)(long) | Belirtilen ID'deki öğeyi alır. |
-| [GetShape](../../aspose.diagram/shapecollection/getshape/#getshape_1)(string) | Belirtilen addaki öğeyi alır. |
-| [GetShapeIncludingChild](../../aspose.diagram/shapecollection/getshapeincludingchild/#getshapeincludingchild)(int) | Belirtilen id'deki alt şekli dahil öğeyi alır. |
-| [GetShapeIncludingChild](../../aspose.diagram/shapecollection/getshapeincludingchild/#getshapeincludingchild_1)(string) | Öğeyi alt şekliyle birlikte belirtilen adda alır. |
-| [Group](../../aspose.diagram/shapecollection/group/)(Shape[]) | Şekilleri gruplandırın. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Koleksiyonda mevcut bir öğedir. |
-| [Remove](../../aspose.diagram/shapecollection/remove/)(Shape) | Koleksiyondan şekli kaldırın. |
-| [RemoveDependsOn](../../aspose.diagram/shapecollection/removedependson/)(Shape) | Koleksiyondan DEPENDSON şekilleri içeren şekilleri kaldırın. |
+| [GetShape](../../aspose.diagram/shapecollection/getshape/#getshape_1)(string) | Belirtilen isimdeki öğeyi alır. |
+| [GetShapeIncludingChild](../../aspose.diagram/shapecollection/getshapeincludingchild/#getshapeincludingchild)(int) | Belirtilen kimlikteki çocuk şekli içeren öğeyi alır. |
+| [GetShapeIncludingChild](../../aspose.diagram/shapecollection/getshapeincludingchild/#getshapeincludingchild_1)(string) | Belirtilen adındaki çocuk şekli içeren öğeyi alır. |
+| [Group](../../aspose.diagram/shapecollection/group/)(Shape[]) | Şekilleri grupla. |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Shape) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Shape, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Shape, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Shape) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Shape, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Shape, int, int) |  |
+| [Remove](../../aspose.diagram/shapecollection/remove/)(Shape) | Şekli koleksiyondan kaldır. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
+| [RemoveDependsOn](../../aspose.diagram/shapecollection/removedependson/)(Shape) | DEPENDSON şekilleri dahil olmak üzere şekilleri koleksiyondan kaldır. |
 | [UnGroup](../../aspose.diagram/shapecollection/ungroup/)(Shape) | Şeklin grubunu çöz. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Collection](../collection/)
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [Shape](../shape/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

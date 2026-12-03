@@ -1,47 +1,46 @@
 ---
-title: DataColumn
-second_title: Aspose.Diagram for .NET API Referansı
-description: Visio kullanıcı arabirimindeki Dış Veri penceresinde bir veri sütununun nasıl görüneceğini tanımlar ve veri türünü ve biçimlendirmesini tanımlayarak sütundaki verileri nitelendirir.
+title: "Sınıf DataColumn"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.DataColumn sınıf. Visio kullanıcı arayüzündeki Dış Veri penceresinde bir veri sütununun nasıl göründüğünü tanımlar ve sütundaki veriyi veri tipi ve biçimlendirmesini belirleyerek nitelendirir."
 type: docs
-weight: 1100
 url: /tr/net/aspose.diagram/datacolumn/
 ---
 ## DataColumn class
 
-Visio kullanıcı arabirimindeki Dış Veri penceresinde bir veri sütununun nasıl görüneceğini tanımlar ve veri türünü ve biçimlendirmesini tanımlayarak sütundaki verileri nitelendirir.
+Bir veri sütununun Visio kullanıcı arayüzündeki Dış Veri penceresinde nasıl göründüğünü tanımlar ve sütundaki veriyi veri tipi ve biçimlendirme tanımlayarak nitelendirir.
 
 ```csharp
 public class DataColumn
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [DataColumn](datacolumn/)() | Yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Calendar](../../aspose.diagram/datacolumn/calendar/) { get; set; } | Veri sütununun takvim kimliği. |
-| [ColumnNameID](../../aspose.diagram/datacolumn/columnnameid/) { get; set; } | Veri sütununun harici adı. Dış Veri penceresindeki başlıklarda ve veri grafiklerindeki etiketlerde görünür. |
-| [Currency](../../aspose.diagram/datacolumn/currency/) { get; set; } | Veri sütununun Para Birimi Kimliği. |
-| [DataType](../../aspose.diagram/datacolumn/datatype/) { get; set; } | Veri sütunundaki veri türü. |
-| [Degree](../../aspose.diagram/datacolumn/degree/) { get; set; } | Birimlerin derecesini (kuvvetini) belirtir, örneğin kare veya küp. Varsayılan (öznitelik yok) 1. 'dir. |
-| [DisplayOrder](../../aspose.diagram/datacolumn/displayorder/) { get; set; } | Dış Veri penceresindeki veri sütununun en soldaki sütundan (0) en sağdaki sütuna (en büyük değer) kadar görüntüleme konumunu tanımlar. |
+| [ColumnNameID](../../aspose.diagram/datacolumn/columnnameid/) { get; set; } | Veri sütununun dış adını. Dış Veri penceresindeki başlıklarda ve veri grafiklerindeki etiketlerde görünür. |
+| [Currency](../../aspose.diagram/datacolumn/currency/) { get; set; } | Veri sütununun para birimi kimliği. |
+| [DataType](../../aspose.diagram/datacolumn/datatype/) { get; set; } | Veri sütunundaki verinin türü. |
+| [Degree](../../aspose.diagram/datacolumn/degree/) { get; set; } | Birimlerin derecesini (üssünü) belirtir, örneğin kare veya küp. Varsayılan (özellik yoksa) 1'dir. |
+| [DisplayOrder](../../aspose.diagram/datacolumn/displayorder/) { get; set; } | Veri sütununun Dış Veri penceresindeki görüntüleme konumunu tanımlar, en soldaki sütundan (0) en sağdaki sütuna (en büyük değer) kadar. |
 | [DisplayWidth](../../aspose.diagram/datacolumn/displaywidth/) { get; set; } | Dış Veri penceresindeki veri sütununun genişliği. |
-| [Hyperlink](../../aspose.diagram/datacolumn/hyperlink/) { get; set; } | Şekil verilere bağlandığında veri sütununun bir şekilde köprü oluşturup oluşturmadığı. |
+| [Hyperlink](../../aspose.diagram/datacolumn/hyperlink/) { get; set; } | Şekil veriyle ilişkilendirildiğinde veri sütununun şekil içinde bir köprü oluşturup oluşturmadığını belirtir. |
 | [Label](../../aspose.diagram/datacolumn/label/) { get; set; } | Veri sütununun etiketi. |
 | [LangID](../../aspose.diagram/datacolumn/langid/) { get; set; } | Veri sütununun dil kimliği |
-| [Mapped](../../aspose.diagram/datacolumn/mapped/) { get; set; } | Sütunun Dış Veri penceresinde görünür olup olmadığını belirtir. True (1) kolonun görünmesi için; false (0) sütunun görünmemesi için. Varsayılan (öznitelik yok), sütunun görünür olması içindir. |
-| [Name](../../aspose.diagram/datacolumn/name/) { get; set; } | Veri sütununun dahili adı. Şekil bir veri satırına bağlandığında şekle eklenen şekil verisi öğesinin (özel özellik) satır adı olarak kullanılır. |
-| [OrigLabel](../../aspose.diagram/datacolumn/origlabel/) { get; set; } | Temel ADO arabirimi tarafından Visio'ya döndürülen sütun etiketi. |
-| [UnitType](../../aspose.diagram/datacolumn/unittype/) { get; set; } | Veri sütunundaki verilerin birim türü. |
+| [Mapped](../../aspose.diagram/datacolumn/mapped/) { get; set; } | Sütunun Dış Veri penceresinde görünür olup olmadığını belirtir. Görünür olması için true (1); görünmez olması için false (0). Varsayılan (özellik yoksa) sütunun görünür olmasıdır. |
+| [Name](../../aspose.diagram/datacolumn/name/) { get; set; } | Veri sütununun iç adı. Şekil bir veri satırına bağlandığında şekle eklenen şekil-veri öğesi (özel özellik) için satır adı olarak kullanılır. |
+| [OrigLabel](../../aspose.diagram/datacolumn/origlabel/) { get; set; } | Altta yatan ADO arayüzü tarafından Visio'ya döndürülen sütun etiketi. |
+| [UnitType](../../aspose.diagram/datacolumn/unittype/) { get; set; } | Veri sütunundaki verinin birim türü. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
