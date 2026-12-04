@@ -2,6 +2,10 @@
 title: مجموعة منتجات Aspose.Diagram
 additionalTitle: مراجع Aspose API
 type: docs
+layout: family
+family: diagram
+family_translated: [net]
+family_english: ["net/aspose.diagram.digitalsignatures", "net/aspose.diagram.digitalsignatures/digitalsignature", "net/aspose.diagram.lowcode"]
 description: Aspose.Diagram يوفر تحويل تنسيقات ملفات Visio إلى تنسيقات الصور و PDF و HTML و XML و XAML. تتضمن تنسيقات الملفات الشائعة المدعومة VSD و VSS و VDW و VST و VSDX و VSSX و VSTX و VSDM و VSTM و VSSM.
 weight: 10
 url: /ar/
