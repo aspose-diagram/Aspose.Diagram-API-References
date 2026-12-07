@@ -1,14 +1,13 @@
 ---
-title: ListBoxActiveXControl
-second_title: Aspose.Diagram لمرجع .NET API
-description: يمثل عنصر تحكم ActiveX في ListBox.
+title: "الفئة ListBoxActiveXControl"
+second_title: "Aspose.Diagram لـ .NET مرجع API"
+description: "الفئة Aspose.Diagram.ActiveXControls.ListBoxActiveXControl. تمثل عنصر ListBox ActiveX"
 type: docs
-weight: 270
 url: /ar/net/aspose.diagram.activexcontrols/listboxactivexcontrol/
 ---
 ## ListBoxActiveXControl class
 
-يمثل عنصر تحكم ActiveX في ListBox.
+يمثل تحكم ActiveX من نوع ListBox.
 
 ```csharp
 public class ListBoxActiveXControl : ActiveXControl
@@ -16,40 +15,40 @@ public class ListBoxActiveXControl : ActiveXControl
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | الحصول على لون أول للخلفية وتعيينه. |
-| [BorderOleColor](../../aspose.diagram.activexcontrols/listboxactivexcontrol/borderolecolor/) { get; set; } | الحصول على لون أول للخلفية وتعيينه. |
-| [BorderStyle](../../aspose.diagram.activexcontrols/listboxactivexcontrol/borderstyle/) { get; set; } | الحصول على نوع الحد المستخدم بواسطة عنصر التحكم وتعيينه. |
-| [BoundColumn](../../aspose.diagram.activexcontrols/listboxactivexcontrol/boundcolumn/) { get; set; } | يمثل كيفية تحديد خاصية القيمة لـ ComboBox أو ListBox عندما تكون قيمة خصائص MultiSelect (fmMultiSelectSingle) . |
-| [ColumnCount](../../aspose.diagram.activexcontrols/listboxactivexcontrol/columncount/) { get; set; } | يمثل عدد الأعمدة المراد عرضها في ComboBox أو ListBox. |
-| [ColumnWidths](../../aspose.diagram.activexcontrols/listboxactivexcontrol/columnwidths/) { get; set; } | الحصول على عرض العمود وتعيينه. |
-| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | الحصول على البيانات الثنائية لعنصر التحكم وتعيينها. |
-| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | الحصول على لون الأولي للمقدمة وتعيينه. |
-| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | الحصول على ارتفاع عنصر التحكم وضبطه بوحدة النقاط. |
-| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | الحصول على وتعيين وضع وقت التشغيل الافتراضي لمحرر أسلوب الإدخال لعنصر التحكم أثناء تلقيه التركيز. |
-| [IntegralHeight](../../aspose.diagram.activexcontrols/listboxactivexcontrol/integralheight/) { get; set; } | يشير إلى ما إذا كان عنصر التحكم سيعرض سطورًا كاملة فقط من النص دون إظهار أي أسطر جزئية. |
-| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | يشير إلى ما إذا كان سيتم تغيير حجم عنصر التحكم تلقائيًا لعرض محتوياته بالكامل. |
-| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | يشير إلى ما إذا كان عنصر التحكم يمكنه تلقي التركيز والاستجابة للأحداث التي ينشئها المستخدم. |
-| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | يشير إلى ما إذا كانت البيانات الموجودة في عنصر التحكم مؤمنة للتحرير. |
-| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | يشير إلى ما إذا كان عنصر التحكم شفافًا . |
-| [ListStyle](../../aspose.diagram.activexcontrols/listboxactivexcontrol/liststyle/) { get; set; } | الحصول على المظهر المرئي وتعيينه. |
-| [ListWidth](../../aspose.diagram.activexcontrols/listboxactivexcontrol/listwidth/) { get; set; } | الحصول على العرض وتعيينه بوحدة النقاط . |
-| [MatchEntry](../../aspose.diagram.activexcontrols/listboxactivexcontrol/matchentry/) { get; set; } | يشير إلى كيفية قيام ListBox أو ComboBox بالبحث في القائمة الخاصة به عند كتابة المستخدم. |
-| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | الحصول على رمز مخصص وتعيينه لعرضه كمؤشر الماوس لعنصر التحكم. |
-| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | الحصول على نوع الرمز المعروض كمؤشر الماوس لعنصر التحكم وتعيينه. |
-| [ScrollBars](../../aspose.diagram.activexcontrols/listboxactivexcontrol/scrollbars/) { get; set; } | يحدد ما إذا كان عنصر التحكم يحتوي على أشرطة تمرير عمودية ، أو أشرطة تمرير أفقية ، أو كليهما ، أم لا. |
-| [ShowColumnHeads](../../aspose.diagram.activexcontrols/listboxactivexcontrol/showcolumnheads/) { get; set; } | يشير إلى ما إذا كانت عناوين الأعمدة معروضة . |
-| [SpecialEffect](../../aspose.diagram.activexcontrols/listboxactivexcontrol/specialeffect/) { get; set; } | الحصول على التأثير الخاص لعنصر التحكم وتعيينه. |
-| [TextColumn](../../aspose.diagram.activexcontrols/listboxactivexcontrol/textcolumn/) { get; set; } | يمثل العمود في ComboBox أو ListBox لعرضه للمستخدم. |
-| override [Type](../../aspose.diagram.activexcontrols/listboxactivexcontrol/type/) { get; } | يحصل على نوع عنصر تحكم ActiveX. |
-| [Value](../../aspose.diagram.activexcontrols/listboxactivexcontrol/value/) { get; set; } | الحصول على قيمة عنصر التحكم وتعيينها. |
-| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | الحصول على عرض عنصر التحكم في وحدة النقطة وتعيينه. |
+| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | يحصل ويضبط لون OLE للخلفية. |
+| [BorderOleColor](../../aspose.diagram.activexcontrols/listboxactivexcontrol/borderolecolor/) { get; set; } | يحصل ويضبط لون OLE للخلفية. |
+| [BorderStyle](../../aspose.diagram.activexcontrols/listboxactivexcontrol/borderstyle/) { get; set; } | يحصل على ويضبط نوع الإطار المستخدم من قبل العنصر. |
+| [BoundColumn](../../aspose.diagram.activexcontrols/listboxactivexcontrol/boundcolumn/) { get; set; } | يمثل الطريقة التي يتم بها تحديد خاصية Value لصندوق ComboBox أو ListBox عندما تكون قيمة خاصية MultiSelect (fmMultiSelectSingle). |
+| [ColumnCount](../../aspose.diagram.activexcontrols/listboxactivexcontrol/columncount/) { get; set; } | يمثل عدد الأعمدة التي تُعرض في صندوق ComboBox أو ListBox. |
+| [ColumnWidths](../../aspose.diagram.activexcontrols/listboxactivexcontrol/columnwidths/) { get; set; } | يحصل على ويضبط عرض العمود. |
+| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | يحصل ويضبط البيانات الثنائية للعنصر. |
+| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | يحصل ويضبط لون OLE للأمام. |
+| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | يحصل ويضبط ارتفاع العنصر بوحدة النقاط. |
+| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | يحصل ويضبط وضع التشغيل الافتراضي لمحرر طريقة الإدخال للعنصر عند استلامه للتركيز. |
+| [IntegralHeight](../../aspose.diagram.activexcontrols/listboxactivexcontrol/integralheight/) { get; set; } | يشير إلى ما إذا كان العنصر سيظهر فقط أسطر النص الكاملة دون إظهار أي أسطر جزئية. |
+| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | يشير إلى ما إذا كان العنصر سيعيد حجمه تلقائيًا لعرض محتوياته بالكامل. |
+| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | يشير إلى ما إذا كان العنصر يمكنه استلام التركيز والاستجابة للأحداث التي يولدها المستخدم. |
+| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | يشير إلى ما إذا كانت البيانات في العنصر مقفلة للتعديل. |
+| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | يشير إلى ما إذا كان العنصر شفافًا. |
+| [ListStyle](../../aspose.diagram.activexcontrols/listboxactivexcontrol/liststyle/) { get; set; } | يحصل على ويضبط المظهر البصري. |
+| [ListWidth](../../aspose.diagram.activexcontrols/listboxactivexcontrol/listwidth/) { get; set; } | يحصل على ويضبط العرض بوحدة النقاط. |
+| [MatchEntry](../../aspose.diagram.activexcontrols/listboxactivexcontrol/matchentry/) { get; set; } | يشير إلى كيفية بحث ListBox أو ComboBox في قائمته أثناء كتابة المستخدم. |
+| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | يحصل على ويضبط أيقونة مخصصة لتُعرض كمؤشر الفأرة للعنصر. |
+| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | يحصل على ويضبط نوع الأيقونة المعروضة كمؤشر الفأرة للعنصر. |
+| [ScrollBars](../../aspose.diagram.activexcontrols/listboxactivexcontrol/scrollbars/) { get; set; } | يشير إلى ما إذا كان العنصر يحتوي على أشرطة تمرير عمودية أو أشرطة تمرير أفقية أو كليهما أو لا شيء. |
+| [ShowColumnHeads](../../aspose.diagram.activexcontrols/listboxactivexcontrol/showcolumnheads/) { get; set; } | يشير إلى ما إذا كانت عناوين الأعمدة معروضة. |
+| [SpecialEffect](../../aspose.diagram.activexcontrols/listboxactivexcontrol/specialeffect/) { get; set; } | يحصل على ويضبط التأثير الخاص للعنصر. |
+| [TextColumn](../../aspose.diagram.activexcontrols/listboxactivexcontrol/textcolumn/) { get; set; } | يمثل العمود في صندوق ComboBox أو ListBox الذي يُعرض للمستخدم. |
+| override [Type](../../aspose.diagram.activexcontrols/listboxactivexcontrol/type/) { get; } | يحصل على نوع عنصر ActiveX. |
+| [Value](../../aspose.diagram.activexcontrols/listboxactivexcontrol/value/) { get; set; } | يحصل على ويضبط قيمة العنصر. |
+| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | يحصل على ويضبط عرض العنصر بوحدة النقطة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
 * class [ActiveXControl](../activexcontrol/)
-* مساحة الاسم [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
-* المجسم [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

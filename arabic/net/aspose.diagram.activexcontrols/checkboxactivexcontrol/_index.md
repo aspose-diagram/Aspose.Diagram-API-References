@@ -1,14 +1,13 @@
 ---
-title: CheckBoxActiveXControl
-second_title: Aspose.Diagram لمرجع .NET API
-description: يمثل عنصر تحكم ActiveX الخاص بـ CheckBox.
+title: "الفئة CheckBoxActiveXControl"
+second_title: "Aspose.Diagram لـ .NET مرجع API"
+description: "الفئة Aspose.Diagram.ActiveXControls.CheckBoxActiveXControl. تمثل عنصر تحكم CheckBox ActiveX"
 type: docs
-weight: 70
 url: /ar/net/aspose.diagram.activexcontrols/checkboxactivexcontrol/
 ---
 ## CheckBoxActiveXControl class
 
-يمثل عنصر تحكم ActiveX الخاص بـ CheckBox.
+يمثل تحكم ActiveX من نوع CheckBox.
 
 ```csharp
 public class CheckBoxActiveXControl : ActiveXControl
@@ -16,37 +15,37 @@ public class CheckBoxActiveXControl : ActiveXControl
 
 ## الخصائص
 
-| اسم | وصف |
+| الاسم | الوصف |
 | --- | --- |
-| [Accelerator](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/accelerator/) { get; set; } | الحصول على مفتاح التسريع لعنصر التحكم وتعيينه. |
-| [Alignment](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/alignment/) { get; set; } | الحصول على وتعيين موضع التسمية التوضيحية بالنسبة لعنصر التحكم. |
-| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | الحصول على لون أول للخلفية وتعيينه. |
-| [Caption](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/caption/) { get; set; } | الحصول على النص الوصفي الذي يظهر في عنصر التحكم وتعيينه. |
-| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | الحصول على البيانات الثنائية لعنصر التحكم وتعيينها. |
-| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | الحصول على لون الأولي للمقدمة وتعيينه. |
-| [GroupName](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/groupname/) { get; set; } | الحصول على اسم المجموعة وتعيينه . |
-| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | الحصول على ارتفاع عنصر التحكم وضبطه بوحدة النقاط. |
-| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | الحصول على وتعيين وضع وقت التشغيل الافتراضي لمحرر أسلوب الإدخال لعنصر التحكم أثناء تلقيه التركيز. |
-| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | يشير إلى ما إذا كان سيتم تغيير حجم عنصر التحكم تلقائيًا لعرض محتوياته بالكامل. |
-| [IsChecked](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/ischecked/) { get; set; } | يشير إلى ما إذا كان المربع محددًا أم لا. |
-| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | يشير إلى ما إذا كان عنصر التحكم يمكنه تلقي التركيز والاستجابة للأحداث التي ينشئها المستخدم. |
-| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | يشير إلى ما إذا كانت البيانات الموجودة في عنصر التحكم مؤمنة للتحرير. |
-| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | يشير إلى ما إذا كان عنصر التحكم شفافًا . |
-| [IsTripleState](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/istriplestate/) { get; set; } | يشير إلى الكيفية التي سيعرض بها عنصر التحكم المحدد القيم الخالية. |
-| [IsWordWrapped](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/iswordwrapped/) { get; set; } | يشير إلى ما إذا كانت محتويات عنصر التحكم تلتف تلقائيًا في نهاية السطر. |
-| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | الحصول على رمز مخصص وتعيينه لعرضه كمؤشر الماوس لعنصر التحكم. |
-| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | الحصول على نوع الرمز المعروض كمؤشر الماوس لعنصر التحكم وتعيينه. |
-| [Picture](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/picture/) { get; set; } | الحصول على بيانات الصورة وتعيينها. |
-| [PicturePosition](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/pictureposition/) { get; set; } | الحصول على وتعيين موقع صورة عنصر التحكم بالنسبة إلى التسمية التوضيحية الخاصة بها. |
-| [SpecialEffect](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/specialeffect/) { get; set; } | الحصول على التأثير الخاص لعنصر التحكم وتعيينه. |
-| override [Type](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/type/) { get; } | يحصل على نوع عنصر تحكم ActiveX. |
-| [Value](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/value/) { get; set; } | يشير إلى ما إذا كان عنصر التحكم محددًا أم لا. |
-| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | الحصول على عرض عنصر التحكم في وحدة النقطة وتعيينه. |
+| [Accelerator](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/accelerator/) { get; set; } | يحصل ويضبط مفتاح الاختصار للعنصر. |
+| [Alignment](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/alignment/) { get; set; } | يحصل على ويضبط موضع Caption بالنسبة إلى العنصر. |
+| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | يحصل ويضبط لون OLE للخلفية. |
+| [Caption](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/caption/) { get; set; } | يحصل ويضبط النص الوصفي الذي يظهر على العنصر. |
+| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | يحصل ويضبط البيانات الثنائية للعنصر. |
+| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | يحصل ويضبط لون OLE للأمام. |
+| [GroupName](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/groupname/) { get; set; } | يحصل على ويضبط اسم المجموعة. |
+| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | يحصل ويضبط ارتفاع العنصر بوحدة النقاط. |
+| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | يحصل ويضبط وضع التشغيل الافتراضي لمحرر طريقة الإدخال للعنصر عند استلامه للتركيز. |
+| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | يشير إلى ما إذا كان العنصر سيعيد حجمه تلقائيًا لعرض محتوياته بالكامل. |
+| [IsChecked](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/ischecked/) { get; set; } | يشير إلى ما إذا كان الصندوق محددًا. |
+| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | يشير إلى ما إذا كان العنصر يمكنه استلام التركيز والاستجابة للأحداث التي يولدها المستخدم. |
+| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | يشير إلى ما إذا كانت البيانات في العنصر مقفلة للتعديل. |
+| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | يشير إلى ما إذا كان العنصر شفافًا. |
+| [IsTripleState](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/istriplestate/) { get; set; } | يشير إلى كيفية عرض العنصر المحدد للقيم الفارغة. |
+| [IsWordWrapped](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/iswordwrapped/) { get; set; } | يشير إلى ما إذا كانت محتويات العنصر تُلتف تلقائيًا في نهاية السطر. |
+| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | يحصل على ويضبط أيقونة مخصصة لتُعرض كمؤشر الفأرة للعنصر. |
+| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | يحصل على ويضبط نوع الأيقونة المعروضة كمؤشر الفأرة للعنصر. |
+| [Picture](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/picture/) { get; set; } | يحصل على ويضبط بيانات الصورة. |
+| [PicturePosition](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/pictureposition/) { get; set; } | يحصل على ويضبط موقع صورة العنصر بالنسبة لتسميته. |
+| [SpecialEffect](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/specialeffect/) { get; set; } | يحصل على ويضبط التأثير الخاص للعنصر. |
+| override [Type](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/type/) { get; } | يحصل على نوع عنصر ActiveX. |
+| [Value](../../aspose.diagram.activexcontrols/checkboxactivexcontrol/value/) { get; set; } | يشير إلى ما إذا كان العنصر محددًا أم لا. |
+| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | يحصل على ويضبط عرض العنصر بوحدة النقطة. |
 
-### أنظر أيضا
+### انظر أيضًا
 
 * class [ActiveXControl](../activexcontrol/)
-* مساحة الاسم [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
-* المجسم [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
