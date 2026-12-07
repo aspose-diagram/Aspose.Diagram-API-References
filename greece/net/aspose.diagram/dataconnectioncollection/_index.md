@@ -1,9 +1,8 @@
 ---
-title: DataConnectionCollection
-second_title: Aspose.Diagram for .NET API Reference
-description: Συλλογή DataConnection.
+title: "Κλάση DataConnectionCollection"
+second_title: "Aspose.Diagram for .NET Αναφορά API"
+description: "Aspose.Diagram.DataConnectionCollection κλάση. Συλλογή DataConnection."
 type: docs
-weight: 1130
 url: /el/net/aspose.diagram/dataconnectioncollection/
 ---
 ## DataConnectionCollection class
@@ -11,32 +10,57 @@ url: /el/net/aspose.diagram/dataconnectioncollection/
 Συλλογή DataConnection.
 
 ```csharp
-public class DataConnectionCollection : Collection
+public class DataConnectionCollection : Collection<DataConnection>
 ```
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Λαμβάνει τον αριθμό των στοιχείων που πραγματικά περιέχονται στη συλλογή. |
-| [Item](../../aspose.diagram/dataconnectioncollection/item/) { get; } | Παίρνει το στοιχείο στο καθορισμένο ευρετήριο. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
 | [NextID](../../aspose.diagram/dataconnectioncollection/nextid/) { get; set; } | Το επόμενο διαθέσιμο αναγνωριστικό για νέες συνδέσεις. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [Add](../../aspose.diagram/dataconnectioncollection/add/)(DataConnection) | Προσθέστε το dataConnection στη συλλογή. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Αφαιρεί όλα τα στοιχεία από τη συλλογή. |
-| [GetDataConnection](../../aspose.diagram/dataconnectioncollection/getdataconnection/)(uint) | Παίρνει το στοιχείο στο καθορισμένο αναγνωριστικό. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Υποστηρίζει μια απλή επανάληψη σε μια μη γενική συλλογή. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Υπάρχει στοιχείο στη συλλογή. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataConnection) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataConnection, IComparer&lt;DataConnection&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, DataConnection, IComparer&lt;DataConnection&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(DataConnection) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataConnection[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataConnection[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, DataConnection[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;DataConnection&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;DataConnection&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;DataConnection&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;DataConnection&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;DataConnection&gt;) |  |
+| [GetDataConnection](../../aspose.diagram/dataconnectioncollection/getdataconnection/)(uint) | Λαμβάνει το στοιχείο με το καθορισμένο ID. |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataConnection) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataConnection, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataConnection, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataConnection) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataConnection, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataConnection, int, int) |  |
 | [Remove](../../aspose.diagram/dataconnectioncollection/remove/)(DataConnection) | Αφαιρέστε το dataConnection από τη συλλογή. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
 ### Δείτε επίσης
 
-* class [Collection](../collection/)
-* χώρος ονομάτων [Aspose.Diagram](../../aspose.diagram/)
-* συνέλευση [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [DataConnection](../dataconnection/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

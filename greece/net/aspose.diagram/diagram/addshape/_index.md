@@ -1,14 +1,13 @@
 ---
-title: AddShape
-second_title: Aspose.Diagram for .NET API Reference
-description: Προσθέτει σχήμα που δημιουργήθηκε από τον κύριο σε συγκεκριμένη σελίδα.
+title: "Diagram.AddShape"
+second_title: "Aspose.Diagram for .NET Αναφορά API"
+description: "Diagram μέθοδος. Προσθέτει σχήμα που δημιουργήθηκε από το master σε συγκεκριμένη σελίδα"
 type: docs
-weight: 320
 url: /el/net/aspose.diagram/diagram/addshape/
 ---
 ## AddShape(Shape, string, int) {#addshape}
 
-Προσθέτει σχήμα που δημιουργήθηκε από τον κύριο σε συγκεκριμένη σελίδα.
+Προσθέτει σχήμα που δημιουργήθηκε από το master σε συγκεκριμένη σελίδα.
 
 ```csharp
 public long AddShape(Shape newShape, string masterName, int pageNumber)
@@ -16,26 +15,26 @@ public long AddShape(Shape newShape, string masterName, int pageNumber)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| newShape | Shape | Αντικείμενο νέου σχήματος[`Shape`](../../shape/). |
-| masterName | String | Όνομα πλοιάρχου. |
-| pageNumber | Int32 | Ευρετήριο σελίδας. |
+| newShape | Shape | Νέο αντικείμενο σχήματος[`Shape`](../../shape/). |
+| masterName | String | Το όνομα του Master. |
+| pageNumber | Int32 | Δείκτης της σελίδας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το μοναδικό αναγνωριστικό της συλλογής σχήματος εντός σχημάτων στην καθορισμένη σελίδα.
+Το μοναδικό αναγνωριστικό του σχήματος μέσα στη συλλογή σχημάτων στη συγκεκριμένη σελίδα.
 
 ### Δείτε επίσης
 
 * class [Shape](../../shape/)
 * class [Diagram](../)
-* χώρος ονομάτων [Aspose.Diagram](../../diagram/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddShape(double, double, string, int) {#addshape_2}
 
-Προσθέτει σχήμα που δημιουργήθηκε από τον κύριο στη σελίδα με καθορισμένα PinX και PinY.
+Προσθέτει σχήμα που δημιουργήθηκε από το master στη σελίδα με καθορισμένα PinX και PinY.
 
 ```csharp
 public long AddShape(double pinX, double pinY, string masterName, int pageNumber)
@@ -43,26 +42,26 @@ public long AddShape(double pinX, double pinY, string masterName, int pageNumber
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pinX | Double | Καθορίζει τη συντεταγμένη x του πείρου του σχήματος (κέντρο περιστροφής) σε σχέση με τη σελίδα. |
-| pinY | Double | Καθορίζει τη συντεταγμένη y της ακίδας του σχήματος (κέντρο περιστροφής) σε σχέση με τη σελίδα. |
-| masterName | String | Όνομα πλοιάρχου. |
-| pageNumber | Int32 | Ευρετήριο σελίδας. |
+| pinX | Double | Καθορίζει τη συντεταγμένη x του ακροδέκτη του σχήματος (κέντρο περιστροφής) σε σχέση με τη σελίδα. |
+| pinY | Double | Καθορίζει τη συντεταγμένη y του ακροδέκτη του σχήματος (κέντρο περιστροφής) σε σχέση με τη σελίδα. |
+| masterName | String | Το όνομα του Master. |
+| pageNumber | Int32 | Δείκτης της σελίδας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το μοναδικό αναγνωριστικό της συλλογής σχήματος εντός σχημάτων στην καθορισμένη σελίδα.
+Το μοναδικό αναγνωριστικό του σχήματος μέσα στη συλλογή σχημάτων στη συγκεκριμένη σελίδα.
 
 ### Δείτε επίσης
 
 * class [Diagram](../)
-* χώρος ονομάτων [Aspose.Diagram](../../diagram/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddShape(double, double, double, double, string, int) {#addshape_1}
 
-Προσθέτει σχήμα που δημιουργήθηκε από τον κύριο στη σελίδα με καθορισμένα PinX, PinY, Πλάτος και Ύψος.
+Προσθέτει σχήμα που δημιουργήθηκε από το master στη σελίδα με καθορισμένα PinX, PinY, Width και Height.
 
 ```csharp
 public long AddShape(double pinX, double pinY, double width, double height, string masterName, 
@@ -71,21 +70,21 @@ public long AddShape(double pinX, double pinY, double width, double height, stri
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| pinX | Double | Καθορίζει τη συντεταγμένη x του πείρου του σχήματος (κέντρο περιστροφής) σε σχέση με τη σελίδα. |
-| pinY | Double | Καθορίζει τη συντεταγμένη y της ακίδας του σχήματος (κέντρο περιστροφής) σε σχέση με τη σελίδα. |
-| width | Double | Καθορίζει το πλάτος του σχήματος σε ίντσες. |
-| height | Double | Καθορίζει το ύψος του σχήματος σε ίντσες. |
-| masterName | String | Όνομα πλοιάρχου. |
-| pageNumber | Int32 | Ευρετήριο σελίδας. |
+| pinX | Double | Καθορίζει τη συντεταγμένη x του ακροδέκτη του σχήματος (κέντρο περιστροφής) σε σχέση με τη σελίδα. |
+| pinY | Double | Καθορίζει τη συντεταγμένη y του ακροδέκτη του σχήματος (κέντρο περιστροφής) σε σχέση με τη σελίδα. |
+| πλάτος | Double | Καθορίζει το πλάτος του σχήματος σε ίντσες. |
+| ύψος | Double | Καθορίζει το ύψος του σχήματος σε ίντσες. |
+| masterName | String | Το όνομα του Master. |
+| pageNumber | Int32 | Δείκτης της σελίδας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το μοναδικό αναγνωριστικό της συλλογής σχήματος εντός σχημάτων στην καθορισμένη σελίδα.
+Το μοναδικό αναγνωριστικό του σχήματος μέσα στη συλλογή σχημάτων στη συγκεκριμένη σελίδα.
 
 ### Δείτε επίσης
 
 * class [Diagram](../)
-* χώρος ονομάτων [Aspose.Diagram](../../diagram/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

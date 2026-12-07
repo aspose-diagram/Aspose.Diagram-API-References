@@ -1,14 +1,13 @@
 ---
-title: AddMaster
-second_title: Aspose.Diagram for .NET API Reference
-description: Προσθέτει master στο διάγραμμα από διάγραμμα πηγής κατά Όνομα πλοιάρχου ή Όνομα U.
+title: "Diagram.AddMaster"
+second_title: "Aspose.Diagram for .NET Αναφορά API"
+description: "Diagram μέθοδος. Προσθέτει master στο διάγραμμα από το πηγαίο διάγραμμα με βάση το όνομα ή το NameU του master"
 type: docs
-weight: 310
 url: /el/net/aspose.diagram/diagram/addmaster/
 ---
 ## AddMaster(Diagram, string) {#addmaster}
 
-Προσθέτει master στο διάγραμμα από διάγραμμα πηγής κατά Όνομα πλοιάρχου ή Όνομα U.
+Προσθέτει master στο διάγραμμα από το πηγαίο διάγραμμα με βάση το Name ή NameU του master.
 
 ```csharp
 public int AddMaster(Diagram srcDiagram, string masterName)
@@ -16,24 +15,24 @@ public int AddMaster(Diagram srcDiagram, string masterName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| srcDiagram | Diagram | διάγραμμα πηγής. |
-| masterName | String | Όνομα πλοιάρχου ή Όνομα U. |
+| srcDiagram | Διάγραμμα | πηγαίο διάγραμμα. |
+| masterName | String | Όνομα του Master ή NameU. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το μοναδικό αναγνωριστικό του πλοιάρχου στη συλλογή Masters σε αυτό το διάγραμμα.
+Το μοναδικό αναγνωριστικό του master μέσα στη συλλογή masters σε αυτό το διάγραμμα.
 
 ### Δείτε επίσης
 
 * class [Diagram](../)
-* χώρος ονομάτων [Aspose.Diagram](../../diagram/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(Stream, string) {#addmaster_2}
 
-Προσθέτει master στο διάγραμμα από τη ροή προτύπου κατά Όνομα πλοιάρχου ή Όνομα U.
+Προσθέτει master στο διάγραμμα από ροή προτύπου με βάση το Name ή NameU του master.
 
 ```csharp
 public int AddMaster(Stream templateStream, string masterName)
@@ -41,24 +40,24 @@ public int AddMaster(Stream templateStream, string masterName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| templateStream | Stream | ροή προτύπου. |
-| masterName | String | Όνομα πλοιάρχου ή Όνομα U. |
+| templateStream | Ροή | ροή προτύπου. |
+| masterName | String | Όνομα του Master ή NameU. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το μοναδικό αναγνωριστικό του πλοιάρχου στη συλλογή Masters σε αυτό το διάγραμμα.
+Το μοναδικό αναγνωριστικό του master μέσα στη συλλογή masters σε αυτό το διάγραμμα.
 
 ### Δείτε επίσης
 
 * class [Diagram](../)
-* χώρος ονομάτων [Aspose.Diagram](../../diagram/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(Stream, int) {#addmaster_1}
 
-Προσθέτει master στο διάγραμμα από τη ροή προτύπου κατά αναγνωριστικό κύριου.
+Προσθέτει master στο διάγραμμα από ροή προτύπου με βάση το ID του master.
 
 ```csharp
 public int AddMaster(Stream templateStream, int masterID)
@@ -66,24 +65,24 @@ public int AddMaster(Stream templateStream, int masterID)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| templateStream | Stream | ροή προτύπου. |
-| masterID | Int32 | Το μοναδικό αναγνωριστικό του πλοιάρχου μέσα στη συλλογή Masters στο πρότυπο. |
+| templateStream | Ροή | ροή προτύπου. |
+| masterID | Int32 | Το μοναδικό αναγνωριστικό του master μέσα στη συλλογή masters στο πρότυπο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το μοναδικό αναγνωριστικό του πλοιάρχου στη συλλογή Masters σε αυτό το διάγραμμα.
+Το μοναδικό αναγνωριστικό του master μέσα στη συλλογή masters σε αυτό το διάγραμμα.
 
 ### Δείτε επίσης
 
 * class [Diagram](../)
-* χώρος ονομάτων [Aspose.Diagram](../../diagram/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(string, string) {#addmaster_4}
 
-Προσθέτει master στο διάγραμμα από αρχείο προτύπου κατά Όνομα πλοιάρχου ή Όνομα U.
+Προσθέτει master στο διάγραμμα από αρχείο προτύπου με βάση το Name ή NameU του master.
 
 ```csharp
 public int AddMaster(string templateFilePath, string masterName)
@@ -92,23 +91,23 @@ public int AddMaster(string templateFilePath, string masterName)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | templateFilePath | String | Διαδρομή προς το αρχείο προτύπου (μπορεί να είναι μορφή vdx, vst ή vsd). |
-| masterName | String | Όνομα πλοιάρχου ή Όνομα U. |
+| masterName | String | Όνομα του Master ή NameU. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το μοναδικό αναγνωριστικό του πλοιάρχου στη συλλογή Masters σε αυτό το διάγραμμα.
+Το μοναδικό αναγνωριστικό του master μέσα στη συλλογή masters σε αυτό το διάγραμμα.
 
 ### Δείτε επίσης
 
 * class [Diagram](../)
-* χώρος ονομάτων [Aspose.Diagram](../../diagram/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(string, int) {#addmaster_3}
 
-Προσθέτει master στο διάγραμμα από αρχείο προτύπου κατά αναγνωριστικό master.
+Προσθέτει master στο διάγραμμα από αρχείο προτύπου με βάση το ID του master.
 
 ```csharp
 public int AddMaster(string templateFilePath, int masterID)
@@ -117,16 +116,16 @@ public int AddMaster(string templateFilePath, int masterID)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | templateFilePath | String | Διαδρομή προς το αρχείο προτύπου (μπορεί να είναι μορφή vdx, vst ή vsd). |
-| masterID | Int32 | Το μοναδικό αναγνωριστικό του πλοιάρχου μέσα στη συλλογή Masters στο πρότυπο. |
+| masterID | Int32 | Το μοναδικό αναγνωριστικό του master μέσα στη συλλογή masters στο πρότυπο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή Επιστροφής
 
-Το μοναδικό αναγνωριστικό του πλοιάρχου στη συλλογή Masters σε αυτό το διάγραμμα.
+Το μοναδικό αναγνωριστικό του master μέσα στη συλλογή masters σε αυτό το διάγραμμα.
 
 ### Δείτε επίσης
 
 * class [Diagram](../)
-* χώρος ονομάτων [Aspose.Diagram](../../diagram/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

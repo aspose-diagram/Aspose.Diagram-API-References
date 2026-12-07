@@ -1,14 +1,13 @@
 ---
-title: Add
-second_title: Aspose.Diagram for .NET API Reference
-description: Προσθέστε το αντικείμενο Συντεταγμένη στη συλλογή.
+title: "CoordinateCollection.Add"
+second_title: "Aspose.Diagram for .NET Αναφορά API"
+description: "CoordinateCollection μέθοδος. Προσθέτει το αντικείμενο Coordinate στη συλλογή"
 type: docs
-weight: 170
 url: /el/net/aspose.diagram/coordinatecollection/add/
 ---
 ## Add(Coordinate) {#add_1}
 
-Προσθέστε το αντικείμενο Συντεταγμένη στη συλλογή.
+Προσθέστε το αντικείμενο Coordinate στη συλλογή.
 
 ```csharp
 public int Add(Coordinate item)
@@ -18,8 +17,8 @@ public int Add(Coordinate item)
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -35,8 +34,8 @@ public int Add(MoveTo item)
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -52,8 +51,8 @@ public int Add(LineTo item)
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -69,8 +68,8 @@ public int Add(ArcTo item)
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -86,8 +85,8 @@ public int Add(InfiniteLine item)
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -103,8 +102,8 @@ public int Add(Ellipse item)
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -120,8 +119,8 @@ public int Add(EllipticalArcTo item)
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -137,8 +136,8 @@ public int Add(SplineStart item)
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -154,8 +153,8 @@ public int Add(SplineKnot item)
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -171,8 +170,8 @@ public int Add(PolylineTo item)
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -188,8 +187,8 @@ public int Add(NURBSTo item)
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -205,8 +204,8 @@ public int Add(RelCubBezTo item)
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -222,8 +221,8 @@ public int Add(RelQuadBezTo item)
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -239,8 +238,8 @@ public int Add(RelMoveTo item)
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -256,8 +255,8 @@ public int Add(RelLineTo item)
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -273,7 +272,7 @@ public int Add(RelEllipticalArcTo item)
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* χώρος ονομάτων [Aspose.Diagram](../../coordinatecollection/)
-* συνέλευση [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
