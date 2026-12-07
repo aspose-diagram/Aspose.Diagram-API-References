@@ -1,64 +1,63 @@
 ---
-title: Window
-second_title: Aspose.Diagram for .NET API リファレンス
-description: Microsoft Visio インスタンスで開いているウィンドウを表しますこの要素にはVisio で DatadiagramML ファイルを最初に開いたときにアプリケーション ワークスペースにユーザー インターフェイス ウィンドウを正確に再作成するために必要な情報が含まれています
+title: "クラス Window"
+second_title: "Aspose.Diagram for .NET API リファレンス"
+description: "Aspose.Diagram.Window クラス。Microsoft Visio インスタンス内の開いているウィンドウを表します。この要素は、DatadiagramML ファイルが Visio によって最初に開かれたときに、アプリケーションの作業領域でユーザーインターフェイスウィンドウを正確に再現するために必要な情報を含みます。"
 type: docs
-weight: 4390
 url: /ja/net/aspose.diagram/window/
 ---
 ## Window class
 
-Microsoft Visio インスタンスで開いているウィンドウを表します。この要素には、Visio で DatadiagramML ファイルを最初に開いたときに、アプリケーション ワークスペースにユーザー インターフェイス ウィンドウを正確に再作成するために必要な情報が含まれています。
+Microsoft Visio インスタンス内の開いているウィンドウを表します。この要素は、DatadiagramML ファイルが Visio によって最初に開かれたときに、アプリケーションの作業領域でユーザーインターフェイスウィンドウを正確に再作成するために必要な情報を含みます。
 
 ```csharp
 public class Window
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Window](window/)() | コンストラクター. |
+| [Window](window/)() | コンストラクタ。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Container](../../aspose.diagram/window/container/) { get; set; } | コンテナーの ID: ページ、シート、またはマスター。 ContainerType が指定されている場合にのみ関連し、必要です。 |
-| [ContainerType](../../aspose.diagram/window/containertype/) { get; set; } | 次のいずれかの値になります: Document、Page、または Master。 WindowType が Drawing または Sheet. として指定されている場合にのみ関連します。 |
-| [Document](../../aspose.diagram/window/document/) { get; set; } | このウィンドウに表示されるドキュメントのファイル パス。この属性は、WindowType が Stencil. として指定されているウィンドウに関連します。 |
-| [DynamicGridEnabled](../../aspose.diagram/window/dynamicgridenabled/) { get; set; } | ドキュメントまたはウィンドウでダイナミック グリッド機能を有効にするかどうかを指定します。 |
-| [GlueSettings](../../aspose.diagram/window/gluesettings/) { get; set; } | ドキュメントで接着が有効になっている場合に、形状が接着されるオブジェクトを指定します。 |
-| [ID](../../aspose.diagram/window/id/) { get; set; } | 親要素内の要素の一意の ID. |
-| [Master](../../aspose.diagram/window/master/) { get; set; } | このウィンドウがマスターを表示している場合のマスター ID. |
-| [Page](../../aspose.diagram/window/page/) { get; set; } | このウィンドウがページを表示している場合のページ ID。 WindowType が Drawing として指定され、ContainerType が Page. として指定されている場合にのみ関連します。 |
-| [ParentWindow](../../aspose.diagram/window/parentwindow/) { get; set; } | このステンシル ウィンドウが含まれるウィンドウの ID。 WindowType が Stencil. として指定されている場合にのみ関連します。 |
-| [ReadOnly](../../aspose.diagram/window/readonly/) { get; set; } | このステンシルがドキュメント ステンシルでない場合の読み取り専用フラグ。 |
-| [Sheet](../../aspose.diagram/window/sheet/) { get; set; } | コンテナー内のシートの ID。 Container が Sheet. として指定されている場合のみ関連 |
+| [Container](../../aspose.diagram/window/container/) { get; set; } | コンテナの ID：Page、Sheet、または Master。ContainerType が指定されている場合にのみ関連し、必要です。 |
+| [ContainerType](../../aspose.diagram/window/containertype/) { get; set; } | 次のいずれかの値になる可能性があります: Document、Page、または Master。WindowType が Drawing または Sheet に指定されている場合にのみ関連します。 |
+| [Document](../../aspose.diagram/window/document/) { get; set; } | このウィンドウに表示されるドキュメントのファイルパス。この属性は WindowType が Stencil と指定されたウィンドウに関連します。 |
+| [DynamicGridEnabled](../../aspose.diagram/window/dynamicgridenabled/) { get; set; } | ドキュメントまたはウィンドウで動的グリッド機能が有効かどうかを指定します。 |
+| [GlueSettings](../../aspose.diagram/window/gluesettings/) { get; set; } | 文書で接着が有効な場合に、シェイプが接着するオブジェクトを指定します。 |
+| [ID](../../aspose.diagram/window/id/) { get; set; } | 親要素内での要素の一意の ID です。 |
+| [Master](../../aspose.diagram/window/master/) { get; set; } | このウィンドウがマスターを表示している場合のマスター ID。 |
+| [Page](../../aspose.diagram/window/page/) { get; set; } | このウィンドウがページを表示している場合のページ ID。WindowType が Drawing、ContainerType が Page と指定されている場合にのみ関連します。 |
+| [ParentWindow](../../aspose.diagram/window/parentwindow/) { get; set; } | このステンシルウィンドウが含まれるウィンドウの ID。WindowType が Stencil と指定されている場合にのみ関連します。 |
+| [ReadOnly](../../aspose.diagram/window/readonly/) { get; set; } | このステンシルがドキュメントステンシルでない場合の読み取り専用フラグです。 |
+| [Sheet](../../aspose.diagram/window/sheet/) { get; set; } | コンテナ内のシートのIDです。Container が Sheet と指定されている場合にのみ関連します。 |
 | [ShowConnectionPoints](../../aspose.diagram/window/showconnectionpoints/) { get; set; } | ウィンドウに接続ポイントを表示するかどうかを指定します。 |
 | [ShowGrid](../../aspose.diagram/window/showgrid/) { get; set; } | 描画ウィンドウにグリッドを表示するかどうかを指定します。 |
-| [ShowGuides](../../aspose.diagram/window/showguides/) { get; set; } | 描画ウィンドウにガイドを表示するかどうかを指定します. |
-| [ShowPageBreaks](../../aspose.diagram/window/showpagebreaks/) { get; set; } | ウィンドウに改ページを表示するかどうかを指定します。 |
+| [ShowGuides](../../aspose.diagram/window/showguides/) { get; set; } | 描画ウィンドウにガイドを表示するかどうかを指定します。 |
+| [ShowPageBreaks](../../aspose.diagram/window/showpagebreaks/) { get; set; } | ウィンドウに改ページ記号を表示するかどうかを指定します。 |
 | [ShowRulers](../../aspose.diagram/window/showrulers/) { get; set; } | 描画ウィンドウに定規を表示するかどうかを指定します。 |
-| [SnapAngles](../../aspose.diagram/window/snapangles/) { get; } | SnapAngle 要素のコレクションが含まれています。 |
-| [SnapExtensions](../../aspose.diagram/window/snapextensions/) { get; set; } | アクティブなウィンドウに対して特定のスナップ拡張設定を有効にするか無効にするかを指定します。値は、次の表の値の合計です。 |
-| [SnapSettings](../../aspose.diagram/window/snapsettings/) { get; set; } | ウィンドウでスナップがアクティブな場合に形状がスナップするオブジェクトを指定します。値は、次の表の値の合計である可能性があります。 |
-| [StencilGroup](../../aspose.diagram/window/stencilgroup/) { get; set; } | ウィンドウがメンバーであるマージされたステンシル ウィンドウのグループを指定します。この属性は、WindowType 属性が Stencil である Window 要素にのみ関連し、ステンシル ウィンドウがステンシル ウィンドウのマージされたグループの一部である場合にのみ関連します。同じ結合グループの一部であるすべてのステンシル ウィンドウには、同じ StencilGroup 要素値があります。 |
-| [StencilGroupPos](../../aspose.diagram/window/stencilgrouppos/) { get; set; } | ウィンドウ内のグループ内のステンシルの相対位置を指定する整数を含みます。 |
-| [TabSplitterPos](../../aspose.diagram/window/tabsplitterpos/) { get; set; } | 描画ウィンドウのページ タブ コントロールの幅を指定します (描画ウィンドウの全幅の割合として)。 |
-| [ViewCenterX](../../aspose.diagram/window/viewcenterx/) { get; set; } | オプションの double. |
-| [ViewCenterY](../../aspose.diagram/window/viewcentery/) { get; set; } | オプションの double. |
-| [ViewScale](../../aspose.diagram/window/viewscale/) { get; set; } | オプションの double. |
-| [WindowHeight](../../aspose.diagram/window/windowheight/) { get; set; } | ウィンドウ長方形の高さ. |
-| [WindowLeft](../../aspose.diagram/window/windowleft/) { get; set; } | ウィンドウ長方形の左座標. |
-| [WindowState](../../aspose.diagram/window/windowstate/) { get; set; } | この属性は、次の値の合計になります。 |
-| [WindowTop](../../aspose.diagram/window/windowtop/) { get; set; } | ウィンドウ四角形の上座標. |
-| [WindowType](../../aspose.diagram/window/windowtype/) { get; set; } | 次のいずれかの列挙値: Drawing、Sheet、Stencil、または Icon.WindowType='Stencil' の Window 要素は、親の描画ウィンドウ (WindowType='Drawing') の後、他の描画ウィンドウの前に表示する必要があります。 elements. |
-| [WindowWidth](../../aspose.diagram/window/windowwidth/) { get; set; } | ウィンドウ四角形の幅. |
+| [SnapAngles](../../aspose.diagram/window/snapangles/) { get; } | SnapAngle 要素のコレクションを含みます。 |
+| [SnapExtensions](../../aspose.diagram/window/snapextensions/) { get; set; } | アクティブウィンドウに対して特定のスナップ拡張設定が有効か無効かを指定します。値は以下の表の値の合計になる場合があります。 |
+| [SnapSettings](../../aspose.diagram/window/snapsettings/) { get; set; } | ウィンドウでスナップが有効なときに図形がスナップする対象オブジェクトを指定します。値は以下の表の値の合計になる場合があります。 |
+| [StencilGroup](../../aspose.diagram/window/stencilgroup/) { get; set; } | ウィンドウが所属する結合されたステンシルウィンドウのグループを指定します。この属性は WindowType 属性が Stencil の Window 要素にのみ関連し、かつステンシルウィンドウがステンシルウィンドウの結合グループの一部である場合にのみ適用されます。同じ結合グループに属するすべてのステンシルウィンドウは同じ StencilGroup 要素値を持ちます。 |
+| [StencilGroupPos](../../aspose.diagram/window/stencilgrouppos/) { get; set; } | ウィンドウ内のグループ内でステンシルの相対位置を指定する整数を含みます。 |
+| [TabSplitterPos](../../aspose.diagram/window/tabsplitterpos/) { get; set; } | 描画ウィンドウのページタブコントロールの幅を指定します（描画ウィンドウ全体の幅に対する割合として）。 |
+| [ViewCenterX](../../aspose.diagram/window/viewcenterx/) { get; set; } | オプションの double 型です。 |
+| [ViewCenterY](../../aspose.diagram/window/viewcentery/) { get; set; } | オプションの double 型です。 |
+| [ViewScale](../../aspose.diagram/window/viewscale/) { get; set; } | オプションの double 型です。 |
+| [WindowHeight](../../aspose.diagram/window/windowheight/) { get; set; } | ウィンドウ矩形の高さです。 |
+| [WindowLeft](../../aspose.diagram/window/windowleft/) { get; set; } | ウィンドウ矩形の左座標です。 |
+| [WindowState](../../aspose.diagram/window/windowstate/) { get; set; } | この属性は以下の値の合計になる場合があります。 |
+| [WindowTop](../../aspose.diagram/window/windowtop/) { get; set; } | ウィンドウ矩形の上座標です。 |
+| [WindowType](../../aspose.diagram/window/windowtype/) { get; set; } | 列挙値で、次のいずれかになる可能性があります：Drawing、Sheet、Stencil、または Icon。WindowType='Stencil' の Window 要素は、親の描画ウィンドウ (WindowType='Drawing') の後、他の描画ウィンドウ要素の前に配置する必要があります。 |
+| [WindowWidth](../../aspose.diagram/window/windowwidth/) { get; set; } | ウィンドウ矩形の幅です。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Diagram](../../aspose.diagram/)
-* 組み立て [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

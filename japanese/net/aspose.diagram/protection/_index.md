@@ -1,14 +1,13 @@
 ---
-title: Protection
-second_title: Aspose.Diagram for .NET API リファレンス
-description: ロックは不注意による図形の変更を防ぐのに役立ちますがMicrosoft Visio が他の状況で値をリセットするのを防ぐことはできませんまたシェイプシート ウィンドウで行われた変更に対しても保護されません
+title: "クラス Protection"
+second_title: "Aspose.Diagram for .NET API リファレンス"
+description: "Aspose.Diagram.Protection クラス。ロック機能は形状への偶発的な変更を防止しますが、他の状況で Microsoft Visio が値をリセットすることは防げません。また、ShapeSheet ウィンドウでの変更からも保護しません。"
 type: docs
-weight: 2880
 url: /ja/net/aspose.diagram/protection/
 ---
 ## Protection class
 
-ロックは、不注意による図形の変更を防ぐのに役立ちますが、Microsoft Visio が他の状況で値をリセットするのを防ぐことはできません。また、シェイプシート ウィンドウで行われた変更に対しても保護されません。
+ロックはシェイプへの偶発的な変更を防止するのに役立ちますが、他の状況で Microsoft Visio が値をリセットすることは防げません。また、ShapeSheet ウィンドウでの変更からも保護しません。
 
 ```csharp
 public class Protection
@@ -18,31 +17,31 @@ public class Protection
 
 | 名前 | 説明 |
 | --- | --- |
-| [Del](../../aspose.diagram/protection/del/) { get; set; } | 要素がローカルで削除されたかどうかを示すフラグ。値 1 は、要素がローカルで削除されたことを示します。 |
-| [LockAspect](../../aspose.diagram/protection/lockaspect/) { get; } | 形状の縦横比をロックするかどうかを指定します。ロックされている場合、形状は比例してのみサイズ変更できます。 1 次元でサイズを変更することはできません. |
-| [LockBegin](../../aspose.diagram/protection/lockbegin/) { get; } | 1-D 形状の始点が特定の位置に固定されているかどうかを指定します. |
-| [LockCalcWH](../../aspose.diagram/protection/lockcalcwh/) { get; } | 頂点が編集されたとき、または Geom 要素で要素タイプが変更されたときに再計算できないように、形状の選択四角形をロックするかどうかを指定します. |
-| [LockCrop](../../aspose.diagram/protection/lockcrop/) { get; } | Microsoft Visio のトリミング ツールで外部オブジェクトがトリミングされないようにロックするかどうかを指定します。 |
-| [LockCustProp](../../aspose.diagram/protection/lockcustprop/) { get; } | [カスタム プロパティの定義] ダイアログ ボックスを使用して、ユーザーがユーザー インターフェイス (UI) でカスタム プロパティを追加、削除、または変更できるかどうかを決定します。 |
-| [LockDelete](../../aspose.diagram/protection/lockdelete/) { get; } | 図形が削除されないようにロックするかどうかを指定します. |
-| [LockEnd](../../aspose.diagram/protection/lockend/) { get; } | 1-D 形状の終点が特定の位置に固定されているかどうかを指定します. |
-| [LockFormat](../../aspose.diagram/protection/lockformat/) { get; } | 図形の書式設定をロックして変更できないようにするかどうかを指定します。具体的には、この要素は、テキスト、線、および塗りつぶしの書式設定の変更、または形状が継承する Style 要素の変更から保護します. |
-| [LockFromGroupFormat](../../aspose.diagram/protection/lockfromgroupformat/) { get; } | サブシェイプは、Visio ユーザー インターフェイスで親グループ図形に適用される書式変更をブロックできます。そうしないと、個々のグループ図形にカスケードされます。 |
-| [LockGroup](../../aspose.diagram/protection/lockgroup/) { get; } | グループをロックしてグループ化を解除できないようにするかどうかを指定します。 |
-| [LockHeight](../../aspose.diagram/protection/lockheight/) { get; } | 形状の高さをロックするかどうかを指定します。ロックされている場合、形状のサイズを変更しても高さは変わりません。 |
-| [LockMoveX](../../aspose.diagram/protection/lockmovex/) { get; } | 形状の水平位置をロックして、水平方向に移動できないようにするかどうかを指定します。 |
-| [LockMoveY](../../aspose.diagram/protection/lockmovey/) { get; } | 図形の垂直位置をロックして、垂直方向に移動できないようにするかどうかを指定します。 |
-| [LockRotate](../../aspose.diagram/protection/lockrotate/) { get; } | 回転ツールまたは Microsoft Visio の [左に回転] コマンドまたは [右に回転] コマンドを使用して回転しないように図形をロックするかどうかを指定します。 |
-| [LockSelect](../../aspose.diagram/protection/lockselect/) { get; } | 頂点が編集されたとき、または Geom 要素で要素タイプが変更されたときに再計算できないように、形状の選択四角形をロックするかどうかを指定します. |
-| [LockTextEdit](../../aspose.diagram/protection/locktextedit/) { get; } | 図形のテキストをロックして編集できないようにするかどうかを指定します。ただし、[テキスト] ダイアログ ボックスの [フォント] タブにある [スタイル] オプションを使用して、スタイルを適用することにより、テキストを書式設定することができます. |
-| [LockThemeColors](../../aspose.diagram/protection/lockthemecolors/) { get; } | ユーザーがシェイプにテーマ カラーを適用できないようにします。 |
-| [LockThemeEffects](../../aspose.diagram/protection/lockthemeeffects/) { get; } | ユーザーがシェイプにテーマ効果を適用できないようにします。 |
-| [LockVtxEdit](../../aspose.diagram/protection/lockvtxedit/) { get; } | シェイプの頂点をロックして、ツールバーのどのツールでも編集できないようにするかどうかを指定します。 |
-| [LockWidth](../../aspose.diagram/protection/lockwidth/) { get; } | 形状のサイズが変更されたときに変更されないように、形状の幅をロックするかどうかを指定します。 |
+| [Del](../../aspose.diagram/protection/del/) { get; set; } | 要素がローカルで削除されたかどうかを示すフラグです。値が 1 の場合、要素はローカルで削除されたことを示します。 |
+| [LockAspect](../../aspose.diagram/protection/lockaspect/) { get; } | 形状のアスペクト比がロックされているかどうかを指定します。ロックされている場合、形状は比例的にサイズ変更でき、単一の次元でサイズ変更することはできません。 |
+| [LockBegin](../../aspose.diagram/protection/lockbegin/) { get; } | 1 次元形状の開始点が特定の位置にロックされているかどうかを指定します。 |
+| [LockCalcWH](../../aspose.diagram/protection/lockcalcwh/) { get; } | 形状の選択矩形がロックされているかどうかを指定します。これにより、頂点が編集されたり、Geom 要素内の要素タイプが変更されたりした際に再計算されません。 |
+| [LockCrop](../../aspose.diagram/protection/lockcrop/) { get; } | Microsoft Visio の Crop ツールで切り取られることに対して、外部オブジェクトがロックされているかどうかを指定します。 |
+| [LockCustProp](../../aspose.diagram/protection/lockcustprop/) { get; } | ユーザーが「カスタム プロパティの定義」ダイアログ ボックスを使用して、ユーザーインターフェイス (UI) でカスタム プロパティを追加、削除、または変更できるかどうかを決定します。 |
+| [LockDelete](../../aspose.diagram/protection/lockdelete/) { get; } | 形状が削除されることに対してロックされているかどうかを指定します。 |
+| [LockEnd](../../aspose.diagram/protection/lockend/) { get; } | 1 次元シェイプの終点が特定の位置にロックされているかどうかを指定します。 |
+| [LockFormat](../../aspose.diagram/protection/lockformat/) { get; } | シェイプの書式がロックされて変更できないかどうかを指定します。具体的には、この要素はテキスト、線、塗りつぶしの書式の変更や、シェイプが継承する Style 要素の変更から保護します。 |
+| [LockFromGroupFormat](../../aspose.diagram/protection/lockfromgroupformat/) { get; } | Visio ユーザーインターフェイスで親グループシェイプに適用され、個々のグループシェイプへと伝播する可能性のある書式変更を、サブシェイプがブロックできるようにします。 |
+| [LockGroup](../../aspose.diagram/protection/lockgroup/) { get; } | グループがロックされていて解除できないかどうかを指定します。 |
+| [LockHeight](../../aspose.diagram/protection/lockheight/) { get; } | シェイプの高さがロックされているかどうかを指定します。ロックされている場合、シェイプのサイズ変更時に高さは変わりません。 |
+| [LockMoveX](../../aspose.diagram/protection/lockmovex/) { get; } | シェイプの水平位置がロックされていて水平に移動できないかどうかを指定します。 |
+| [LockMoveY](../../aspose.diagram/protection/lockmovey/) { get; } | シェイプの垂直位置がロックされていて垂直に移動できないかどうかを指定します。 |
+| [LockRotate](../../aspose.diagram/protection/lockrotate/) { get; } | シェイプが Microsoft Visio の回転ツールや「左回転」・「右回転」コマンドで回転できないようにロックされているかどうかを指定します。 |
+| [LockSelect](../../aspose.diagram/protection/lockselect/) { get; } | 形状の選択矩形がロックされているかどうかを指定します。これにより、頂点が編集されたり、Geom 要素内の要素タイプが変更されたりした際に再計算されません。 |
+| [LockTextEdit](../../aspose.diagram/protection/locktextedit/) { get; } | シェイプのテキストがロックされて編集できないかどうかを指定します。ただし、テキストはスタイルを適用したり、テキスト ダイアログ ボックスのフォント タブにある Style オプションを使用して書式設定できる場合があります。 |
+| [LockThemeColors](../../aspose.diagram/protection/lockthemecolors/) { get; } | ユーザーがシェイプにテーマカラーを適用するのを防止します。 |
+| [LockThemeEffects](../../aspose.diagram/protection/lockthemeeffects/) { get; } | ユーザーがシェイプにテーマ効果を適用するのを防止します。 |
+| [LockVtxEdit](../../aspose.diagram/protection/lockvtxedit/) { get; } | シェイプの頂点がロックされていて、ツールバー上のいかなるツールでも編集できないかどうかを指定します。 |
+| [LockWidth](../../aspose.diagram/protection/lockwidth/) { get; } | シェイプの幅がロックされていて、サイズ変更時に変わらないかどうかを指定します。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Diagram](../../aspose.diagram/)
-* 組み立て [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

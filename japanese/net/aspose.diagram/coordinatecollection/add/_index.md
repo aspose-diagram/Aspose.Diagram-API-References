@@ -1,14 +1,13 @@
 ---
-title: Add
-second_title: Aspose.Diagram for .NET API リファレンス
-description: Coordinate オブジェクトをコレクションに追加します
+title: "CoordinateCollection.Add"
+second_title: "Aspose.Diagram for .NET API リファレンス"
+description: "CoordinateCollection メソッド。コレクションに Coordinate オブジェクトを追加します。"
 type: docs
-weight: 170
 url: /ja/net/aspose.diagram/coordinatecollection/add/
 ---
 ## Add(Coordinate) {#add_1}
 
-Coordinate オブジェクトをコレクションに追加します。
+コレクションに Coordinate オブジェクトを追加します。
 
 ```csharp
 public int Add(Coordinate item)
@@ -18,8 +17,8 @@ public int Add(Coordinate item)
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -35,14 +34,14 @@ public int Add(MoveTo item)
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(LineTo) {#add_5}
 
-LineTo オブジェクトをコレクションに追加します。
+コレクションに LineTo オブジェクトを追加します。
 
 ```csharp
 public int Add(LineTo item)
@@ -52,14 +51,14 @@ public int Add(LineTo item)
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(ArcTo) {#add}
 
-ArcTo オブジェクトをコレクションに追加します。
+コレクションに ArcTo オブジェクトを追加します。
 
 ```csharp
 public int Add(ArcTo item)
@@ -69,14 +68,14 @@ public int Add(ArcTo item)
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(InfiniteLine) {#add_4}
 
-InfiniteLine オブジェクトをコレクションに追加します。
+コレクションに InfiniteLine オブジェクトを追加します。
 
 ```csharp
 public int Add(InfiniteLine item)
@@ -86,14 +85,14 @@ public int Add(InfiniteLine item)
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(Ellipse) {#add_2}
 
-Ellipse オブジェクトをコレクションに追加します。
+コレクションに Ellipse オブジェクトを追加します。
 
 ```csharp
 public int Add(Ellipse item)
@@ -103,14 +102,14 @@ public int Add(Ellipse item)
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(EllipticalArcTo) {#add_3}
 
-EllipticalArcTo オブジェクトをコレクションに追加します。
+コレクションに EllipticalArcTo オブジェクトを追加します。
 
 ```csharp
 public int Add(EllipticalArcTo item)
@@ -120,8 +119,8 @@ public int Add(EllipticalArcTo item)
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -137,8 +136,8 @@ public int Add(SplineStart item)
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -154,8 +153,8 @@ public int Add(SplineKnot item)
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -171,8 +170,8 @@ public int Add(PolylineTo item)
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -188,8 +187,8 @@ public int Add(NURBSTo item)
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -205,8 +204,8 @@ public int Add(RelCubBezTo item)
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -222,8 +221,8 @@ public int Add(RelQuadBezTo item)
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -239,8 +238,8 @@ public int Add(RelMoveTo item)
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -256,14 +255,14 @@ public int Add(RelLineTo item)
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelEllipticalArcTo) {#add_10}
 
-RelEllipticalArcTo オブジェクトをコレクションに追加します。
+コレクションに RelEllipticalArcTo オブジェクトを追加します。
 
 ```csharp
 public int Add(RelEllipticalArcTo item)
@@ -273,7 +272,7 @@ public int Add(RelEllipticalArcTo item)
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,14 +1,13 @@
 ---
-title: Remove
-second_title: Aspose.Diagram for .NET API リファレンス
-description: Coordinate オブジェクトをコレクションから削除します
+title: "CoordinateCollection.Remove"
+second_title: "Aspose.Diagram for .NET API リファレンス"
+description: "CoordinateCollection メソッド。コレクションから Coordinate オブジェクトを削除します。"
 type: docs
-weight: 180
 url: /ja/net/aspose.diagram/coordinatecollection/remove/
 ---
 ## Remove(Coordinate) {#remove_1}
 
-Coordinate オブジェクトをコレクションから削除します。
+コレクションから Coordinate オブジェクトを削除します。
 
 ```csharp
 public void Remove(Coordinate item)
@@ -18,8 +17,8 @@ public void Remove(Coordinate item)
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -35,8 +34,8 @@ public void Remove(MoveTo item)
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -52,8 +51,8 @@ public void Remove(LineTo item)
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -69,14 +68,14 @@ public void Remove(ArcTo item)
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(InfiniteLine) {#remove_4}
 
-InfiniteLine オブジェクトをコレクションから削除します。
+コレクションから InfiniteLine オブジェクトを削除します。
 
 ```csharp
 public void Remove(InfiniteLine item)
@@ -86,14 +85,14 @@ public void Remove(InfiniteLine item)
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(Ellipse) {#remove_2}
 
-Ellipse オブジェクトをコレクションから削除します。
+コレクションから Ellipse オブジェクトを削除します。
 
 ```csharp
 public void Remove(Ellipse item)
@@ -103,14 +102,14 @@ public void Remove(Ellipse item)
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(EllipticalArcTo) {#remove_3}
 
-EllipticalArcTo オブジェクトをコレクションから削除します。
+コレクションから EllipticalArcTo オブジェクトを削除します。
 
 ```csharp
 public void Remove(EllipticalArcTo item)
@@ -120,8 +119,8 @@ public void Remove(EllipticalArcTo item)
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -137,8 +136,8 @@ public void Remove(SplineStart item)
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -154,8 +153,8 @@ public void Remove(SplineKnot item)
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -171,14 +170,14 @@ public void Remove(PolylineTo item)
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(NURBSTo) {#remove_7}
 
-NURBSTo オブジェクトをコレクションから削除します。
+コレクションから NURBSTo オブジェクトを削除します。
 
 ```csharp
 public void Remove(NURBSTo item)
@@ -188,8 +187,8 @@ public void Remove(NURBSTo item)
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -205,8 +204,8 @@ public void Remove(RelCubBezTo item)
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -222,8 +221,8 @@ public void Remove(RelQuadBezTo item)
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -239,8 +238,8 @@ public void Remove(RelMoveTo item)
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -256,8 +255,8 @@ public void Remove(RelLineTo item)
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -273,7 +272,7 @@ public void Remove(RelEllipticalArcTo item)
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* 名前空間 [Aspose.Diagram](../../coordinatecollection/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

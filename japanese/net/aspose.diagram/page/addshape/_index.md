@@ -1,62 +1,118 @@
 ---
-title: AddShape
-second_title: Aspose.Diagram for .NET API リファレンス
-description: 定義済みの PinX と PinY を使用してマスターによって作成された形状をページに追加します
+title: "Page.AddShape"
+second_title: "Aspose.Diagram for .NET API リファレンス"
+description: "Page メソッド。マスターで作成されたシェイプを、定義された PinX と PinY を使用してページに追加します。"
 type: docs
-weight: 210
 url: /ja/net/aspose.diagram/page/addshape/
 ---
-## AddShape(double, double, string) {#addshape_4}
+## AddShape(double, double, string, bool) {#addshape_6}
 
-定義済みの PinX と PinY を使用して、マスターによって作成された形状をページに追加します。
+定義された PinX と PinY を持つページ上にマスターで作成されたシェイプを追加します。
+
+```csharp
+public long AddShape(double pinX, double pinY, string masterName, bool isCalculate)
+```
+
+| Parameter | Type | 説明 |
+| --- | --- | --- |
+| pinX | Double | ページに対するシェイプのピン（回転中心）の x 座標を指定します。 |
+| pinY | Double | ページに対するシェイプのピン（回転中心）の y 座標を指定します。 |
+| masterName | String | マスターの名前です。 |
+| isCalculate | Boolean | 計算シェイプかどうかです。 |
+
+### 戻り値
+
+指定されたページのシェイプコレクション内のシェイプの一意の IDです。
+
+### 関連項目
+
+* class [Page](../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
+
+---
+
+## AddShape(double, double, double, double, string, bool) {#addshape_4}
+
+定義された PinX と PinY を持つページ上にマスターで作成されたシェイプを追加します。
+
+```csharp
+public long AddShape(double pinX, double pinY, double width, double height, string masterName, 
+    bool isCalculate)
+```
+
+| Parameter | Type | 説明 |
+| --- | --- | --- |
+| pinX | Double | ページに対するシェイプのピン（回転中心）の x 座標を指定します。 |
+| pinY | Double | ページに対するシェイプのピン（回転中心）の y 座標を指定します。 |
+| width | Double | シェイプの幅をインチ単位で指定します。 |
+| height | Double | シェイプの高さをインチ単位で指定します。 |
+| masterName | String | マスターの名前です。 |
+| isCalculate | Boolean | 計算シェイプかどうかです。 |
+
+### 戻り値
+
+指定されたページのシェイプコレクション内のシェイプの一意の IDです。
+
+### 関連項目
+
+* class [Page](../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
+
+---
+
+## AddShape(double, double, string) {#addshape_5}
+
+定義された PinX と PinY を持つページ上にマスターで作成されたシェイプを追加します。
 
 ```csharp
 public long AddShape(double pinX, double pinY, string masterName)
 ```
 
-| パラメータ | タイプ | 説明 |
+| Parameter | Type | 説明 |
 | --- | --- | --- |
-| pinX | Double | ページに対する図形のピン (回転の中心) の x 座標を指定します。 |
-| pinY | Double | ページに対する図形のピン (回転の中心) の y 座標を指定します。 |
-| masterName | String | マスターの名前。 |
+| pinX | Double | ページに対するシェイプのピン（回転中心）の x 座標を指定します。 |
+| pinY | Double | ページに対するシェイプのピン（回転中心）の y 座標を指定します。 |
+| masterName | String | マスターの名前です。 |
 
 ### 戻り値
 
-指定されたページの図形コレクション内の図形の一意の ID。
+指定されたページのシェイプコレクション内のシェイプの一意の IDです。
 
 ### 関連項目
 
 * class [Page](../)
-* 名前空間 [Aspose.Diagram](../../page/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddShape(double, double, double, double, string) {#addshape_3}
 
-定義された PinX、PinY、Width、および Height を使用して、マスターによって作成された形状をページに追加します。
+定義された PinX、PinY、幅、そして高さを持つページ上にマスターで作成されたシェイプを追加します。
 
 ```csharp
 public long AddShape(double pinX, double pinY, double width, double height, string masterName)
 ```
 
-| パラメータ | タイプ | 説明 |
+| Parameter | Type | 説明 |
 | --- | --- | --- |
-| pinX | Double | ページに対する図形のピン (回転の中心) の x 座標を指定します。 |
-| pinY | Double | ページに対する図形のピン (回転の中心) の y 座標を指定します。 |
-| width | Double | シェイプの幅をインチで指定します。 |
-| height | Double | シェイプの高さをインチで指定します。 |
-| masterName | String | マスターの名前。 |
+| pinX | Double | ページに対するシェイプのピン（回転中心）の x 座標を指定します。 |
+| pinY | Double | ページに対するシェイプのピン（回転中心）の y 座標を指定します。 |
+| width | Double | シェイプの幅をインチ単位で指定します。 |
+| height | Double | シェイプの高さをインチ単位で指定します。 |
+| masterName | String | マスターの名前です。 |
 
 ### 戻り値
 
-指定されたページの図形コレクション内の図形の一意の ID。
+指定されたページのシェイプコレクション内のシェイプの一意の IDです。
 
 ### 関連項目
 
 * class [Page](../)
-* 名前空間 [Aspose.Diagram](../../page/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -70,8 +126,8 @@ public long AddShape(double pinX, double pinY, double width, double height, Stre
 ### 関連項目
 
 * class [Page](../)
-* 名前空間 [Aspose.Diagram](../../page/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -84,33 +140,33 @@ public long AddShape(double pinX, double pinY, double width, double height, Stre
 ### 関連項目
 
 * class [Page](../)
-* 名前空間 [Aspose.Diagram](../../page/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddShape(Shape, string) {#addshape}
 
-マスターによって作成された形状を特定のページに追加します。
+マスターで作成されたシェイプを特定のページに追加します。
 
 ```csharp
 public long AddShape(Shape newShape, string masterName)
 ```
 
-| パラメータ | タイプ | 説明 |
+| Parameter | Type | 説明 |
 | --- | --- | --- |
-| newShape | Shape | 新しいシェイプ オブジェクト[`Shape`](../../shape/). |
-| masterName | String | マスターの名前。 |
+| newShape | Shape | 新しいシェイプオブジェクト[`Shape`](../../shape/)。 |
+| masterName | String | マスターの名前です。 |
 
 ### 戻り値
 
-指定されたページの図形コレクション内の図形の一意の ID。
+指定されたページのシェイプコレクション内のシェイプの一意の IDです。
 
 ### 関連項目
 
 * class [Shape](../../shape/)
 * class [Page](../)
-* 名前空間 [Aspose.Diagram](../../page/)
-* 組み立て [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

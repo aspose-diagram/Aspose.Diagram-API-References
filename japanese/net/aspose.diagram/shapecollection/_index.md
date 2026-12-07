@@ -1,9 +1,8 @@
 ---
-title: ShapeCollection
-second_title: Aspose.Diagram for .NET API リファレンス
-description: 形状のコレクション
+title: "クラス ShapeCollection"
+second_title: "Aspose.Diagram for .NET API リファレンス"
+description: "Aspose.Diagram.ShapeCollection クラス。シェイプのコレクション"
 type: docs
-weight: 3580
 url: /ja/net/aspose.diagram/shapecollection/
 ---
 ## ShapeCollection class
@@ -11,37 +10,62 @@ url: /ja/net/aspose.diagram/shapecollection/
 形状のコレクション。
 
 ```csharp
-public class ShapeCollection : Collection
+public class ShapeCollection : Collection<Shape>
 ```
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | コレクションに実際に含まれる要素の数を取得します。 |
-| [Item](../../aspose.diagram/shapecollection/item/) { get; } | 指定されたインデックスの要素を取得します。 |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
 | [Add](../../aspose.diagram/shapecollection/add/)(Shape) | コレクションにシェイプを追加します。 |
-| [Clear](../../aspose.diagram/collection/clear/)() | コレクションからすべての要素を削除します。 |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | 非ジェネリック コレクションに対する単純な反復をサポートします。 |
-| [GetShape](../../aspose.diagram/shapecollection/getshape/#getshape)(long) | 指定した ID の要素を取得します。 |
-| [GetShape](../../aspose.diagram/shapecollection/getshape/#getshape_1)(string) | 指定した名前の要素を取得します。 |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Shape) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Shape, IComparer&lt;Shape&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, Shape, IComparer&lt;Shape&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(Shape) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Shape[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Shape[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, Shape[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;Shape&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;Shape&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;Shape&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;Shape&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;Shape&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;Shape&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;Shape&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;Shape&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;Shape&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;Shape&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [GetShape](../../aspose.diagram/shapecollection/getshape/#getshape)(long) | 指定された ID の要素を取得します。 |
+| [GetShape](../../aspose.diagram/shapecollection/getshape/#getshape_1)(string) | 指定された名前の要素を取得します。 |
 | [GetShapeIncludingChild](../../aspose.diagram/shapecollection/getshapeincludingchild/#getshapeincludingchild)(int) | 指定された ID の子シェイプを含む要素を取得します。 |
 | [GetShapeIncludingChild](../../aspose.diagram/shapecollection/getshapeincludingchild/#getshapeincludingchild_1)(string) | 指定された名前の子シェイプを含む要素を取得します。 |
-| [Group](../../aspose.diagram/shapecollection/group/)(Shape[]) | 形状をグループ化します。 |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | コレクションに存在するアイテムです。 |
-| [Remove](../../aspose.diagram/shapecollection/remove/)(Shape) | コレクションから形状を削除します。 |
-| [RemoveDependsOn](../../aspose.diagram/shapecollection/removedependson/)(Shape) | DEPENDSON シェイプを含むシェイプをコレクションから削除します。 |
-| [UnGroup](../../aspose.diagram/shapecollection/ungroup/)(Shape) | シェイプのグループを解除します。 |
+| [Group](../../aspose.diagram/shapecollection/group/)(Shape[]) | シェイプをグループ化します。 |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Shape) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Shape, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Shape, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Shape) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Shape, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Shape, int, int) |  |
+| [Remove](../../aspose.diagram/shapecollection/remove/)(Shape) | コレクションからシェイプを削除します。 |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
+| [RemoveDependsOn](../../aspose.diagram/shapecollection/removedependson/)(Shape) | コレクションから DEPENDSON シェイプを含むシェイプを削除します。 |
+| [UnGroup](../../aspose.diagram/shapecollection/ungroup/)(Shape) | シェイプのグループ化を解除します。 |
 
 ### 関連項目
 
-* class [Collection](../collection/)
-* 名前空間 [Aspose.Diagram](../../aspose.diagram/)
-* 組み立て [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [Shape](../shape/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
