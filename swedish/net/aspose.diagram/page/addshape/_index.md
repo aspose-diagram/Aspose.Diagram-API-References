@@ -1,14 +1,70 @@
 ---
-title: AddShape
-second_title: Aspose.Diagram för .NET API-referens
-description: Lägger till form skapad av master på sidan med definierade PinX och PinY.
+title: "Page.AddShape"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "Page-metod. Lägger till en form skapad av master på sidan med definierade PinX och PinY"
 type: docs
-weight: 210
 url: /sv/net/aspose.diagram/page/addshape/
 ---
-## AddShape(double, double, string) {#addshape_4}
+## AddShape(double, double, string, bool) {#addshape_6}
 
-Lägger till form skapad av master på sidan med definierade PinX och PinY.
+Lägger till en form skapad av master på sidan med definierade PinX och PinY.
+
+```csharp
+public long AddShape(double pinX, double pinY, string masterName, bool isCalculate)
+```
+
+| Parameter | Typ | Beskrivning |
+| --- | --- | --- |
+| pinX | Double | Anger x-koordinaten för formens pinne (rotationscentrum) i förhållande till sidan. |
+| pinY | Double | Anger y-koordinaten för formens pinne (rotationscentrum) i förhållande till sidan. |
+| masterName | Sträng | Masternamn. |
+| isCalculate | Boolean | Är formen beräknad eller inte. |
+
+### Returvärde
+
+Det unika ID:t för formen i formsamlingen på den angivna sidan.
+
+### Se även
+
+* class [Page](../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
+
+---
+
+## AddShape(double, double, double, double, string, bool) {#addshape_4}
+
+Lägger till en form skapad av master på sidan med definierade PinX och PinY.
+
+```csharp
+public long AddShape(double pinX, double pinY, double width, double height, string masterName, 
+    bool isCalculate)
+```
+
+| Parameter | Typ | Beskrivning |
+| --- | --- | --- |
+| pinX | Double | Anger x-koordinaten för formens pinne (rotationscentrum) i förhållande till sidan. |
+| pinY | Double | Anger y-koordinaten för formens pinne (rotationscentrum) i förhållande till sidan. |
+| width | Double | Anger bredden på formen i tum. |
+| height | Double | Anger höjden på formen i tum. |
+| masterName | Sträng | Masternamn. |
+| isCalculate | Boolean | Är formen beräknad eller inte. |
+
+### Returvärde
+
+Det unika ID:t för formen i formsamlingen på den angivna sidan.
+
+### Se även
+
+* class [Page](../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
+
+---
+
+## AddShape(double, double, string) {#addshape_5}
+
+Lägger till en form skapad av master på sidan med definierade PinX och PinY.
 
 ```csharp
 public long AddShape(double pinX, double pinY, string masterName)
@@ -16,25 +72,25 @@ public long AddShape(double pinX, double pinY, string masterName)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| pinX | Double | Anger x-koordinaten för formens stift (rotationscentrum) i förhållande till sidan. |
-| pinY | Double | Anger y-koordinaten för formens stift (rotationscentrum) i förhållande till sidan. |
-| masterName | String | Mästarens namn. |
+| pinX | Double | Anger x-koordinaten för formens pinne (rotationscentrum) i förhållande till sidan. |
+| pinY | Double | Anger y-koordinaten för formens pinne (rotationscentrum) i förhållande till sidan. |
+| masterName | Sträng | Masternamn. |
 
 ### Returvärde
 
-Det unika ID:t för formen inom formsamlingen på den angivna sidan.
+Det unika ID:t för formen i formsamlingen på den angivna sidan.
 
 ### Se även
 
 * class [Page](../)
-* namnutrymme [Aspose.Diagram](../../page/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddShape(double, double, double, double, string) {#addshape_3}
 
-Lägger till form skapad av master på sidan med definierade PinX, PinY, Width och Height.
+Lägger till en form skapad av master på sidan med definierade PinX, PinY, bredd och höjd.
 
 ```csharp
 public long AddShape(double pinX, double pinY, double width, double height, string masterName)
@@ -42,21 +98,21 @@ public long AddShape(double pinX, double pinY, double width, double height, stri
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| pinX | Double | Anger x-koordinaten för formens stift (rotationscentrum) i förhållande till sidan. |
-| pinY | Double | Anger y-koordinaten för formens stift (rotationscentrum) i förhållande till sidan. |
-| width | Double | Anger formens bredd i tum. |
+| pinX | Double | Anger x-koordinaten för formens pinne (rotationscentrum) i förhållande till sidan. |
+| pinY | Double | Anger y-koordinaten för formens pinne (rotationscentrum) i förhållande till sidan. |
+| width | Double | Anger bredden på formen i tum. |
 | height | Double | Anger höjden på formen i tum. |
-| masterName | String | Mästarens namn. |
+| masterName | Sträng | Masternamn. |
 
 ### Returvärde
 
-Det unika ID:t för formen inom formsamlingen på den angivna sidan.
+Det unika ID:t för formen i formsamlingen på den angivna sidan.
 
 ### Se även
 
 * class [Page](../)
-* namnutrymme [Aspose.Diagram](../../page/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -70,8 +126,8 @@ public long AddShape(double pinX, double pinY, double width, double height, Stre
 ### Se även
 
 * class [Page](../)
-* namnutrymme [Aspose.Diagram](../../page/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -84,14 +140,14 @@ public long AddShape(double pinX, double pinY, double width, double height, Stre
 ### Se även
 
 * class [Page](../)
-* namnutrymme [Aspose.Diagram](../../page/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddShape(Shape, string) {#addshape}
 
-Lägger till form skapad av master till specifik sida.
+Lägger till en form skapad av master till en specifik sida.
 
 ```csharp
 public long AddShape(Shape newShape, string masterName)
@@ -100,17 +156,17 @@ public long AddShape(Shape newShape, string masterName)
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
 | newShape | Shape | Nytt formobjekt[`Shape`](../../shape/). |
-| masterName | String | Mästarens namn. |
+| masterName | Sträng | Masternamn. |
 
 ### Returvärde
 
-Det unika ID:t för formen inom formsamlingen på den angivna sidan.
+Det unika ID:t för formen i formsamlingen på den angivna sidan.
 
 ### Se även
 
 * class [Shape](../../shape/)
 * class [Page](../)
-* namnutrymme [Aspose.Diagram](../../page/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

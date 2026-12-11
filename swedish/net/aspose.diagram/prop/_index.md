@@ -1,14 +1,13 @@
 ---
-title: Prop
-second_title: Aspose.Diagram för .NET API-referens
-description: Innehåller element för att definiera anpassade egenskaper och element för att associera data med en form.
+title: "Klass Prop"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "Aspose.Diagram.Prop-klass. Innehåller element för att definiera anpassade egenskaper och element för att associera data med en form."
 type: docs
-weight: 2850
 url: /sv/net/aspose.diagram/prop/
 ---
 ## Prop class
 
-Innehåller element för att definiera anpassade egenskaper och element för att associera data med en form.
+Innehåller element för att definiera anpassade egenskaper och element för att associera data med en figur.
 
 ```csharp
 public class Prop
@@ -16,39 +15,39 @@ public class Prop
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Prop](prop/)() | Konstruktör. |
+| [Prop](prop/)() | Konstruktor. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [Calendar](../../aspose.diagram/prop/calendar/) { get; } | Bestämmer kalendern som används för anpassade egenskaper, textfält och elementformler. |
-| [Del](../../aspose.diagram/prop/del/) { get; set; } | En flagga som indikerar om elementet har tagits bort lokalt. Ett värde på 1 indikerar att elementet togs bort lokalt. |
-| [Format](../../aspose.diagram/prop/format/) { get; } | Formatelement anger formateringen av en anpassad egenskap som är en sträng, fast lista, nummer, variabellista, datum eller tid, varaktighet eller valuta. Den anpassade egenskapstypen anges i motsvarande Type-element. |
-| [ID](../../aspose.diagram/prop/id/) { get; set; } | Elementets unika ID i dess överordnade element. |
-| [Invisible](../../aspose.diagram/prop/invisible/) { get; } | Invisible element anger om den anpassade egenskapen är synlig i dialogrutan Anpassade egenskaper i Microsoft Visio. |
-| [IX](../../aspose.diagram/prop/ix/) { get; set; } | Det nollbaserade indexet för elementet inom dess överordnade element. |
+| [Del](../../aspose.diagram/prop/del/) { get; set; } | En flagga som indikerar om elementet har raderats lokalt. Ett värde på 1 indikerar att elementet raderades lokalt. |
+| [Format](../../aspose.diagram/prop/format/) { get; } | Format‑elementet anger formateringen av en anpassad egenskap som är en sträng, fast lista, nummer, variabel lista, datum eller tid, varaktighet eller valuta. Den anpassade egenskapstypen anges i motsvarande Type‑element. |
+| [ID](../../aspose.diagram/prop/id/) { get; set; } | Det unika ID:t för elementet inom dess överordnade element. |
+| [Invisible](../../aspose.diagram/prop/invisible/) { get; } | Det osynliga elementet anger om den anpassade egenskapen är synlig i dialogrutan Anpassade egenskaper i Microsoft Visio. |
+| [IX](../../aspose.diagram/prop/ix/) { get; set; } | Det nollbaserade indexet för elementet inom dess förälderelement. |
 | [Label](../../aspose.diagram/prop/label/) { get; } | Anger etiketten som visas för användare i dialogrutan Anpassade egenskaper. |
-| [LangID](../../aspose.diagram/prop/langid/) { get; } | Indikerar lokal-ID (LCID) för språket där cellformeln, texten, anpassad egenskap eller kommentar skrevs in. |
+| [LangID](../../aspose.diagram/prop/langid/) { get; } | Indikerar språk-ID (LCID) för det språk som cellformeln, texten, den anpassade egenskapen eller kommentaren angavs i. |
 | [Name](../../aspose.diagram/prop/name/) { get; set; } | Namnet på elementet. |
 | [NameU](../../aspose.diagram/prop/nameu/) { get; set; } | Det universella namnet på elementet. |
-| [Prompt](../../aspose.diagram/prop/prompt/) { get; } | Prompt-elementet anger beskrivande eller instruktionstext som visas för användare i dialogrutan Anpassade egenskaper när egenskapen är vald. Den här texten visas också som ett verktygstips när muspekaren är pausad över egenskapen i fönstret Anpassade egenskaper. |
+| [Prompt](../../aspose.diagram/prop/prompt/) { get; } | Prompt‑elementet anger beskrivande eller instruktiv text som visas för användare i dialogrutan Anpassade egenskaper när egenskapen är markerad. Denna text visas också som ett verktygstips när muspekaren hålls över egenskapen i fönstret Anpassade egenskaper. |
 | [SortKey](../../aspose.diagram/prop/sortkey/) { get; } | Den anger en nyckel som bestämmer i vilken ordning anpassade egenskaper listas i programmets användargränssnitt. |
-| [Type](../../aspose.diagram/prop/type/) { get; } | Typ anger en datatyp för det anpassade egenskapsvärdet. |
-| [Value](../../aspose.diagram/prop/value/) { get; } | Innehåller lösningsspecifik, välformad XML-data som har prefix i ett explicit namnutrymme och lagras med ett dokument. |
-| [Verify](../../aspose.diagram/prop/verify/) { get; } | Anger om användaren ska ange anpassad egenskapsinformation för en form när en instans skapas eller formen dupliceras eller kopieras. |
+| [Type](../../aspose.diagram/prop/type/) { get; } | Typ specificerar en datatyp för det anpassade egenskapsvärdet. |
+| [Value](../../aspose.diagram/prop/value/) { get; } | Innehåller lösningsspecifik, välformad XML-data som är prefixad i ett explicit namnrymd och lagras med ett dokument. |
+| [Verify](../../aspose.diagram/prop/verify/) { get; } | Anger om användaren frågas att ange information om anpassade egenskaper för en form när en instans skapas eller formen dupliceras eller kopieras. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Clone](../../aspose.diagram/prop/clone/)() | Skapar en djup kopia av denna instans. |
+| [Clone](../../aspose.diagram/prop/clone/)() | Skapar en djup kopia av detta objekt. |
 
 ### Se även
 
-* namnutrymme [Aspose.Diagram](../../aspose.diagram/)
-* hopsättning [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,14 +1,13 @@
 ---
-title: Layout
-second_title: Aspose.Diagram för .NET API-referens
-description: Innehåller element som styr formplacering och inställningar för kopplingsrutt.
+title: "Klasslayout"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "Aspose.Diagram.Layout-klass. Innehåller element som styr formplacering och inställningar för anslutningsruttning"
 type: docs
-weight: 2050
 url: /sv/net/aspose.diagram/layout/
 ---
 ## Layout class
 
-Innehåller element som styr formplacering och inställningar för kopplingsrutt.
+Innehåller element som styr figurplacering och inställningar för anslutningsruttning.
 
 ```csharp
 public class Layout
@@ -16,31 +15,37 @@ public class Layout
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [ConFixedCode](../../aspose.diagram/layout/confixedcode/) { get; } | Bestämmer när en anslutning omdirigeras. |
-| [ConLineJumpCode](../../aspose.diagram/layout/conlinejumpcode/) { get; } | Bestämmer om en koppling hoppar när två kontakter korsar, |
-| [ConLineJumpDirX](../../aspose.diagram/layout/conlinejumpdirx/) { get; } | Bestämmer linjehoppriktningen för linjehopp som inträffar på ett horisontellt segment av en dynamisk kontakt. |
-| [ConLineJumpDirY](../../aspose.diagram/layout/conlinejumpdiry/) { get; } | Bestämmer linjehoppriktningen för linjehopp som sker på ett vertikalt segment av en dynamisk kontakt. |
-| [ConLineJumpStyle](../../aspose.diagram/layout/conlinejumpstyle/) { get; } | Bestämmer linjehoppsstilen för linjehopp på en dynamisk kontakt. |
-| [ConLineRouteExt](../../aspose.diagram/layout/conlinerouteext/) { get; } | Bestämmer utseendet på en kontakt. |
-| [Del](../../aspose.diagram/layout/del/) { get; set; } | En flagga som indikerar om elementet har tagits bort lokalt. Ett värde på 1 indikerar att elementet togs bort lokalt. |
-| [DisplayLevel](../../aspose.diagram/layout/displaylevel/) { get; } | Bestämmer visningsnivåbandet (det relativa området för Z-ordningsgruppering) för formen. |
-| [Relationships](../../aspose.diagram/layout/relationships/) { get; } | Lagrar relationerna mellan behållare, listor, bildtexter och former. |
-| [ShapeFixedCode](../../aspose.diagram/layout/shapefixedcode/) { get; } | Anger placeringsbeteende för en placeringsbar form. |
-| [ShapePermeablePlace](../../aspose.diagram/layout/shapepermeableplace/) { get; } | Anger om placeringsbara former kan placeras ovanpå en form när en användare väljer Lay Out Shapes (meny Shapes). |
-| [ShapePermeableX](../../aspose.diagram/layout/shapepermeablex/) { get; } | Anger om en anslutning kan ledas horisontellt genom en form. |
-| [ShapePermeableY](../../aspose.diagram/layout/shapepermeabley/) { get; } | Anger om en anslutning kan dra vertikalt genom en form. |
-| [ShapePlaceFlip](../../aspose.diagram/layout/shapeplaceflip/) { get; } | Anger hur en form som kan placeras vänds och/eller roteras på sidan när en användare väljer Lay Out Shapes (meny Shapes). |
-| [ShapePlaceStyle](../../aspose.diagram/layout/shapeplacestyle/) { get; set; } | Bestämmer placeringsstilen för barn. |
-| [ShapePlowCode](../../aspose.diagram/layout/shapeplowcode/) { get; } | Anger om en placeringsbar form flyttas bort när du drar en annan placeringsbar form nära formen på ritsidan. |
-| [ShapeRouteStyle](../../aspose.diagram/layout/shaperoutestyle/) { get; } | Anger routingstil och riktning för en anslutning på ritsidan. |
-| [ShapeSplit](../../aspose.diagram/layout/shapesplit/) { get; } | Bestämmer om den här formen kan dela former som är delbara. |
-| [ShapeSplittable](../../aspose.diagram/layout/shapesplittable/) { get; } | Avgör om denna 1D-form kan delas. |
+| [ConLineJumpCode](../../aspose.diagram/layout/conlinejumpcode/) { get; } | Bestämmer om en anslutning hoppar när två anslutningar korsar, |
+| [ConLineJumpDirX](../../aspose.diagram/layout/conlinejumpdirx/) { get; } | Bestämmer riktningen för linjesprång för linjesprång som inträffar på ett horisontellt segment av en dynamisk anslutning. |
+| [ConLineJumpDirY](../../aspose.diagram/layout/conlinejumpdiry/) { get; } | Bestämmer linjesprångens riktning för linjesprång som inträffar på ett vertikalt segment av en dynamisk anslutning. |
+| [ConLineJumpStyle](../../aspose.diagram/layout/conlinejumpstyle/) { get; } | Bestämmer linjesprångsstilen för linjesprång på en dynamisk anslutning. |
+| [ConLineRouteExt](../../aspose.diagram/layout/conlinerouteext/) { get; } | Bestämmer utseendet på en anslutning. |
+| [Del](../../aspose.diagram/layout/del/) { get; set; } | En flagga som indikerar om elementet har raderats lokalt. Ett värde på 1 indikerar att elementet raderades lokalt. |
+| [DisplayLevel](../../aspose.diagram/layout/displaylevel/) { get; } | Bestämmer visningsnivåbandet (det relativa intervallet för Z-ordningsgruppering) för formen. |
+| [Relationships](../../aspose.diagram/layout/relationships/) { get; } | Lagrar relationerna mellan behållare, listor, anmärkningar och former. |
+| [ShapeFixedCode](../../aspose.diagram/layout/shapefixedcode/) { get; } | Anger placeringsbeteende för en placerbar form. |
+| [ShapePermeablePlace](../../aspose.diagram/layout/shapepermeableplace/) { get; } | Anger om placerbara former kan placeras ovanpå en form när en användare väljer Lägg ut former (Formmenyn). |
+| [ShapePermeableX](../../aspose.diagram/layout/shapepermeablex/) { get; } | Anger om en anslutning kan gå horisontellt genom en form. |
+| [ShapePermeableY](../../aspose.diagram/layout/shapepermeabley/) { get; } | Anger om en anslutning kan gå vertikalt genom en form. |
+| [ShapePlaceFlip](../../aspose.diagram/layout/shapeplaceflip/) { get; } | Anger hur en placerbar form vänds och/eller roteras på sidan när en användare väljer Lay Out Shapes (Shapes-meny). |
+| [ShapePlaceStyle](../../aspose.diagram/layout/shapeplacestyle/) { get; set; } | Bestämmer placeringsstilen för underordnade. |
+| [ShapePlowCode](../../aspose.diagram/layout/shapeplowcode/) { get; } | Anger om en placerbar form flyttar sig när du drar en annan placerbar form nära formen på ritningssidan. |
+| [ShapeRouteStyle](../../aspose.diagram/layout/shaperoutestyle/) { get; } | Anger routningsstilen och riktningen för en anslutning på ritningssidan. |
+| [ShapeSplit](../../aspose.diagram/layout/shapesplit/) { get; } | Bestämmer om denna form kan dela former som är delbara. |
+| [ShapeSplittable](../../aspose.diagram/layout/shapesplittable/) { get; } | Bestämmer om denna 1‑D-form kan delas. |
+
+## Metoder
+
+| Namn | Beskrivning |
+| --- | --- |
+| [Clone](../../aspose.diagram/layout/clone/)() | Skapar en djup kopia av detta objekt. |
 
 ### Se även
 
-* namnutrymme [Aspose.Diagram](../../aspose.diagram/)
-* hopsättning [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

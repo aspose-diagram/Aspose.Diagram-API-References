@@ -1,9 +1,8 @@
 ---
-title: Print
-second_title: Aspose.Diagram för .NET API-referens
-description: Skriver ut hela dokumentet till standardskrivaren.
+title: "Diagram.Print"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "Diagram-metod. Skriver ut hela dokumentet till standardskrivaren"
 type: docs
-weight: 400
 url: /sv/net/aspose.diagram/diagram/print/
 ---
 ## Print(PrintSaveOptions) {#print_1}
@@ -16,14 +15,14 @@ public void Print(PrintSaveOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| options | PrintSaveOptions | Utskriftsalternativen. |
+| alternativ | PrintSaveOptions | Utskriftsalternativen. |
 
 ### Se även
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -38,14 +37,14 @@ public void Print()
 ### Se även
 
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string) {#print_6}
 
-Skriv ut hela dokumentet till den angivna skrivaren, med standardutskriftskontrollern (inget användargränssnitt).
+Skriv ut hela dokumentet till den angivna skrivaren, med den standard (utan användargränssnitt) utskriftskontrollen.
 
 ```csharp
 public void Print(string printerName)
@@ -53,23 +52,23 @@ public void Print(string printerName)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| printerName | String | Namnet på skrivaren. Kan vara Null |
+| printerName | Sträng | Namnet på skrivaren.Kan vara Null |
 
-### Anmärkningar
+## Anmärkningar
 
-Om printerName är Null eller tom kommer standardskrivaren att användas.
+Om printerName är Null eller tomt kommer standardskrivaren att användas.
 
 ### Se även
 
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string, PrintSaveOptions) {#print_7}
 
-Skriv ut hela dokumentet till den angivna skrivaren, med standardutskriftskontrollern (inget användargränssnitt).
+Skriv ut hela dokumentet till den angivna skrivaren, med den standard (utan användargränssnitt) utskriftskontrollen.
 
 ```csharp
 public void Print(string printerName, PrintSaveOptions options)
@@ -77,75 +76,58 @@ public void Print(string printerName, PrintSaveOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| printerName | String | Namnet på skrivaren. Kan vara Null |
-| options | PrintSaveOptions | Utskriftsalternativen. |
+| printerName | Sträng | Namnet på skrivaren.Kan vara Null |
+| alternativ | PrintSaveOptions | Utskriftsalternativen. |
 
-### Anmärkningar
+## Anmärkningar
 
-Om printerName är Null eller tom kommer standardskrivaren att användas.
+Om printerName är Null eller tomt kommer standardskrivaren att användas.
 
 ### Se även
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings, PrintSaveOptions) {#print_3}
 
-Skriver ut dokumentet enligt de angivna skrivarinställningarna, med hjälp av standardutskriftskontrollern (utan användargränssnitt).
-
 ```csharp
 public void Print(PrinterSettings printerSettings, PrintSaveOptions options)
 ```
 
-| Parameter | Typ | Beskrivning |
-| --- | --- | --- |
-| printerSettings | PrinterSettings | Skrivarinställningarna som ska användas. |
-| options | PrintSaveOptions | Utskriftsalternativen. |
-
-### Anmärkningar
-
-Objektet System.Drawing.Printing.PrinterSettings låter dig ange vilken skrivare du vill skriva ut på, antalet sidor som ska skrivas ut och andra alternativ.
+| Parameter | Beskrivning |
+| --- | --- |
+| alternativ | Utskriftsalternativen. |
 
 ### Se även
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings) {#print_2}
 
-Skriver ut dokumentet enligt de angivna skrivarinställningarna, med hjälp av standardutskriftskontrollern (utan användargränssnitt).
-
 ```csharp
 public void Print(PrinterSettings printerSettings)
 ```
 
-| Parameter | Typ | Beskrivning |
-| --- | --- | --- |
-| printerSettings | PrinterSettings | Skrivarinställningarna som ska användas. |
-
-### Anmärkningar
-
-Objektet System.Drawing.Printing.PrinterSettings låter dig ange vilken skrivare du vill skriva ut på, antalet sidor som ska skrivas ut och andra alternativ.
-
 ### Se även
 
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings, string, PrintSaveOptions) {#print_5}
 
-Skriver ut dokumentet enligt de angivna skrivarinställningarna, med hjälp av standardutskriftskontrollern (inget användargränssnitt) och ett dokumentnamn.
+Skriver ut dokumentet enligt de angivna skrivarinställningarna, med den standard (utan användargränssnitt) utskriftskontrollen och ett dokumentnamn.
 
 ```csharp
 public void Print(PrinterSettings printerSettings, string documentName, PrintSaveOptions options)
@@ -153,22 +135,22 @@ public void Print(PrinterSettings printerSettings, string documentName, PrintSav
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| printerSettings | PrinterSettings | Skrivarinställningarna som ska användas. |
-| documentName | String | Dokumentnamnet som ska visas (till exempel i en utskriftsstatusdialogruta eller skrivarkö) under utskrift av dokumentet. |
-| options | PrintSaveOptions | Utskriftsalternativen. |
+| printerSettings | PrinterSettings | Skrivarinställningarna att använda. |
+| documentName | Sträng | Dokumentnamnet att visa (till exempel i en utskriftsstatusdialogruta eller skrivarkö) när dokumentet skrivs ut. |
+| alternativ | PrintSaveOptions | Utskriftsalternativen. |
 
 ### Se även
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings, string) {#print_4}
 
-Skriver ut dokumentet enligt de angivna skrivarinställningarna, med hjälp av standardutskriftskontrollern (inget användargränssnitt) och ett dokumentnamn.
+Skriver ut dokumentet enligt de angivna skrivarinställningarna, med den standard (utan användargränssnitt) utskriftskontrollen och ett dokumentnamn.
 
 ```csharp
 public void Print(PrinterSettings printerSettings, string documentName)
@@ -176,20 +158,20 @@ public void Print(PrinterSettings printerSettings, string documentName)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| printerSettings | PrinterSettings | Skrivarinställningarna som ska användas. |
-| documentName | String | Dokumentnamnet som ska visas (till exempel i en utskriftsstatusdialogruta eller skrivarkö) under utskrift av dokumentet. |
+| printerSettings | PrinterSettings | Skrivarinställningarna att använda. |
+| documentName | Sträng | Dokumentnamnet att visa (till exempel i en utskriftsstatusdialogruta eller skrivarkö) när dokumentet skrivs ut. |
 
 ### Se även
 
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string, string, PrintSaveOptions) {#print_9}
 
-Skriver ut dokumentet med standardutskriftskontrollern (utan användargränssnitt) och ett dokumentnamn.
+Skriver ut dokumentet, med den standard (utan användargränssnitt) utskriftskontrollen och ett dokumentnamn.
 
 ```csharp
 public void Print(string printerName, string documentName, PrintSaveOptions options)
@@ -197,22 +179,22 @@ public void Print(string printerName, string documentName, PrintSaveOptions opti
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| printerName | String | Namnet på skrivaren. Kan vara Null |
-| documentName | String | Dokumentnamnet som ska visas (till exempel i en utskriftsstatusdialogruta eller skrivarkö) under utskrift av dokumentet. |
-| options | PrintSaveOptions | Utskriftsalternativen. |
+| printerName | Sträng | Namnet på skrivaren.Kan vara Null |
+| documentName | Sträng | Dokumentnamnet att visa (till exempel i en utskriftsstatusdialogruta eller skrivarkö) när dokumentet skrivs ut. |
+| alternativ | PrintSaveOptions | Utskriftsalternativen. |
 
 ### Se även
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string, string) {#print_8}
 
-Skriver ut dokumentet med standardutskriftskontrollern (utan användargränssnitt) och ett dokumentnamn.
+Skriver ut dokumentet, med den standard (utan användargränssnitt) utskriftskontrollen och ett dokumentnamn.
 
 ```csharp
 public void Print(string printerName, string documentName)
@@ -220,13 +202,13 @@ public void Print(string printerName, string documentName)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| printerName | String | Namnet på skrivaren. Kan vara Null |
-| documentName | String | Dokumentnamnet som ska visas (till exempel i en utskriftsstatusdialogruta eller skrivarkö) under utskrift av dokumentet. |
+| printerName | Sträng | Namnet på skrivaren.Kan vara Null |
+| documentName | Sträng | Dokumentnamnet att visa (till exempel i en utskriftsstatusdialogruta eller skrivarkö) när dokumentet skrivs ut. |
 
 ### Se även
 
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

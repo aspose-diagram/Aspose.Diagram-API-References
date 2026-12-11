@@ -1,9 +1,8 @@
 ---
-title: TimeLineHelper
-second_title: Aspose.Diagram för .NET API-referens
-description: TimeLineHelper för att ställa in egenskapen för tidslinjeformen.
+title: "Klass TimeLineHelper"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "Aspose.Diagram.TimeLineHelper klass. TimeLineHelper för att ställa in egenskap för tidslinjeform"
 type: docs
-weight: 4050
 url: /sv/net/aspose.diagram/timelinehelper/
 ---
 ## TimeLineHelper class
@@ -16,41 +15,41 @@ public class TimeLineHelper
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
 | [TimeLineHelper](timelinehelper/)(Shape) | TimeLineHelper. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [ArrowHead](../../aspose.diagram/timelinehelper/arrowhead/) { set; } | Pilhuvud på tidslinjen shape |
-| [BeginWeek](../../aspose.diagram/timelinehelper/beginweek/) { set; } | Börja veckan med tidslinjen shape |
-| [DateFormatForBE](../../aspose.diagram/timelinehelper/dateformatforbe/) { set; } | DateFormat för start och slut på tidslinjen shape |
-| [DateFormatForIntm](../../aspose.diagram/timelinehelper/dateformatforintm/) { set; } | DateFormat for Intm of timeline shape |
-| [DateFormatStringForBE](../../aspose.diagram/timelinehelper/dateformatstringforbe/) { set; } | DateFormat Sträng för start och slut på tidslinjen shape |
-| [DateFormatStringForIntm](../../aspose.diagram/timelinehelper/dateformatstringforintm/) { set; } | DateFormat String for Intm of timeline shape |
+| [ArrowHead](../../aspose.diagram/timelinehelper/arrowhead/) { set; } | Pilspets för tidslinjeform |
+| [BeginWeek](../../aspose.diagram/timelinehelper/beginweek/) { set; } | Startvecka för tidslinjeform |
+| [DateFormatForBE](../../aspose.diagram/timelinehelper/dateformatforbe/) { set; } | Datumformat för start och slut av tidslinjeform |
+| [DateFormatForIntm](../../aspose.diagram/timelinehelper/dateformatforintm/) { set; } | Datumformat för Intm av tidslinjeform |
+| [DateFormatStringForBE](../../aspose.diagram/timelinehelper/dateformatstringforbe/) { set; } | Datumformatsträng för start och slut av tidslinjeform |
+| [DateFormatStringForIntm](../../aspose.diagram/timelinehelper/dateformatstringforintm/) { set; } | Datumformatsträng för Intm av tidslinjeform |
 | [FiscalStart](../../aspose.diagram/timelinehelper/fiscalstart/) { set; } | Första dagen på räkenskapsåret |
-| [IsAutoUpdate](../../aspose.diagram/timelinehelper/isautoupdate/) { set; } | om data för markörer (milstolpar, intervall) ska uppdateras när de flyttas på tidslinjen |
-| [IsDisplayBE](../../aspose.diagram/timelinehelper/isdisplaybe/) { set; } | om start- och slutdatum ska visas på tidslinjen |
-| [IsDisplayIntm](../../aspose.diagram/timelinehelper/isdisplayintm/) { set; } | om interimistiska datum-/tidstickar ska visas på tidslinjen |
-| [IsDisplayIntmDates](../../aspose.diagram/timelinehelper/isdisplayintmdates/) { set; } | om interimsdatum ska visas på interimistiska ticks |
-| [TimeLineType](../../aspose.diagram/timelinehelper/timelinetype/) { set; } | Börja veckan med tidslinjen shape |
-| [TimePeriodFinish](../../aspose.diagram/timelinehelper/timeperiodfinish/) { get; set; } | Tidsperiod för slutförande av tidslinjen shape |
-| [TimePeriodStart](../../aspose.diagram/timelinehelper/timeperiodstart/) { get; set; } | Tidsperiod för början av tidslinjen shape |
-| [TimeScale](../../aspose.diagram/timelinehelper/timescale/) { get; set; } | skala av tidslinje form |
+| [IsAutoUpdate](../../aspose.diagram/timelinehelper/isautoupdate/) { set; } | om data för markörer (milstolpar, intervaller) ska uppdateras när de flyttas på tidslinjen |
+| [IsDisplayBE](../../aspose.diagram/timelinehelper/isdisplaybe/) { set; } | om Begin- och End-datum ska visas på tidslinjen |
+| [IsDisplayIntm](../../aspose.diagram/timelinehelper/isdisplayintm/) { set; } | om interim datum/tid-tickar ska visas på tidslinjen |
+| [IsDisplayIntmDates](../../aspose.diagram/timelinehelper/isdisplayintmdates/) { set; } | om interim datum ska visas på interim-tickar |
+| [TimeLineType](../../aspose.diagram/timelinehelper/timelinetype/) { set; } | Startvecka för tidslinjeform |
+| [TimePeriodFinish](../../aspose.diagram/timelinehelper/timeperiodfinish/) { get; set; } | Tidsperiod för slutet av tidslinjeform |
+| [TimePeriodStart](../../aspose.diagram/timelinehelper/timeperiodstart/) { get; set; } | Tidsperiod för start av tidslinjeform |
+| [TimeScale](../../aspose.diagram/timelinehelper/timescale/) { get; set; } | skala för tidslinjeform |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [RefreshTimeLine](../../aspose.diagram/timelinehelper/refreshtimeline/)() | Uppdatera tid för tidslinjeformer |
-| static [GetDoubleStringFromDateTime](../../aspose.diagram/timelinehelper/getdoublestringfromdatetime/)(DateTime) | Konvertera datum och tid till dubbelt värde. |
+| [RefreshTimeLine](../../aspose.diagram/timelinehelper/refreshtimeline/)() | Uppdateringstid för tidslinjeformer |
+| static [GetDoubleStringFromDateTime](../../aspose.diagram/timelinehelper/getdoublestringfromdatetime/)(DateTime) | Konvertera datum/tid till ett dubbelvärde. |
 | static [GetWeekEnd](../../aspose.diagram/timelinehelper/getweekend/)(DateTime, int) | getweekstart |
 
 ### Se även
 
-* namnutrymme [Aspose.Diagram](../../aspose.diagram/)
-* hopsättning [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

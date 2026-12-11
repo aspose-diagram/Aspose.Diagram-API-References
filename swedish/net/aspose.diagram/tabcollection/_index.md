@@ -1,42 +1,66 @@
 ---
-title: TabCollection
-second_title: Aspose.Diagram för .NET API-referens
-description: Innehåller en samling flikelement
+title: "Klass TabCollection"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "Aspose.Diagram.TabCollection‑klass. Innehåller en samling av Tab‑element"
 type: docs
-weight: 3960
 url: /sv/net/aspose.diagram/tabcollection/
 ---
 ## TabCollection class
 
-Innehåller en samling flikelement
+Innehåller en samling av Tab-element
 
 ```csharp
-public class TabCollection : Collection
+public class TabCollection : Collection<Tab>
 ```
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Hämtar antalet element som faktiskt finns i samlingen. |
-| [Del](../../aspose.diagram/tabcollection/del/) { get; set; } | En flagga som indikerar om elementet har tagits bort lokalt. Ett värde på 1 indikerar att elementet togs bort lokalt. |
-| [Item](../../aspose.diagram/tabcollection/item/) { get; } | Hämtar elementet vid angivet index. |
-| [IX](../../aspose.diagram/tabcollection/ix/) { get; set; } | Det nollbaserade indexet för elementet inom dess överordnade element. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Del](../../aspose.diagram/tabcollection/del/) { get; set; } | En flagga som indikerar om elementet har raderats lokalt. Ett värde på 1 indikerar att elementet raderades lokalt. |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
+| [IX](../../aspose.diagram/tabcollection/ix/) { get; set; } | Det nollbaserade indexet för elementet inom dess förälderelement. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Add](../../aspose.diagram/tabcollection/add/)(Tab) | Lägg till Tab-objektet i samlingen. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Tar bort alla element från samlingen. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Stöder en enkel iteration över en icke-generisk samling. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Finns objekt i samlingen. |
-| [Remove](../../aspose.diagram/tabcollection/remove/)(Tab) | Ta bort Tab-objektet från samlingen. |
+| [Add](../../aspose.diagram/tabcollection/add/)(Tab) | Lägg till Tab‑objektet i samlingen. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Tab) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Tab, IComparer&lt;Tab&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, Tab, IComparer&lt;Tab&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(Tab) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Tab[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Tab[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, Tab[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;Tab&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;Tab&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;Tab&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;Tab&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;Tab&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;Tab&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;Tab&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;Tab&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;Tab&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;Tab&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Tab) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Tab, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Tab, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Tab) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Tab, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Tab, int, int) |  |
+| [Remove](../../aspose.diagram/tabcollection/remove/)(Tab) | Ta bort Tab‑objektet från samlingen. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
 ### Se även
 
-* class [Collection](../collection/)
-* namnutrymme [Aspose.Diagram](../../aspose.diagram/)
-* hopsättning [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [Tab](../tab/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,14 +1,13 @@
 ---
-title: Control
-second_title: Aspose.Diagram för .NET API-referens
-description: Innehåller element för x och ykoordinaterna för varje kontrollhandtag som definierats för en form och element som anger hur kontrollhandtaget ska bete sig.
+title: "Klass Control"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "Aspose.Diagram.Control klass. Innehåller element för x- och y-koordinaterna för varje kontrollhandtag som definierats för en form samt element som specificerar hur kontrollhandtaget ska bete sig"
 type: docs
-weight: 1010
 url: /sv/net/aspose.diagram/control/
 ---
 ## Control class
 
-Innehåller element för x- och y-koordinaterna för varje kontrollhandtag som definierats för en form, och element som anger hur kontrollhandtaget ska bete sig.
+Innehåller element för x- och y-koordinaterna för varje styrhandtag som definierats för en form, samt element som specificerar hur styrhandtaget ska bete sig.
 
 ```csharp
 public class Control : ICloneable
@@ -16,37 +15,37 @@ public class Control : ICloneable
 
 ## Konstruktörer
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Control](control/)() | Konstruktör. |
+| [Control](control/)() | Konstruktor. |
 
 ## Egenskaper
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [CanGlue](../../aspose.diagram/control/canglue/) { get; set; } | Bestämmer om ett kontrollhandtag kan limmas till andra former. |
-| [Del](../../aspose.diagram/control/del/) { get; set; } | En flagga som indikerar om elementet har tagits bort lokalt. Ett värde på 1 indikerar att elementet togs bort lokalt. |
-| [ID](../../aspose.diagram/control/id/) { get; set; } | Elementets unika ID i dess överordnade element. |
-| [IX](../../aspose.diagram/control/ix/) { get; set; } | Det nollbaserade indexet för elementet inom dess överordnade element. |
+| [CanGlue](../../aspose.diagram/control/canglue/) { get; set; } | Avgör om ett kontrollhandtag kan fästas på andra former. |
+| [Del](../../aspose.diagram/control/del/) { get; set; } | En flagga som indikerar om elementet har raderats lokalt. Ett värde på 1 indikerar att elementet raderades lokalt. |
+| [ID](../../aspose.diagram/control/id/) { get; set; } | Det unika ID:t för elementet inom dess överordnade element. |
+| [IX](../../aspose.diagram/control/ix/) { get; set; } | Det nollbaserade indexet för elementet inom dess förälderelement. |
 | [Name](../../aspose.diagram/control/name/) { get; set; } | Namnet på elementet. |
 | [NameU](../../aspose.diagram/control/nameu/) { get; set; } | Det universella namnet på elementet. |
-| [Prompt](../../aspose.diagram/control/prompt/) { get; set; } | Promptelement anger beskrivande text som visas som ett verktygstips när muspekaren pausas över en forms kontrollhandtag. |
-| [X](../../aspose.diagram/control/x/) { get; set; } | X-koordinaten som anger platsen för en forms kontrollhandtag. |
-| [XCon](../../aspose.diagram/control/xcon/) { get; set; } | Anger vilken typ av beteende som x-koordinaten för kontrollhandtaget uppvisar efter att handtaget har flyttats. |
-| [XDyn](../../aspose.diagram/control/xdyn/) { get; set; } | Anger x-koordinaten för ett kontrollhandtags ankarpunkt i lokala koordinater. Förankringspunkten används för gummiband under dynamik. |
-| [Y](../../aspose.diagram/control/y/) { get; set; } | Y-koordinaten som anger platsen för en forms kontrollhandtag. |
-| [YCon](../../aspose.diagram/control/ycon/) { get; set; } | Anger vilken typ av beteende som x-koordinaten för kontrollhandtaget uppvisar efter att handtaget har flyttats. |
-| [YDyn](../../aspose.diagram/control/ydyn/) { get; set; } | Anger y-koordinaten för ett kontrollhandtags ankarpunkt i lokala koordinater. Förankringspunkten används för gummiband under dynamik. |
+| [Prompt](../../aspose.diagram/control/prompt/) { get; set; } | Prompt-elementet specificerar beskrivande text som visas som ett verktygstips när muspekaren hålls över ett forms kontrollhandtag. |
+| [X](../../aspose.diagram/control/x/) { get; set; } | x-koordinaten som anger placeringen för ett forms kontrollhandtag. |
+| [XCon](../../aspose.diagram/control/xcon/) { get; set; } | Specificerar vilken typ av beteende x-koordinaten för kontrollhandtaget uppvisar efter att handtaget har flyttats. |
+| [XDyn](../../aspose.diagram/control/xdyn/) { get; set; } | Specificerar x-koordinaten för ett kontrollhandtags ankarpunkt i lokala koordinater. Ankarnpunkten används för elastisk återgång under dynamik. |
+| [Y](../../aspose.diagram/control/y/) { get; set; } | y-koordinaten som anger placeringen för ett forms kontrollhandtag. |
+| [YCon](../../aspose.diagram/control/ycon/) { get; set; } | Specificerar vilken typ av beteende x-koordinaten för kontrollhandtaget uppvisar efter att handtaget har flyttats. |
+| [YDyn](../../aspose.diagram/control/ydyn/) { get; set; } | Specificerar y-koordinaten för ett kontrollhandtags ankarpunkt i lokala koordinater. Ankarnpunkten används för elastisk återgång under dynamik. |
 
 ## Metoder
 
-| namn | Beskrivning |
+| Namn | Beskrivning |
 | --- | --- |
-| [Clone](../../aspose.diagram/control/clone/)() | Skapar en djup kopia av denna instans. |
+| [Clone](../../aspose.diagram/control/clone/)() | Skapar en djup kopia av detta objekt. |
 
 ### Se även
 
-* namnutrymme [Aspose.Diagram](../../aspose.diagram/)
-* hopsättning [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

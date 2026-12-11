@@ -1,14 +1,13 @@
 ---
-title: Diagram
-second_title: Aspose.Diagram för .NET API-referens
-description: Default_Constructor
+title: "Diagram.Diagram"
+second_title: "Aspose.Diagram för .NET API‑referens"
+description: "Diagram-konstruktor. Standardkonstruktorn"
 type: docs
-weight: 10
 url: /sv/net/aspose.diagram/diagram/diagram/
 ---
 ## Diagram() {#constructor}
 
-Default_Constructor
+Standardkonstruktören.
 
 ```csharp
 public Diagram()
@@ -17,14 +16,14 @@ public Diagram()
 ### Se även
 
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string) {#constructor_4}
 
-Public class constructor, laddar diagrammet från filen.
+Publik klasskonstruktor, laddar diagrammet från filen.
 
 ```csharp
 public Diagram(string filename)
@@ -32,19 +31,19 @@ public Diagram(string filename)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| filename | String | Filnamnet. |
+| filename | Sträng | Filnamnet. |
 
 ### Se även
 
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream) {#constructor_1}
 
-Public class constructor, laddar diagrammet från strömmen.
+Publik klasskonstruktor, laddar diagrammet från strömmen.
 
 ```csharp
 public Diagram(Stream stream)
@@ -52,19 +51,19 @@ public Diagram(Stream stream)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| stream | Stream | Dataströmmen. |
+| ström | Ström | Datastreamen. |
 
 ### Se även
 
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadFileFormat) {#constructor_5}
 
-Public class constructor, laddar diagrammet från filen med fördefinierat format.
+Publik klasskonstruktor, laddar diagrammet från filen med fördefinierat format.
 
 ```csharp
 public Diagram(string filename, LoadFileFormat format)
@@ -72,21 +71,21 @@ public Diagram(string filename, LoadFileFormat format)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| filename | String | Filnamnet. |
+| filename | Sträng | Filnamnet. |
 | format | LoadFileFormat | Filformatet. |
 
 ### Se även
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadFileFormat) {#constructor_2}
 
-Public class constructor, laddar diagrammet från strömmen med fördefinierat format.
+Publik klasskonstruktor, laddar diagrammet från strömmen med fördefinierat format.
 
 ```csharp
 public Diagram(Stream stream, LoadFileFormat format)
@@ -94,21 +93,21 @@ public Diagram(Stream stream, LoadFileFormat format)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| stream | Stream | Dataströmmen. |
-| format | LoadFileFormat | Uppgifterna[`ladda filformat`](../../loadfileformat/). |
+| ström | Ström | Datastreamen. |
+| format | LoadFileFormat | Data [`load file format`](../../loadfileformat/). |
 
 ### Se även
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadOptions) {#constructor_6}
 
-Public class constructor, laddar diagrammet från filen med fördefinierade laddningsfilalternativ.
+Publik klasskonstruktor, laddar diagrammet från filen med fördefinierade alternativ för filinläsning.
 
 ```csharp
 public Diagram(string filename, LoadOptions options)
@@ -116,21 +115,21 @@ public Diagram(string filename, LoadOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| filename | String | Filnamnet. |
-| options | LoadOptions | Uppgifterna[`laddningsalternativ`](../../loadoptions/). |
+| filename | Sträng | Filnamnet. |
+| options | LoadOptions | Data [`load options`](../../loadoptions/). |
 
 ### Se även
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadOptions) {#constructor_3}
 
-Public class constructor, laddar diagrammet från strömmen med fördefinierade laddningsfilalternativ.
+Publik klasskonstruktor, laddar diagrammet från strömmen med fördefinierade alternativ för filinläsning.
 
 ```csharp
 public Diagram(Stream stream, LoadOptions options)
@@ -138,14 +137,14 @@ public Diagram(Stream stream, LoadOptions options)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| stream | Stream | Dataströmmen. |
-| options | LoadOptions | Uppgifterna[`laddningsalternativ`](../../loadoptions/). |
+| ström | Ström | Datastreamen. |
+| options | LoadOptions | Data [`load options`](../../loadoptions/). |
 
 ### Se även
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* namnutrymme [Aspose.Diagram](../../diagram/)
-* hopsättning [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
