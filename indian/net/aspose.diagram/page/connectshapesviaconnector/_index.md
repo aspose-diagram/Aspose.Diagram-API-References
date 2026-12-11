@@ -1,14 +1,13 @@
 ---
-title: ConnectShapesViaConnector
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: आकृतयं क कनेक्टर के मध्यम से कनेक्ट करें.
+title: "Page.ConnectShapesViaConnector"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Page विधि। कनेक्टर के माध्यम से आकारों को जोड़ें"
 type: docs
-weight: 280
 url: /hi/net/aspose.diagram/page/connectshapesviaconnector/
 ---
 ## ConnectShapesViaConnector(Shape, ConnectionPointPlace, Shape, ConnectionPointPlace, Shape) {#connectshapesviaconnector}
 
-आकृतियों को कनेक्टर के माध्यम से कनेक्ट करें.
+कनेक्टर के माध्यम से आकारों को जोड़ें।
 
 ```csharp
 public void ConnectShapesViaConnector(Shape shapeFrom, ConnectionPointPlace placeFrom, 
@@ -17,25 +16,25 @@ public void ConnectShapesViaConnector(Shape shapeFrom, ConnectionPointPlace plac
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| shapeFrom | Shape | आकार जहां कनेक्टर शुरू होता है[`Shape`](../../shape/). |
-| placeFrom | ConnectionPointPlace | पहले आकार पर वह स्थान जहां कनेक्टर कनेक्ट किया जाएगा[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| shapeTo | Shape | आकार जहां कनेक्टर समाप्त होता है[`Shape`](../../shape/). |
-| placeTo | ConnectionPointPlace | दूसरी आकृति पर वह स्थान जहाँ कनेक्टर जुड़ा होगा[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| connector | Shape | डायनेमिक कनेक्टर प्रकार के साथ आकार[`Shape`](../../shape/). |
+| shapeFrom | Shape | कनेक्टर जहाँ शुरू होता है वह आकार [`Shape`](../../shape/). |
+| placeFrom | ConnectionPointPlace | पहले आकार पर वह स्थान जहाँ कनेक्टर जुड़ जाएगा [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| shapeTo | Shape | कनेक्टर जहाँ समाप्त होता है वह आकार [`Shape`](../../shape/). |
+| placeTo | ConnectionPointPlace | दूसरे आकार पर वह स्थान जहाँ कनेक्टर जुड़ जाएगा [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| connector | Shape | डायनामिक कनेक्टर प्रकार वाला आकार [`Shape`](../../shape/). |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Shape](../../shape/)
 * enum [ConnectionPointPlace](../../../aspose.diagram.manipulation/connectionpointplace/)
 * class [Page](../)
-* नाम स्थान [Aspose.Diagram](../../page/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## ConnectShapesViaConnector(long, ConnectionPointPlace, long, ConnectionPointPlace, long) {#connectshapesviaconnector_1}
 
-आकृतियों को कनेक्टर के माध्यम से कनेक्ट करें.
+कनेक्टर के माध्यम से आकारों को जोड़ें।
 
 ```csharp
 public void ConnectShapesViaConnector(long shapeFromId, ConnectionPointPlace placeFrom, 
@@ -44,24 +43,24 @@ public void ConnectShapesViaConnector(long shapeFromId, ConnectionPointPlace pla
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| shapeFromId | Int64 | आकार की आईडी जहां कनेक्टर शुरू होता है[`Shape`](../../shape/). |
-| placeFrom | ConnectionPointPlace | पहले आकार पर वह स्थान जहां कनेक्टर कनेक्ट किया जाएगा[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| shapeToId | Int64 | आकार की आईडी जहां कनेक्टर समाप्त होता है[`Shape`](../../shape/). |
-| placeTo | ConnectionPointPlace | दूसरी आकृति पर वह स्थान जहाँ कनेक्टर जुड़ा होगा[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| connectorId | Int64 | डायनामिक कनेक्टर प्रकार के साथ आकार की आईडी[`Shape`](../../shape/). |
+| shapeFromId | Int64 | Connector जहाँ शुरू होता है, उस shape का ID [`Shape`](../../shape/). |
+| placeFrom | ConnectionPointPlace | पहले आकार पर वह स्थान जहाँ कनेक्टर जुड़ जाएगा [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| shapeToId | Int64 | कनेक्टर जहाँ समाप्त होता है उस आकार का ID [`Shape`](../../shape/). |
+| placeTo | ConnectionPointPlace | दूसरे आकार पर वह स्थान जहाँ कनेक्टर जुड़ जाएगा [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| connectorId | Int64 | डायनामिक कनेक्टर प्रकार वाले आकार का ID [`Shape`](../../shape/). |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * enum [ConnectionPointPlace](../../../aspose.diagram.manipulation/connectionpointplace/)
 * class [Page](../)
-* नाम स्थान [Aspose.Diagram](../../page/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## ConnectShapesViaConnector(long, string, long, string, long) {#connectshapesviaconnector_2}
 
-आकृतियों को कनेक्टर के माध्यम से कनेक्ट करें.
+कनेक्टर के माध्यम से आकारों को जोड़ें।
 
 ```csharp
 public void ConnectShapesViaConnector(long shapeFromId, string fromConnectionName, long shapeToId, 
@@ -70,16 +69,16 @@ public void ConnectShapesViaConnector(long shapeFromId, string fromConnectionNam
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| shapeFromId | Int64 | आकार की आईडी जहां कनेक्टर शुरू होता है[`Shape`](../../shape/). |
-| fromConnectionName | String | पहले आकार पर कनेक्शन का नाम जहां कनेक्टर जुड़ा होगा। |
-| shapeToId | Int64 | आकार की आईडी जहां कनेक्टर समाप्त होता है[`Shape`](../../shape/). |
-| toConnectionName | String | दूसरे आकार पर कनेक्शन का नाम जहां कनेक्टर जुड़ा होगा। |
-| connectorId | Int64 | डायनामिक कनेक्टर प्रकार के साथ आकार की आईडी[`Shape`](../../shape/). |
+| shapeFromId | Int64 | Connector जहाँ शुरू होता है, उस shape का ID [`Shape`](../../shape/). |
+| fromConnectionName | स्ट्रिंग | पहले आकार पर वह कनेक्शन नाम जहाँ कनेक्टर जुड़ जाएगा। |
+| shapeToId | Int64 | कनेक्टर जहाँ समाप्त होता है उस आकार का ID [`Shape`](../../shape/). |
+| toConnectionName | स्ट्रिंग | दूसरे आकार पर वह कनेक्शन नाम जहाँ कनेक्टर जुड़ जाएगा। |
+| connectorId | Int64 | डायनामिक कनेक्टर प्रकार वाले आकार का ID [`Shape`](../../shape/). |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Page](../)
-* नाम स्थान [Aspose.Diagram](../../page/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

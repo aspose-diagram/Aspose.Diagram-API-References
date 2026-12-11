@@ -1,14 +1,13 @@
 ---
-title: DataColumn
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: परभषत करत है क Visio यूजर इंटरफेस में बहर डेट वंड में डेट कलम कैसे दखई देत है और डेट प्रकर और स्वरूपण क परभषत करके कलम में डेट क यग्य बनत है
+title: "क्लास DataColumn"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Aspose.Diagram.DataColumn क्लास। Visio उपयोगकर्ता इंटरफ़ेस में एक्सटर्नल डेटा विंडो में डेटा कॉलम कैसे दिखता है, इसे परिभाषित करता है और कॉलम में डेटा को उसके डेटा प्रकार और फ़ॉर्मेटिंग को परिभाषित करके योग्य बनाता है।"
 type: docs
-weight: 1100
 url: /hi/net/aspose.diagram/datacolumn/
 ---
 ## DataColumn class
 
-परिभाषित करता है कि Visio यूजर इंटरफेस में बाहरी डेटा विंडो में डेटा कॉलम कैसे दिखाई देता है और डेटा प्रकार और स्वरूपण को परिभाषित करके कॉलम में डेटा को योग्य बनाता है।
+Visio उपयोगकर्ता इंटरफ़ेस में External Data विंडो में डेटा कॉलम की उपस्थिति को परिभाषित करता है और कॉलम के डेटा को उसके डेटा प्रकार और स्वरूपण को परिभाषित करके योग्य बनाता है।
 
 ```csharp
 public class DataColumn
@@ -18,30 +17,30 @@ public class DataColumn
 
 | नाम | विवरण |
 | --- | --- |
-| [DataColumn](datacolumn/)() | कंस्ट्रक्टर. |
+| [DataColumn](datacolumn/)() | कंस्ट्रक्टर। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Calendar](../../aspose.diagram/datacolumn/calendar/) { get; set; } | डेटा कॉलम की कैलेंडर आईडी. |
-| [ColumnNameID](../../aspose.diagram/datacolumn/columnnameid/) { get; set; } | डेटा कॉलम का बाहरी नाम। बाहरी डेटा विंडो में शीर्षकों में और डेटा ग्राफ़िक्स में लेबल में दिखाई देता है। |
+| [Calendar](../../aspose.diagram/datacolumn/calendar/) { get; set; } | डेटा कॉलम का कैलेंडर आईडी। |
+| [ColumnNameID](../../aspose.diagram/datacolumn/columnnameid/) { get; set; } | डेटा कॉलम का बाहरी नाम। एक्सटर्नल डेटा विंडो में शीर्षकों और डेटा ग्राफ़िक्स में लेबल में दिखाई देता है। |
 | [Currency](../../aspose.diagram/datacolumn/currency/) { get; set; } | डेटा कॉलम की मुद्रा आईडी। |
 | [DataType](../../aspose.diagram/datacolumn/datatype/) { get; set; } | डेटा कॉलम में डेटा का प्रकार। |
-| [Degree](../../aspose.diagram/datacolumn/degree/) { get; set; } | इकाइयों की डिग्री (शक्ति) निर्दिष्ट करता है, उदाहरण के लिए चुकता, या घन। डिफ़ॉल्ट (विशेषता अनुपस्थित) 1. है |
-| [DisplayOrder](../../aspose.diagram/datacolumn/displayorder/) { get; set; } | बाहरी डेटा विंडो में डेटा कॉलम की प्रदर्शन स्थिति को सबसे बाएं कॉलम (0) से सबसे दाएं कॉलम (सबसे बड़ा मान) तक परिभाषित करता है। |
+| [Degree](../../aspose.diagram/datacolumn/degree/) { get; set; } | इकाइयों की डिग्री (पावर) निर्दिष्ट करता है, उदाहरण के लिए वर्ग या घन। डिफ़ॉल्ट (गुणधर्म अनुपस्थित) 1 है। |
+| [DisplayOrder](../../aspose.diagram/datacolumn/displayorder/) { get; set; } | बाहरी डेटा विंडो में डेटा कॉलम की प्रदर्शित स्थिति को परिभाषित करता है, बाएँ-most कॉलम (0) से दाएँ-most कॉलम (सबसे बड़ा मान) तक। |
 | [DisplayWidth](../../aspose.diagram/datacolumn/displaywidth/) { get; set; } | बाहरी डेटा विंडो में डेटा कॉलम की चौड़ाई। |
-| [Hyperlink](../../aspose.diagram/datacolumn/hyperlink/) { get; set; } | जब आकृति डेटा से लिंक होती है तो क्या डेटा कॉलम किसी आकृति में हाइपरलिंक बनाता है. |
+| [Hyperlink](../../aspose.diagram/datacolumn/hyperlink/) { get; set; } | जब आकार डेटा से जुड़ा हो तो डेटा कॉलम आकार में हाइपरलिंक बनाता है या नहीं। |
 | [Label](../../aspose.diagram/datacolumn/label/) { get; set; } | डेटा कॉलम का लेबल। |
 | [LangID](../../aspose.diagram/datacolumn/langid/) { get; set; } | डेटा कॉलम की भाषा आईडी |
-| [Mapped](../../aspose.diagram/datacolumn/mapped/) { get; set; } | निर्दिष्ट करता है कि स्तंभ बाहरी डेटा विंडो में दिखाई दे रहा है या नहीं। सच (1) स्तंभ दिखाई देने के लिए; असत्य (0) स्तंभ दिखाई न देने के लिए। डिफ़ॉल्ट (विशेषता अनुपस्थित) कॉलम के दृश्यमान होने के लिए है। |
-| [Name](../../aspose.diagram/datacolumn/name/) { get; set; } | डेटा कॉलम का आंतरिक नाम। आकार-डेटा आइटम (कस्टम प्रॉपर्टी) के लिए पंक्ति नाम के रूप में उपयोग किया जाता है, जब आकृति को डेटा पंक्ति से जोड़ा जाता है। |
-| [OrigLabel](../../aspose.diagram/datacolumn/origlabel/) { get; set; } | कॉलम लेबल अंतर्निहित ADO इंटरफ़ेस द्वारा Visio पर लौटाया गया। |
-| [UnitType](../../aspose.diagram/datacolumn/unittype/) { get; set; } | डेटा कॉलम में डेटा का यूनिट प्रकार। |
+| [Mapped](../../aspose.diagram/datacolumn/mapped/) { get; set; } | निर्दिष्ट करता है कि कॉलम बाहरी डेटा विंडो में दिखाई देता है या नहीं। कॉलम को दिखाई देने के लिए True (1); न दिखने के लिए false (0)। डिफ़ॉल्ट (गुणधर्म अनुपस्थित) कॉलम को दिखाई देना है। |
+| [Name](../../aspose.diagram/datacolumn/name/) { get; set; } | डेटा कॉलम का आंतरिक नाम। जब आकार डेटा पंक्ति से जुड़ा हो तो आकार में जोड़े गए shape-data आइटम (कस्टम प्रॉपर्टी) के लिए पंक्ति नाम के रूप में उपयोग किया जाता है। |
+| [OrigLabel](../../aspose.diagram/datacolumn/origlabel/) { get; set; } | आधारभूत ADO इंटरफ़ेस द्वारा Visio को लौटाया गया कॉलम लेबल। |
+| [UnitType](../../aspose.diagram/datacolumn/unittype/) { get; set; } | डेटा कॉलम में डेटा की इकाई प्रकार। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [Aspose.Diagram](../../aspose.diagram/)
-* सभा [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

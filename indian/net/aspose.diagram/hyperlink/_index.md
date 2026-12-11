@@ -1,14 +1,13 @@
 ---
-title: Hyperlink
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: में एक आकृत य आरेखण पृष्ठ और अन्य आरेखण पृष्ठ अन्य फ़इल य एक वेब सइट के बच एकधक छलंग लगने के लए तत्व शमल हैं
+title: "क्लास Hyperlink"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Aspose.Diagram.Hyperlink क्लास। एक आकार या ड्राइंग पृष्ठ और दूसरे ड्राइंग पृष्ठ, अन्य फ़ाइल या वेब साइट के बीच कई कूद बनाने के लिए तत्व सम्मिलित करता है।"
 type: docs
-weight: 1890
 url: /hi/net/aspose.diagram/hyperlink/
 ---
 ## Hyperlink class
 
-में एक आकृति या आरेखण पृष्ठ और अन्य आरेखण पृष्ठ, अन्य फ़ाइल, या एक वेब साइट के बीच एकाधिक छलांग लगाने के लिए तत्व शामिल हैं।
+एक आकार या ड्राइंग पृष्ठ और दूसरे ड्राइंग पृष्ठ, किसी अन्य फ़ाइल या वेब साइट के बीच कई जंप बनाने के लिए तत्व शामिल हैं।
 
 ```csharp
 public class Hyperlink
@@ -18,35 +17,35 @@ public class Hyperlink
 
 | नाम | विवरण |
 | --- | --- |
-| [Hyperlink](hyperlink/)() | कंस्ट्रक्टर. |
+| [Hyperlink](hyperlink/)() | कंस्ट्रक्टर। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Address](../../aspose.diagram/hyperlink/address/) { get; } | एक यूआरएल पता, डॉस फ़ाइल नाम, या यूएनसी पथ पर जाने के लिए निर्दिष्ट करता है। |
-| [Default](../../aspose.diagram/hyperlink/default/) { get; } | किसी आकृति या पृष्ठ के लिए डिफ़ॉल्ट हाइपरलिंक निर्दिष्ट करता है। |
-| [Del](../../aspose.diagram/hyperlink/del/) { get; set; } | एक ध्वज इंगित करता है कि तत्व को स्थानीय रूप से हटा दिया गया है या नहीं। 1 का मान इंगित करता है कि तत्व को स्थानीय रूप से हटा दिया गया था। |
-| [Description](../../aspose.diagram/hyperlink/description/) { get; } | विवरण तत्व में एक टेक्स्ट स्ट्रिंग है जो हाइपरलिंक का वर्णन करता है। |
-| [ExtraInfo](../../aspose.diagram/hyperlink/extrainfo/) { get; } | में एक यूआरएल को हल करने में उपयोग की जाने वाली जानकारी शामिल है, जैसे छवि मानचित्र के निर्देशांक। उदाहरण के लिए, x=41 y=7 एक छवि मानचित्र के निर्देशांक निर्दिष्ट करेगा। |
-| [Frame](../../aspose.diagram/hyperlink/frame/) { get; } | में लक्षित करने के लिए फ्रेम का नाम होता है जब Microsoft Visio एक कंटेनर अनुप्रयोग में एक सक्रिय दस्तावेज़ के रूप में खुला होता है। डिफ़ॉल्ट एक रिक्त स्ट्रिंग है. |
-| [ID](../../aspose.diagram/hyperlink/id/) { get; set; } | इसके मूल तत्व के भीतर तत्व की अनूठी आईडी। |
-| [Invisible](../../aspose.diagram/hyperlink/invisible/) { get; } | अदृश्य तत्व इंगित करता है कि आकार या पृष्ठ के लिए शॉर्टकट मेनू पर हाइपरलिंक दिखाई देता है या नहीं। |
+| [Address](../../aspose.diagram/hyperlink/address/) { get; } | कूदने के लिए URL पता, DOS फ़ाइल नाम, या UNC पथ को निर्दिष्ट करता है। |
+| [Default](../../aspose.diagram/hyperlink/default/) { get; } | एक आकार या पृष्ठ के लिए डिफ़ॉल्ट हाइपरलिंक को निर्दिष्ट करता है। |
+| [Del](../../aspose.diagram/hyperlink/del/) { get; set; } | एक फ़्लैग जो दर्शाता है कि तत्व स्थानीय रूप से हटाया गया है या नहीं। मान 1 दर्शाता है कि तत्व स्थानीय रूप से हटाया गया था। |
+| [Description](../../aspose.diagram/hyperlink/description/) { get; } | विवरण तत्व में एक टेक्स्ट स्ट्रिंग होती है जो हाइपरलिंक का वर्णन करती है। |
+| [ExtraInfo](../../aspose.diagram/hyperlink/extrainfo/) { get; } | URL को हल करने में उपयोग की जाने वाली जानकारी शामिल है, जैसे कि इमेज मैप के निर्देशांक। उदाहरण के लिए, x=41 y=7 इमेज मैप के निर्देशांक को निर्दिष्ट करेगा। |
+| [Frame](../../aspose.diagram/hyperlink/frame/) { get; } | जब Microsoft Visio को कंटेनर एप्लिकेशन में सक्रिय दस्तावेज़ के रूप में खोला जाता है, तो लक्ष्य फ्रेम का नाम शामिल करता है। डिफ़ॉल्ट रूप में यह एक खाली स्ट्रिंग है। |
+| [ID](../../aspose.diagram/hyperlink/id/) { get; set; } | इस तत्व के पैरेंट तत्व के भीतर तत्व की अद्वितीय आईडी। |
+| [Invisible](../../aspose.diagram/hyperlink/invisible/) { get; } | अदृश्य तत्व यह दर्शाता है कि क्या हाइपरलिंक आकार या पृष्ठ के शॉर्टकट मेनू में दिखाई देता है। |
 | [Name](../../aspose.diagram/hyperlink/name/) { get; set; } | तत्व का नाम। |
 | [NameU](../../aspose.diagram/hyperlink/nameu/) { get; set; } | तत्व का सार्वभौमिक नाम। |
-| [NewWindow](../../aspose.diagram/hyperlink/newwindow/) { get; } | निर्दिष्ट करता है कि जब Microsoft Visio किसी वेब पेज या किसी अन्य Visio दस्तावेज़ को खोलने के लिए हाइपरलिंक का अनुसरण करता है, तो वह एक नए स्थान पर एक विंडो खोलता है या नहीं। |
-| [SortKey](../../aspose.diagram/hyperlink/sortkey/) { get; } | अदृश्य तत्व इंगित करता है कि आकार या पृष्ठ के लिए शॉर्टकट मेनू पर हाइपरलिंक दिखाई देता है या नहीं। |
-| [SubAddress](../../aspose.diagram/hyperlink/subaddress/) { get; } | लिंक करने के लिए लक्ष्य दस्तावेज़ के भीतर एक स्थान निर्दिष्ट करता है। |
+| [NewWindow](../../aspose.diagram/hyperlink/newwindow/) { get; } | निर्दिष्ट करता है कि Microsoft Visio हाइपरलिंक का अनुसरण करके वेब पृष्ठ या अन्य Visio दस्तावेज़ खोलते समय नई जगह में विंडो खोलता है या नहीं। |
+| [SortKey](../../aspose.diagram/hyperlink/sortkey/) { get; } | अदृश्य तत्व यह दर्शाता है कि क्या हाइपरलिंक आकार या पृष्ठ के शॉर्टकट मेनू में दिखाई देता है। |
+| [SubAddress](../../aspose.diagram/hyperlink/subaddress/) { get; } | लिंक करने के लिए लक्ष्य दस्तावेज़ के भीतर स्थान को निर्दिष्ट करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Clone](../../aspose.diagram/hyperlink/clone/)() | इस उदाहरण की गहरी प्रति बनाता है। |
+| [Clone](../../aspose.diagram/hyperlink/clone/)() | इस उदाहरण की गहरी प्रतिलिपि बनाता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [Aspose.Diagram](../../aspose.diagram/)
-* सभा [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

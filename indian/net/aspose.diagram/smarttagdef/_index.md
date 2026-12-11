@@ -1,14 +1,13 @@
 ---
-title: SmartTagDef
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: में ऐसे तत्व शमल हैं जनमें आकृत य पृष्ठ के लए परभषत प्रत्येक स्मर्ट टैग क जनकर हत है
+title: "क्लास SmartTagDef"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Aspose.Diagram.SmartTagDef क्लास। प्रत्येक आकार या पृष्ठ के लिए परिभाषित स्मार्ट टैग की जानकारी रखने वाले तत्वों को शामिल करता है।"
 type: docs
-weight: 3750
 url: /hi/net/aspose.diagram/smarttagdef/
 ---
 ## SmartTagDef class
 
-में ऐसे तत्व शामिल हैं जिनमें आकृति या पृष्ठ के लिए परिभाषित प्रत्येक स्मार्ट टैग की जानकारी होती है।
+ऐसे तत्व शामिल करता है जो shape या पेज के लिए परिभाषित प्रत्येक smart tag की जानकारी रखते हैं।
 
 ```csharp
 public class SmartTagDef
@@ -18,29 +17,29 @@ public class SmartTagDef
 
 | नाम | विवरण |
 | --- | --- |
-| [SmartTagDef](smarttagdef/)() | कंस्ट्रक्टर. |
+| [SmartTagDef](smarttagdef/)() | कंस्ट्रक्टर। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ButtonFace](../../aspose.diagram/smarttagdef/buttonface/) { get; } | इसमें स्मार्ट टैग बटन पर दिखाई देने वाली बटन फेस इमेज की आईडी होती है। |
-| [Del](../../aspose.diagram/smarttagdef/del/) { get; set; } | एक ध्वज इंगित करता है कि तत्व को स्थानीय रूप से हटा दिया गया है या नहीं। 1 का मान इंगित करता है कि तत्व को स्थानीय रूप से हटा दिया गया था। |
-| [Description](../../aspose.diagram/smarttagdef/description/) { get; } | विवरण तत्व में एक स्ट्रिंग होती है जो स्मार्ट टैग का वर्णन करती है, जो उपयोगकर्ता द्वारा टैग पर माउस को रोकने पर टूल टिप के रूप में दिखाई देती है। |
-| [Disabled](../../aspose.diagram/smarttagdef/disabled/) { get; } | अक्षम तत्व यह निर्धारित करता है कि ड्राइंग विंडो में स्मार्ट टैग दिखाई देता है या नहीं। |
-| [DisplayMode](../../aspose.diagram/smarttagdef/displaymode/) { get; } | डिस्प्लेमोड तत्व यह निर्धारित करता है कि स्मार्ट टैग तब दिखाई देता है जब उपयोगकर्ता माउस को टैग पर रोकता है, जब आकार का चयन किया जाता है, या हर समय। |
-| [ID](../../aspose.diagram/smarttagdef/id/) { get; set; } | इसके मूल तत्व के भीतर तत्व की अनूठी आईडी। |
+| [ButtonFace](../../aspose.diagram/smarttagdef/buttonface/) { get; } | यह स्मार्ट टैग बटन पर दिखाई देने वाली बटन फेस इमेज की आईडी को शामिल करता है। |
+| [Del](../../aspose.diagram/smarttagdef/del/) { get; set; } | एक फ़्लैग जो दर्शाता है कि तत्व स्थानीय रूप से हटाया गया है या नहीं। मान 1 दर्शाता है कि तत्व स्थानीय रूप से हटाया गया था। |
+| [Description](../../aspose.diagram/smarttagdef/description/) { get; } | विवरण तत्व में एक स्ट्रिंग होती है जो स्मार्ट टैग का वर्णन करती है, जो उपयोगकर्ता द्वारा टैग पर माउस रोकने पर टूलटिप के रूप में दिखाई देती है। |
+| [Disabled](../../aspose.diagram/smarttagdef/disabled/) { get; } | अक्षम तत्व निर्धारित करता है कि स्मार्ट टैग ड्राइंग विंडो में दिखाई देता है या नहीं। |
+| [DisplayMode](../../aspose.diagram/smarttagdef/displaymode/) { get; } | DisplayMode तत्व निर्धारित करता है कि उपयोगकर्ता टैग पर माउस रोकते समय, आकार चयनित होने पर, या हमेशा, स्मार्ट टैग दिखाई देता है। |
+| [ID](../../aspose.diagram/smarttagdef/id/) { get; set; } | इस तत्व के पैरेंट तत्व के भीतर तत्व की अद्वितीय आईडी। |
 | [Name](../../aspose.diagram/smarttagdef/name/) { get; set; } | तत्व का नाम। |
 | [NameU](../../aspose.diagram/smarttagdef/nameu/) { get; set; } | तत्व का सार्वभौमिक नाम। |
-| [TagName](../../aspose.diagram/smarttagdef/tagname/) { get; } | इसमें स्मार्ट टैग का नाम शामिल है जिसका उपयोग स्मार्ट टैग को उसके कार्यों से जोड़ने के लिए किया जाता है। |
-| [X](../../aspose.diagram/smarttagdef/x/) { get; } | आकृति के स्थानीय निर्देशांक में x-निर्देशांक स्थिति जिसके चारों ओर स्मार्ट टैग बटन रखा गया है। |
-| [XJustify](../../aspose.diagram/smarttagdef/xjustify/) { get; } | एक्स और वाई तत्वों द्वारा परिभाषित बिंदु के सापेक्ष स्मार्ट टैग बटन का एक्स-ऑफ़सेट। |
-| [Y](../../aspose.diagram/smarttagdef/y/) { get; } | आकृति के स्थानीय निर्देशांक में y-निर्देशांक स्थिति जिसके चारों ओर स्मार्ट टैग बटन रखा गया है। |
-| [YJustify](../../aspose.diagram/smarttagdef/yjustify/) { get; } | एक्स और वाई तत्वों द्वारा परिभाषित बिंदु के सापेक्ष स्मार्ट टैग बटन के वाई-ऑफसेट को निर्दिष्ट करता है। |
+| [TagName](../../aspose.diagram/smarttagdef/tagname/) { get; } | यह स्मार्ट टैग का नाम रखता है जिसे उसके कार्यों से जोड़ने के लिए कुंजी के रूप में उपयोग किया जाता है। |
+| [X](../../aspose.diagram/smarttagdef/x/) { get; } | आकार के स्थानीय निर्देशांक में x-निर्देशांक स्थिति जिसके चारों ओर स्मार्ट टैग बटन रखा जाता है। |
+| [XJustify](../../aspose.diagram/smarttagdef/xjustify/) { get; } | X और Y तत्वों द्वारा परिभाषित बिंदु के सापेक्ष स्मार्ट टैग बटन का x‑ऑफ़सेट। |
+| [Y](../../aspose.diagram/smarttagdef/y/) { get; } | आकार के स्थानीय निर्देशांक में y-निर्देशांक स्थिति जिसके चारों ओर स्मार्ट टैग बटन रखा जाता है। |
+| [YJustify](../../aspose.diagram/smarttagdef/yjustify/) { get; } | स्मार्ट टैग बटन का y-ऑफ़सेट निर्दिष्ट करता है, जो X और Y तत्वों द्वारा परिभाषित बिंदु के सापेक्ष होता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [Aspose.Diagram](../../aspose.diagram/)
-* सभा [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

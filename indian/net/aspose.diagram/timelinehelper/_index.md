@@ -1,14 +1,13 @@
 ---
-title: TimeLineHelper
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: TimeLineHelper समयरेख आकर क संपत्त सेट करने के लए
+title: "क्लास TimeLineHelper"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Aspose.Diagram.TimeLineHelper class. टाइमलाइन आकार की प्रॉपर्टी सेट करने के लिए TimeLineHelper"
 type: docs
-weight: 4050
 url: /hi/net/aspose.diagram/timelinehelper/
 ---
 ## TimeLineHelper class
 
-TimeLineHelper समयरेखा आकार की संपत्ति सेट करने के लिए।
+टाइमलाइन शैप की प्रॉपर्टी सेट करने के लिए TimeLineHelper।
 
 ```csharp
 public class TimeLineHelper
@@ -18,39 +17,39 @@ public class TimeLineHelper
 
 | नाम | विवरण |
 | --- | --- |
-| [TimeLineHelper](timelinehelper/)(Shape) | टाइमलाइन हेल्पर। |
+| [TimeLineHelper](timelinehelper/)(Shape) | TimeLineHelper। |
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [ArrowHead](../../aspose.diagram/timelinehelper/arrowhead/) { set; } | टाइमलाइन शेप का एरोहेड |
-| [BeginWeek](../../aspose.diagram/timelinehelper/beginweek/) { set; } | समयरेखा आकार का आरंभ सप्ताह |
-| [DateFormatForBE](../../aspose.diagram/timelinehelper/dateformatforbe/) { set; } | टाइमलाइन आकार की शुरुआत और समाप्ति के लिए दिनांक प्रारूप |
-| [DateFormatForIntm](../../aspose.diagram/timelinehelper/dateformatforintm/) { set; } | टाइमलाइन शेप के इंटम के लिए डेटफॉर्मेट |
-| [DateFormatStringForBE](../../aspose.diagram/timelinehelper/dateformatstringforbe/) { set; } | टाइमलाइन शेप की शुरुआत और समाप्ति के लिए डेटफॉर्मेट स्ट्रिंग |
-| [DateFormatStringForIntm](../../aspose.diagram/timelinehelper/dateformatstringforintm/) { set; } | टाइमलाइन शेप के इंटम के लिए डेटफॉर्मेट स्ट्रिंग |
+| [ArrowHead](../../aspose.diagram/timelinehelper/arrowhead/) { set; } | टाइमलाइन आकार का ArrowHead |
+| [BeginWeek](../../aspose.diagram/timelinehelper/beginweek/) { set; } | टाइमलाइन आकार का प्रारंभिक सप्ताह |
+| [DateFormatForBE](../../aspose.diagram/timelinehelper/dateformatforbe/) { set; } | टाइमलाइन आकार की शुरुआत और समाप्ति के लिए DateFormat |
+| [DateFormatForIntm](../../aspose.diagram/timelinehelper/dateformatforintm/) { set; } | टाइमलाइन आकार के Intm के लिए DateFormat |
+| [DateFormatStringForBE](../../aspose.diagram/timelinehelper/dateformatstringforbe/) { set; } | टाइमलाइन आकार की शुरुआत और समाप्ति के लिए DateFormat स्ट्रिंग |
+| [DateFormatStringForIntm](../../aspose.diagram/timelinehelper/dateformatstringforintm/) { set; } | टाइमलाइन आकार के Intm के लिए DateFormat स्ट्रिंग |
 | [FiscalStart](../../aspose.diagram/timelinehelper/fiscalstart/) { set; } | वित्तीय वर्ष का पहला दिन |
-| [IsAutoUpdate](../../aspose.diagram/timelinehelper/isautoupdate/) { set; } | मार्करों (मील के पत्थर, अंतराल) के लिए डेटा अपडेट करना है या नहीं, क्योंकि वे टाइमलाइन पर ले जाए जाते हैं |
-| [IsDisplayBE](../../aspose.diagram/timelinehelper/isdisplaybe/) { set; } | क्या टाइमलाइन पर आरंभ और समाप्ति दिनांक प्रदर्शित करना है |
-| [IsDisplayIntm](../../aspose.diagram/timelinehelper/isdisplayintm/) { set; } | क्या टाइमलाइन पर अंतरिम दिनांक/समय टिक प्रदर्शित करना है |
-| [IsDisplayIntmDates](../../aspose.diagram/timelinehelper/isdisplayintmdates/) { set; } | क्या अंतरिम टिक पर अंतरिम दिनांक प्रदर्शित करना है |
-| [TimeLineType](../../aspose.diagram/timelinehelper/timelinetype/) { set; } | समयरेखा आकार का आरंभ सप्ताह |
-| [TimePeriodFinish](../../aspose.diagram/timelinehelper/timeperiodfinish/) { get; set; } | समयरेखा आकार समाप्त करने के लिए समय अवधि |
-| [TimePeriodStart](../../aspose.diagram/timelinehelper/timeperiodstart/) { get; set; } | समयरेखा आकार की शुरुआत के लिए समय अवधि |
-| [TimeScale](../../aspose.diagram/timelinehelper/timescale/) { get; set; } | टाइमलाइन आकार का पैमाना |
+| [IsAutoUpdate](../../aspose.diagram/timelinehelper/isautoupdate/) { set; } | टाइमलाइन पर मार्कर्स (माइलस्टोन, अंतराल) को स्थानांतरित करने पर डेटा अपडेट करना चाहिए या नहीं |
+| [IsDisplayBE](../../aspose.diagram/timelinehelper/isdisplaybe/) { set; } | टाइमलाइन पर प्रारंभ और समाप्ति तिथियों को प्रदर्शित करना चाहिए या नहीं |
+| [IsDisplayIntm](../../aspose.diagram/timelinehelper/isdisplayintm/) { set; } | टाइमलाइन पर अंतरिम तिथि/समय टिक को प्रदर्शित करना चाहिए या नहीं |
+| [IsDisplayIntmDates](../../aspose.diagram/timelinehelper/isdisplayintmdates/) { set; } | अंतरिम टिक पर अंतरिम तिथियों को प्रदर्शित करना चाहिए या नहीं |
+| [TimeLineType](../../aspose.diagram/timelinehelper/timelinetype/) { set; } | टाइमलाइन आकार का प्रारंभिक सप्ताह |
+| [TimePeriodFinish](../../aspose.diagram/timelinehelper/timeperiodfinish/) { get; set; } | टाइमलाइन आकार की समाप्ति के लिए समय अवधि |
+| [TimePeriodStart](../../aspose.diagram/timelinehelper/timeperiodstart/) { get; set; } | टाइमलाइन आकार की शुरुआत के लिए समय अवधि |
+| [TimeScale](../../aspose.diagram/timelinehelper/timescale/) { get; set; } | टाइमलाइन आकार का स्केल |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [RefreshTimeLine](../../aspose.diagram/timelinehelper/refreshtimeline/)() | टाइमलाइन आकृतियों का समय ताज़ा करें |
-| static [GetDoubleStringFromDateTime](../../aspose.diagram/timelinehelper/getdoublestringfromdatetime/)(DateTime) | दिनांक समय को दोहरे मान में बदलें. |
+| [RefreshTimeLine](../../aspose.diagram/timelinehelper/refreshtimeline/)() | टाइमलाइन आकारों का रीफ़्रेश समय |
+| static [GetDoubleStringFromDateTime](../../aspose.diagram/timelinehelper/getdoublestringfromdatetime/)(DateTime) | तारीख समय को डबल मान में परिवर्तित करें। |
 | static [GetWeekEnd](../../aspose.diagram/timelinehelper/getweekend/)(DateTime, int) | getweekstart |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [Aspose.Diagram](../../aspose.diagram/)
-* सभा [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

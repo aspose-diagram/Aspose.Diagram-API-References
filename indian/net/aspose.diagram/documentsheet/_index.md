@@ -1,44 +1,43 @@
 ---
-title: DocumentSheet
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: दस्तवेज़ क शेपशट संरचन नर्दष्ट करत है.
+title: "क्लास DocumentSheet"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Aspose.Diagram.DocumentSheet क्लास। एक दस्तावेज़ की ShapeSheet संरचना को निर्दिष्ट करता है।"
 type: docs
-weight: 1260
 url: /hi/net/aspose.diagram/documentsheet/
 ---
 ## DocumentSheet class
 
-दस्तावेज़ की शेपशीट संरचना निर्दिष्ट करता है.
+दस्तावेज़ की ShapeSheet संरचना निर्दिष्ट करता है।
 
 ```csharp
 public class DocumentSheet
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [Annotations](../../aspose.diagram/documentsheet/annotations/) { get; } | में ऐसे तत्व शामिल हैं जिनमें दस्तावेज़ पृष्ठ में डाली गई टिप्पणियों के बारे में जानकारी है। |
-| [ConnectionABCDs](../../aspose.diagram/documentsheet/connectionabcds/) { get; } | में कनेक्शन एबीसीडी तत्वों का संग्रह होता है। |
-| [Connections](../../aspose.diagram/documentsheet/connections/) { get; } | में कनेक्शन तत्वों का संग्रह है। |
-| [DocProps](../../aspose.diagram/documentsheet/docprops/) { get; } | में वे तत्व शामिल हैं जो दस्तावेज़ की पूर्वावलोकन गुणवत्ता, कार्यक्षेत्र और आउटपुट स्वरूप को नियंत्रित करते हैं। |
-| [FillStyle](../../aspose.diagram/documentsheet/fillstyle/) { get; set; } | स्टाइलशीट तत्व जिससे यह शैली इनहेरिट करती है भरण स्वरूपण. |
-| [Foreign](../../aspose.diagram/documentsheet/foreign/) { get; } | में Microsoft Visio दस्तावेज़ में उपयोग किए गए किसी अन्य प्रोग्राम से किसी ऑब्जेक्ट की चौड़ाई और ऊंचाई निर्दिष्ट करने वाले तत्व शामिल हैं। इसमें वह तत्व भी शामिल है जो यह निर्दिष्ट करता है कि वस्तु की छवि उसकी सीमाओं के भीतर ऑफसेट है। |
-| [ForeignData](../../aspose.diagram/documentsheet/foreigndata/) { get; } | में एक MIME (बहुउद्देश्यीय इंटरनेट मेल एक्सटेंशन) चित्र डेटा का एन्कोडेड BLOB शामिल है, जैसे Windows मेटाफ़ाइल, बिटमैप, या OLE डेटा। |
-| [Hyperlinks](../../aspose.diagram/documentsheet/hyperlinks/) { get; } | में हाइपरलिंक तत्वों का संग्रह है। |
-| [LineStyle](../../aspose.diagram/documentsheet/linestyle/) { get; set; } | स्टाइलशीट तत्व जिससे यह शैली लाइन स्वरूपण प्राप्त करती है। |
+| [Annotations](../../aspose.diagram/documentsheet/annotations/) { get; } | दस्तावेज़ पृष्ठ में सम्मिलित टिप्पणियों की जानकारी वाले तत्वों को सम्मिलित करता है। |
+| [ConnectionABCDs](../../aspose.diagram/documentsheet/connectionabcds/) { get; } | ConnectionABCD तत्वों का एक संग्रह शामिल है। |
+| [Connections](../../aspose.diagram/documentsheet/connections/) { get; } | Connection तत्वों का एक संग्रह शामिल है। |
+| [DocProps](../../aspose.diagram/documentsheet/docprops/) { get; } | दस्तावेज़ के पूर्वावलोकन गुणवत्ता, दायरा, और आउटपुट स्वरूप को नियंत्रित करने वाले तत्व शामिल हैं। |
+| [FillStyle](../../aspose.diagram/documentsheet/fillstyle/) { get; set; } | StyleSheet तत्व जिससे यह शैली भरने का स्वरूप विरासत में लेती है। |
+| [Foreign](../../aspose.diagram/documentsheet/foreign/) { get; } | Microsoft Visio दस्तावेज़ में उपयोग किए गए किसी अन्य प्रोग्राम के ऑब्जेक्ट की चौड़ाई और ऊँचाई निर्दिष्ट करने वाले एलिमेंट्स को शामिल करता है। साथ ही उन एलिमेंट्स को भी शामिल करता है जो ऑब्जेक्ट की छवि के बॉर्डर के भीतर ऑफ़सेट दूरी को निर्दिष्ट करते हैं। |
+| [ForeignData](../../aspose.diagram/documentsheet/foreigndata/) { get; } | चित्र डेटा का MIME (Multipurpose Internet Mail Extensions) एन्कोडेड BLOB शामिल करता है, जैसे Windows मेटाफाइल, बिटमैप, या OLE डेटा। |
+| [Hyperlinks](../../aspose.diagram/documentsheet/hyperlinks/) { get; } | Hyperlink तत्वों का एक संग्रह शामिल करता है। |
+| [LineStyle](../../aspose.diagram/documentsheet/linestyle/) { get; set; } | StyleSheet तत्व जिससे यह शैली रेखा स्वरूप विरासत में लेती है। |
 | [Name](../../aspose.diagram/documentsheet/name/) { get; set; } | तत्व का नाम। |
 | [NameU](../../aspose.diagram/documentsheet/nameu/) { get; set; } | तत्व का सार्वभौमिक नाम। |
-| [Props](../../aspose.diagram/documentsheet/props/) { get; } | में प्रोप तत्वों का संग्रह होता है। |
-| [Reviewers](../../aspose.diagram/documentsheet/reviewers/) { get; } | में ऐसे तत्व होते हैं जिनमें एक दस्तावेज़ समीक्षक के बारे में पहचान करने वाली जानकारी होती है। |
-| [Scratchs](../../aspose.diagram/documentsheet/scratchs/) { get; } | में स्क्रैच तत्वों का संग्रह है। |
-| [TextStyle](../../aspose.diagram/documentsheet/textstyle/) { get; set; } | स्टाइलशीट तत्व जिससे यह शैली पाठ स्वरूपण प्राप्त करती है। |
-| [UniqueID](../../aspose.diagram/documentsheet/uniqueid/) { get; set; } | एक GUID (वैश्विक रूप से अद्वितीय पहचानकर्ता) आकार की पहचान करता है। |
-| [Users](../../aspose.diagram/documentsheet/users/) { get; } | में उपयोगकर्ता तत्वों का संग्रह है। |
+| [Props](../../aspose.diagram/documentsheet/props/) { get; } | Prop तत्वों का एक संग्रह शामिल करता है। |
+| [Reviewers](../../aspose.diagram/documentsheet/reviewers/) { get; } | दस्तावेज़ समीक्षक के बारे में पहचान जानकारी रखने वाले तत्वों को शामिल करता है। |
+| [Scratchs](../../aspose.diagram/documentsheet/scratchs/) { get; } | Scratch तत्वों का एक संग्रह शामिल करता है। |
+| [TextStyle](../../aspose.diagram/documentsheet/textstyle/) { get; set; } | StyleSheet तत्व जिससे यह शैली पाठ स्वरूप विरासत में लेती है। |
+| [UniqueID](../../aspose.diagram/documentsheet/uniqueid/) { get; set; } | एक GUID (वैश्विक रूप से अद्वितीय पहचानकर्ता) जो आकार को पहचानता है। |
+| [Users](../../aspose.diagram/documentsheet/users/) { get; } | User तत्वों का एक संग्रह शामिल करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
-* नाम स्थान [Aspose.Diagram](../../aspose.diagram/)
-* सभा [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

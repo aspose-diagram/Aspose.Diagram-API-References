@@ -1,14 +1,70 @@
 ---
-title: AddShape
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: परभषत PinX और PinY. के सथ पृष्ठ पर मस्टर द्वर बनई गई आकृत जड़त है
+title: "Page.AddShape"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Page मेथड। परिभाषित PinX और PinY के साथ पृष्ठ पर मास्टर द्वारा निर्मित आकार जोड़ता है।"
 type: docs
-weight: 210
 url: /hi/net/aspose.diagram/page/addshape/
 ---
-## AddShape(double, double, string) {#addshape_4}
+## AddShape(double, double, string, bool) {#addshape_6}
 
-परिभाषित PinX और PinY. के साथ पृष्ठ पर मास्टर द्वारा बनाई गई आकृति जोड़ता है
+परिभाषित PinX और PinY के साथ पृष्ठ पर मास्टर द्वारा निर्मित आकार जोड़ता है।
+
+```csharp
+public long AddShape(double pinX, double pinY, string masterName, bool isCalculate)
+```
+
+| पैरामीटर | प्रकार | विवरण |
+| --- | --- | --- |
+| pinX | Double | पृष्ठ के सापेक्ष आकार के पिन (घूर्णन केंद्र) का x-निर्देशांक निर्दिष्ट करता है। |
+| pinY | Double | पृष्ठ के सापेक्ष आकार के पिन (घूर्णन केंद्र) का y-निर्देशांक निर्दिष्ट करता है। |
+| masterName | स्ट्रिंग | मास्टर का नाम। |
+| isCalculate | Boolean | क्या यह गणना किया गया आकार है या नहीं। |
+
+### वापसी मान
+
+निर्दिष्ट पृष्ठ पर शैप्स संग्रह में आकार का अद्वितीय आईडी।
+
+### संबंधित देखें
+
+* class [Page](../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
+
+---
+
+## AddShape(double, double, double, double, string, bool) {#addshape_4}
+
+परिभाषित PinX और PinY के साथ पृष्ठ पर मास्टर द्वारा निर्मित आकार जोड़ता है।
+
+```csharp
+public long AddShape(double pinX, double pinY, double width, double height, string masterName, 
+    bool isCalculate)
+```
+
+| पैरामीटर | प्रकार | विवरण |
+| --- | --- | --- |
+| pinX | Double | पृष्ठ के सापेक्ष आकार के पिन (घूर्णन केंद्र) का x-निर्देशांक निर्दिष्ट करता है। |
+| pinY | Double | पृष्ठ के सापेक्ष आकार के पिन (घूर्णन केंद्र) का y-निर्देशांक निर्दिष्ट करता है। |
+| चौड़ाई | Double | आकार की चौड़ाई इंच में निर्दिष्ट करता है। |
+| ऊँचाई | Double | आकार की ऊँचाई इंच में निर्दिष्ट करता है। |
+| masterName | स्ट्रिंग | मास्टर का नाम। |
+| isCalculate | Boolean | क्या यह गणना किया गया आकार है या नहीं। |
+
+### वापसी मान
+
+निर्दिष्ट पृष्ठ पर शैप्स संग्रह में आकार का अद्वितीय आईडी।
+
+### संबंधित देखें
+
+* class [Page](../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
+
+---
+
+## AddShape(double, double, string) {#addshape_5}
+
+परिभाषित PinX और PinY के साथ पृष्ठ पर मास्टर द्वारा निर्मित आकार जोड़ता है।
 
 ```csharp
 public long AddShape(double pinX, double pinY, string masterName)
@@ -16,25 +72,25 @@ public long AddShape(double pinX, double pinY, string masterName)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pinX | Double | पृष्ठ के संबंध में आकृति के पिन (घूर्णन का केंद्र) के x-निर्देशांक को निर्दिष्ट करता है। |
-| pinY | Double | पृष्ठ के संबंध में आकृति के पिन (घूर्णन का केंद्र) के y-निर्देशांक को निर्दिष्ट करता है। |
-| masterName | String | मास्टर का नाम। |
+| pinX | Double | पृष्ठ के सापेक्ष आकार के पिन (घूर्णन केंद्र) का x-निर्देशांक निर्दिष्ट करता है। |
+| pinY | Double | पृष्ठ के सापेक्ष आकार के पिन (घूर्णन केंद्र) का y-निर्देशांक निर्दिष्ट करता है। |
+| masterName | स्ट्रिंग | मास्टर का नाम। |
 
-### प्रतिलाभ की मात्रा
+### वापसी मान
 
-निर्दिष्ट पृष्ठ पर आकृतियों के संग्रह के भीतर आकृति की विशिष्ट आईडी।
+निर्दिष्ट पृष्ठ पर शैप्स संग्रह में आकार का अद्वितीय आईडी।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Page](../)
-* नाम स्थान [Aspose.Diagram](../../page/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddShape(double, double, double, double, string) {#addshape_3}
 
-परिभाषित पिनएक्स, पिनवाई, चौड़ाई और ऊंचाई के साथ पृष्ठ पर मास्टर द्वारा बनाई गई आकृति जोड़ता है।
+परिभाषित PinX, PinY, चौड़ाई और ऊँचाई के साथ पृष्ठ पर मास्टर द्वारा निर्मित आकार जोड़ता है।
 
 ```csharp
 public long AddShape(double pinX, double pinY, double width, double height, string masterName)
@@ -42,21 +98,21 @@ public long AddShape(double pinX, double pinY, double width, double height, stri
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| pinX | Double | पृष्ठ के संबंध में आकृति के पिन (घूर्णन का केंद्र) के x-निर्देशांक को निर्दिष्ट करता है। |
-| pinY | Double | पृष्ठ के संबंध में आकृति के पिन (घूर्णन का केंद्र) के y-निर्देशांक को निर्दिष्ट करता है। |
-| width | Double | आकार की चौड़ाई इंच में निर्दिष्ट करता है। |
-| height | Double | आकार की ऊंचाई इंच में निर्दिष्ट करता है। |
-| masterName | String | मास्टर का नाम। |
+| pinX | Double | पृष्ठ के सापेक्ष आकार के पिन (घूर्णन केंद्र) का x-निर्देशांक निर्दिष्ट करता है। |
+| pinY | Double | पृष्ठ के सापेक्ष आकार के पिन (घूर्णन केंद्र) का y-निर्देशांक निर्दिष्ट करता है। |
+| चौड़ाई | Double | आकार की चौड़ाई इंच में निर्दिष्ट करता है। |
+| ऊँचाई | Double | आकार की ऊँचाई इंच में निर्दिष्ट करता है। |
+| masterName | स्ट्रिंग | मास्टर का नाम। |
 
-### प्रतिलाभ की मात्रा
+### वापसी मान
 
-निर्दिष्ट पृष्ठ पर आकृतियों के संग्रह के भीतर आकृति की विशिष्ट आईडी।
+निर्दिष्ट पृष्ठ पर शैप्स संग्रह में आकार का अद्वितीय आईडी।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Page](../)
-* नाम स्थान [Aspose.Diagram](../../page/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -67,11 +123,11 @@ public long AddShape(double pinX, double pinY, double width, double height, Stre
     Stream objectDataStream)
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Page](../)
-* नाम स्थान [Aspose.Diagram](../../page/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -81,17 +137,17 @@ public long AddShape(double pinX, double pinY, double width, double height, Stre
 public long AddShape(double pinX, double pinY, double width, double height, Stream stream)
 ```
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Page](../)
-* नाम स्थान [Aspose.Diagram](../../page/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddShape(Shape, string) {#addshape}
 
-विशिष्ट पृष्ठ पर मास्टर द्वारा बनाई गई आकृति जोड़ता है।
+मास्टर द्वारा निर्मित आकार को विशिष्ट पृष्ठ पर जोड़ता है।
 
 ```csharp
 public long AddShape(Shape newShape, string masterName)
@@ -99,18 +155,18 @@ public long AddShape(Shape newShape, string masterName)
 
 | पैरामीटर | प्रकार | विवरण |
 | --- | --- | --- |
-| newShape | Shape | नई आकृति वस्तु[`Shape`](../../shape/). |
-| masterName | String | मास्टर का नाम। |
+| newShape | Shape | नया आकार वस्तु[`Shape`](../../shape/). |
+| masterName | स्ट्रिंग | मास्टर का नाम। |
 
-### प्रतिलाभ की मात्रा
+### वापसी मान
 
-निर्दिष्ट पृष्ठ पर आकृतियों के संग्रह के भीतर आकृति की विशिष्ट आईडी।
+निर्दिष्ट पृष्ठ पर शैप्स संग्रह में आकार का अद्वितीय आईडी।
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [Shape](../../shape/)
 * class [Page](../)
-* नाम स्थान [Aspose.Diagram](../../page/)
-* सभा [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

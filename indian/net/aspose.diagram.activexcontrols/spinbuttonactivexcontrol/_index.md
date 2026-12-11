@@ -1,46 +1,45 @@
 ---
-title: SpinButtonActiveXControl
-second_title: .NET API संदर्भ के लिए Aspose.Diagram
-description: स्पनबटन नयंत्रण क प्रतनधत्व करत है
+title: "Class SpinButtonActiveXControl"
+second_title: "Aspose.Diagram .NET के लिए API Reference"
+description: "Aspose.Diagram.ActiveXControls.SpinButtonActiveXControl class. SpinButton कंट्रोल का प्रतिनिधित्व करता है"
 type: docs
-weight: 310
 url: /hi/net/aspose.diagram.activexcontrols/spinbuttonactivexcontrol/
 ---
 ## SpinButtonActiveXControl class
 
-स्पिनबटन नियंत्रण का प्रतिनिधित्व करता है।
+SpinButton नियंत्रण का प्रतिनिधित्व करता है।
 
 ```csharp
 public class SpinButtonActiveXControl : ActiveXControl
 ```
 
-## गुण
+## प्रॉपर्टीज़
 
 | नाम | विवरण |
 | --- | --- |
-| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | पृष्ठभूमि का ओले रंग प्राप्त करता है और सेट करता है। |
-| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | नियंत्रण के बाइनरी डेटा को प्राप्त करता है और सेट करता है। |
-| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | अग्रभूमि का ओले रंग प्राप्त करता है और सेट करता है। |
-| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | बिंदुओं की इकाई में नियंत्रण की ऊंचाई प्राप्त करता है और सेट करता है। |
-| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | नियंत्रण के लिए इनपुट मेथड एडिटर का डिफ़ॉल्ट रन-टाइम मोड प्राप्त करता है और सेट करता है क्योंकि यह फ़ोकस प्राप्त करता है। |
-| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | इंगित करता है कि नियंत्रण स्वचालित रूप से अपनी संपूर्ण सामग्री प्रदर्शित करने के लिए आकार बदलेगा या नहीं। |
-| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | इंगित करता है कि क्या नियंत्रण फ़ोकस प्राप्त कर सकता है और उपयोगकर्ता-जनित घटनाओं पर प्रतिक्रिया कर सकता है। |
-| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | इंगित करता है कि नियंत्रण में डेटा संपादन के लिए लॉक है या नहीं। |
-| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | इंगित करता है कि नियंत्रण पारदर्शी है या नहीं। |
-| [Max](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/max/) { get; set; } | अधिकतम स्वीकार्य मान प्राप्त करता है और सेट करता है। |
-| [Min](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/min/) { get; set; } | न्यूनतम स्वीकार्य मान प्राप्त करता है और सेट करता है। |
-| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | नियंत्रण के लिए माउस पॉइंटर के रूप में प्रदर्शित करने के लिए एक कस्टम आइकन प्राप्त करता है और सेट करता है। |
+| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | पृष्ठभूमि का ole रंग प्राप्त करता है और सेट करता है। |
+| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | कंट्रोल का बाइनरी डेटा प्राप्त करता है और सेट करता है। |
+| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | फ़ोरग्राउंड का ole रंग प्राप्त करता है और सेट करता है। |
+| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | कंट्रोल की ऊँचाई को पॉइंट्स की इकाई में प्राप्त करता है और सेट करता है। |
+| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | नियंत्रण के लिए इनपुट मेथड एडिटर का डिफ़ॉल्ट रन‑टाइम मोड प्राप्त करता है और सेट करता है जब यह फोकस प्राप्त करता है। |
+| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | यह दर्शाता है कि क्या नियंत्रण अपने सभी सामग्री को प्रदर्शित करने के लिए स्वतः आकार बदल देगा। |
+| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | यह दर्शाता है कि नियंत्रण फोकस प्राप्त कर सकता है और उपयोगकर्ता‑जनित घटनाओं का जवाब दे सकता है या नहीं। |
+| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | यह दर्शाता है कि नियंत्रण में डेटा संपादन के लिए लॉक है या नहीं। |
+| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | यह दर्शाता है कि नियंत्रण पारदर्शी है या नहीं। |
+| [Max](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/max/) { get; set; } | अधिकतम स्वीकार्य मान को प्राप्त करता है और सेट करता है। |
+| [Min](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/min/) { get; set; } | न्यूनतम स्वीकार्य मान को प्राप्त करता है और सेट करता है। |
+| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | नियंत्रण के लिए माउस पॉइंटर के रूप में प्रदर्शित करने हेतु एक कस्टम आइकन प्राप्त करता है और सेट करता है। |
 | [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | नियंत्रण के लिए माउस पॉइंटर के रूप में प्रदर्शित आइकन के प्रकार को प्राप्त करता है और सेट करता है। |
-| [Orientation](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/orientation/) { get; set; } | हो जाता है और सेट करता है कि स्पिनबटन या स्क्रॉलबार लंबवत या क्षैतिज रूप से उन्मुख है या नहीं। |
-| [Position](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/position/) { get; set; } | मान प्राप्त करता है और सेट करता है। |
-| [SmallChange](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/smallchange/) { get; set; } | वह राशि प्राप्त करता है और सेट करता है जिसके द्वारा स्थिति गुण बदलता है |
-| override [Type](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/type/) { get; } | ActiveX नियंत्रण का प्रकार प्राप्त करता है। |
+| [Orientation](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/orientation/) { get; set; } | SpinButton या ScrollBar के लंबवत या क्षैतिज अभिविन्यास को प्राप्त करता है और सेट करता है। |
+| [Position](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/position/) { get; set; } | मान को प्राप्त करता है और सेट करता है। |
+| [SmallChange](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/smallchange/) { get; set; } | Position गुण में परिवर्तन की मात्रा को प्राप्त करता है और सेट करता है। |
+| override [Type](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/type/) { get; } | ActiveX नियंत्रण के प्रकार को प्राप्त करता है। |
 | virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | बिंदु की इकाई में नियंत्रण की चौड़ाई प्राप्त करता है और सेट करता है। |
 
-### यह सभी देखें
+### संबंधित देखें
 
 * class [ActiveXControl](../activexcontrol/)
-* नाम स्थान [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
-* सभा [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
