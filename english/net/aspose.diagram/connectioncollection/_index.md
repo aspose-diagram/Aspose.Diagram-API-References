@@ -19,7 +19,6 @@ public class ConnectionCollection : Collection<Connection>
 | --- | --- |
 | [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
 | [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
-| [Item](../../aspose.diagram/connectioncollection/item/) { get; } | Gets the element at the specified index. |
 | [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
 
 ## Methods
