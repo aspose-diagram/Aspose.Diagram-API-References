@@ -1,14 +1,13 @@
 ---
-title: AddMaster
-second_title: Aspose.Diagram für .NET-API-Referenz
-description: Fügt Master zu Diagramm aus Quelldiagramm nach Name des Masters oder NameU hinzu.
+title: "Diagram.AddMaster"
+second_title: "Aspose.Diagram für .NET API-Referenz"
+description: "Diagram method. Fügt dem Diagramm einen Master aus dem Quelldiagramm anhand des Namens oder NameU des Masters hinzu."
 type: docs
-weight: 310
 url: /de/net/aspose.diagram/diagram/addmaster/
 ---
 ## AddMaster(Diagram, string) {#addmaster}
 
-Fügt Master zu Diagramm aus Quelldiagramm nach Name des Masters oder NameU hinzu.
+Fügt master zum Diagramm aus dem Quell‑Diagramm anhand des Namens oder NameU des Masters hinzu.
 
 ```csharp
 public int AddMaster(Diagram srcDiagram, string masterName)
@@ -16,24 +15,24 @@ public int AddMaster(Diagram srcDiagram, string masterName)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| srcDiagram | Diagram | Quelldiagramm. |
-| masterName | String | Meistername oder NameU. |
+| srcDiagram | Diagramm | Quelldiagramm. |
+| masterName | String | Name des Masters oder NameU. |
 
 ### Rückgabewert
 
-Die eindeutige ID des Masters innerhalb der Master-Sammlung in diesem Diagramm.
+Die eindeutige ID des Masters innerhalb der Masters-Sammlung in diesem Diagramm.
 
 ### Siehe auch
 
 * class [Diagram](../)
-* namensraum [Aspose.Diagram](../../diagram/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(Stream, string) {#addmaster_2}
 
-Fügt den Master dem Diagramm aus dem Vorlagenstream nach Name des Masters oder NameU hinzu.
+Fügt master zum Diagramm aus dem Vorlagen‑Stream anhand des Namens oder NameU des Masters hinzu.
 
 ```csharp
 public int AddMaster(Stream templateStream, string masterName)
@@ -42,23 +41,23 @@ public int AddMaster(Stream templateStream, string masterName)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | templateStream | Stream | Template-Stream. |
-| masterName | String | Meistername oder NameU. |
+| masterName | String | Name des Masters oder NameU. |
 
 ### Rückgabewert
 
-Die eindeutige ID des Masters innerhalb der Master-Sammlung in diesem Diagramm.
+Die eindeutige ID des Masters innerhalb der Masters-Sammlung in diesem Diagramm.
 
 ### Siehe auch
 
 * class [Diagram](../)
-* namensraum [Aspose.Diagram](../../diagram/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(Stream, int) {#addmaster_1}
 
-Fügt Master zu Diagramm aus Vorlagenstream nach Master-ID hinzu.
+Fügt master zum Diagramm aus dem Vorlagen‑Stream anhand der ID des Masters hinzu.
 
 ```csharp
 public int AddMaster(Stream templateStream, int masterID)
@@ -67,23 +66,23 @@ public int AddMaster(Stream templateStream, int masterID)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | templateStream | Stream | Template-Stream. |
-| masterID | Int32 | Die eindeutige ID des Masters innerhalb der Master-Sammlung in der Vorlage. |
+| masterID | Int32 | Die eindeutige ID des Masters innerhalb der Masters-Sammlung in der Vorlage. |
 
 ### Rückgabewert
 
-Die eindeutige ID des Masters innerhalb der Master-Sammlung in diesem Diagramm.
+Die eindeutige ID des Masters innerhalb der Masters-Sammlung in diesem Diagramm.
 
 ### Siehe auch
 
 * class [Diagram](../)
-* namensraum [Aspose.Diagram](../../diagram/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(string, string) {#addmaster_4}
 
-Fügt Master zu Diagramm aus Vorlagendatei nach Name des Masters oder NameU hinzu.
+Fügt master zum Diagramm aus der Vorlagendatei anhand des Namens oder NameU des Masters hinzu.
 
 ```csharp
 public int AddMaster(string templateFilePath, string masterName)
@@ -92,23 +91,23 @@ public int AddMaster(string templateFilePath, string masterName)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | templateFilePath | String | Pfad zur Vorlagendatei (kann im vdx-, vst- oder vsd-Format vorliegen). |
-| masterName | String | Meistername oder NameU. |
+| masterName | String | Name des Masters oder NameU. |
 
 ### Rückgabewert
 
-Die eindeutige ID des Masters innerhalb der Master-Sammlung in diesem Diagramm.
+Die eindeutige ID des Masters innerhalb der Masters-Sammlung in diesem Diagramm.
 
 ### Siehe auch
 
 * class [Diagram](../)
-* namensraum [Aspose.Diagram](../../diagram/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddMaster(string, int) {#addmaster_3}
 
-Fügt Master zu Diagramm aus Vorlagendatei nach Master-ID hinzu.
+Fügt master zum Diagramm aus der Vorlagendatei anhand der ID des Masters hinzu.
 
 ```csharp
 public int AddMaster(string templateFilePath, int masterID)
@@ -117,16 +116,16 @@ public int AddMaster(string templateFilePath, int masterID)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | templateFilePath | String | Pfad zur Vorlagendatei (kann im vdx-, vst- oder vsd-Format vorliegen). |
-| masterID | Int32 | Die eindeutige ID des Masters innerhalb der Master-Sammlung in der Vorlage. |
+| masterID | Int32 | Die eindeutige ID des Masters innerhalb der Masters-Sammlung in der Vorlage. |
 
 ### Rückgabewert
 
-Die eindeutige ID des Masters innerhalb der Master-Sammlung in diesem Diagramm.
+Die eindeutige ID des Masters innerhalb der Masters-Sammlung in diesem Diagramm.
 
 ### Siehe auch
 
 * class [Diagram](../)
-* namensraum [Aspose.Diagram](../../diagram/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

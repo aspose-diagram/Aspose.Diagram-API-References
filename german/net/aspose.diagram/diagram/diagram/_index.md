@@ -1,14 +1,13 @@
 ---
-title: Diagram
-second_title: Aspose.Diagram für .NET-API-Referenz
-description: Default_Constructor
+title: "Diagram.Diagram"
+second_title: "Aspose.Diagram für .NET API-Referenz"
+description: "Diagramm-Konstruktor. Der Standardkonstruktor"
 type: docs
-weight: 10
 url: /de/net/aspose.diagram/diagram/diagram/
 ---
 ## Diagram() {#constructor}
 
-Default_Constructor
+Der Standardkonstruktor.
 
 ```csharp
 public Diagram()
@@ -17,8 +16,8 @@ public Diagram()
 ### Siehe auch
 
 * class [Diagram](../)
-* namensraum [Aspose.Diagram](../../diagram/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -37,8 +36,8 @@ public Diagram(string filename)
 ### Siehe auch
 
 * class [Diagram](../)
-* namensraum [Aspose.Diagram](../../diagram/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -52,19 +51,19 @@ public Diagram(Stream stream)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| stream | Stream | Der Datenstrom. |
+| Stream | Stream | Der Datenstrom. |
 
 ### Siehe auch
 
 * class [Diagram](../)
-* namensraum [Aspose.Diagram](../../diagram/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadFileFormat) {#constructor_5}
 
-Öffentlicher Klassenkonstruktor, lädt das Diagramm aus der Datei unter Verwendung des vordefinierten Formats.
+Öffentlicher Klassenkonstruktor, lädt das Diagramm aus der Datei unter Verwendung eines vordefinierten Formats.
 
 ```csharp
 public Diagram(string filename, LoadFileFormat format)
@@ -73,20 +72,20 @@ public Diagram(string filename, LoadFileFormat format)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | filename | String | Der Dateiname. |
-| format | LoadFileFormat | Das Dateiformat. |
+| Format | LoadFileFormat | Das Dateiformat. |
 
 ### Siehe auch
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* namensraum [Aspose.Diagram](../../diagram/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadFileFormat) {#constructor_2}
 
-Öffentlicher Klassenkonstruktor, lädt das Diagramm aus dem Stream unter Verwendung des vordefinierten Formats.
+Öffentlicher Klassenkonstruktor, lädt das Diagramm aus dem Stream unter Verwendung eines vordefinierten Formats.
 
 ```csharp
 public Diagram(Stream stream, LoadFileFormat format)
@@ -94,21 +93,21 @@ public Diagram(Stream stream, LoadFileFormat format)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| stream | Stream | Der Datenstrom. |
-| format | LoadFileFormat | Die Daten[`Dateiformat laden`](../../loadfileformat/). |
+| Stream | Stream | Der Datenstrom. |
+| format | LoadFileFormat | Die Daten [`load file format`](../../loadfileformat/). |
 
 ### Siehe auch
 
 * enum [LoadFileFormat](../../loadfileformat/)
 * class [Diagram](../)
-* namensraum [Aspose.Diagram](../../diagram/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(string, LoadOptions) {#constructor_6}
 
-Öffentlicher Klassenkonstruktor, lädt das Diagramm aus der Datei unter Verwendung vordefinierter Ladedateioptionen.
+Öffentlicher Klassenkonstruktor, lädt das Diagramm aus der Datei unter Verwendung vordefinierter Ladeoptionen.
 
 ```csharp
 public Diagram(string filename, LoadOptions options)
@@ -117,20 +116,20 @@ public Diagram(string filename, LoadOptions options)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | filename | String | Der Dateiname. |
-| options | LoadOptions | Die Daten[`Optionen laden`](../../loadoptions/). |
+| options | LoadOptions | Die Daten [`load options`](../../loadoptions/). |
 
 ### Siehe auch
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* namensraum [Aspose.Diagram](../../diagram/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Diagram(Stream, LoadOptions) {#constructor_3}
 
-Öffentlicher Klassenkonstruktor, lädt das Diagramm aus dem Stream unter Verwendung vordefinierter Ladedateioptionen.
+Öffentlicher Klassenkonstruktor, lädt das Diagramm aus dem Stream unter Verwendung vordefinierter Ladeoptionen.
 
 ```csharp
 public Diagram(Stream stream, LoadOptions options)
@@ -138,14 +137,14 @@ public Diagram(Stream stream, LoadOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| stream | Stream | Der Datenstrom. |
-| options | LoadOptions | Die Daten[`Optionen laden`](../../loadoptions/). |
+| Stream | Stream | Der Datenstrom. |
+| options | LoadOptions | Die Daten [`load options`](../../loadoptions/). |
 
 ### Siehe auch
 
 * class [LoadOptions](../../loadoptions/)
 * class [Diagram](../)
-* namensraum [Aspose.Diagram](../../diagram/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

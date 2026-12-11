@@ -1,14 +1,13 @@
 ---
-title: Add
-second_title: Aspose.Diagram für .NET-API-Referenz
-description: Fügen Sie das CoordinateObjekt zur Sammlung hinzu.
+title: "CoordinateCollection.Add"
+second_title: "Aspose.Diagram für .NET API-Referenz"
+description: "CoordinateCollection-Methode. Fügt das Coordinate-Objekt zur Sammlung hinzu."
 type: docs
-weight: 170
 url: /de/net/aspose.diagram/coordinatecollection/add/
 ---
 ## Add(Coordinate) {#add_1}
 
-Fügen Sie das Coordinate-Objekt zur Sammlung hinzu.
+Füge das Coordinate‑Objekt zur Sammlung hinzu.
 
 ```csharp
 public int Add(Coordinate item)
@@ -18,14 +17,14 @@ public int Add(Coordinate item)
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(MoveTo) {#add_6}
 
-Fügen Sie das MoveTo-Objekt zur Sammlung hinzu.
+Füge das MoveTo‑Objekt zur Sammlung hinzu.
 
 ```csharp
 public int Add(MoveTo item)
@@ -35,14 +34,14 @@ public int Add(MoveTo item)
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(LineTo) {#add_5}
 
-Fügen Sie das LineTo-Objekt zur Sammlung hinzu.
+Füge das LineTo‑Objekt zur Sammlung hinzu.
 
 ```csharp
 public int Add(LineTo item)
@@ -52,14 +51,14 @@ public int Add(LineTo item)
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(ArcTo) {#add}
 
-Fügen Sie das ArcTo-Objekt zur Sammlung hinzu.
+Füge das ArcTo‑Objekt zur Sammlung hinzu.
 
 ```csharp
 public int Add(ArcTo item)
@@ -69,14 +68,14 @@ public int Add(ArcTo item)
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(InfiniteLine) {#add_4}
 
-Fügen Sie das InfiniteLine-Objekt zur Sammlung hinzu.
+Füge das InfiniteLine‑Objekt zur Sammlung hinzu.
 
 ```csharp
 public int Add(InfiniteLine item)
@@ -86,14 +85,14 @@ public int Add(InfiniteLine item)
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(Ellipse) {#add_2}
 
-Ellipse-Objekt zur Sammlung hinzufügen.
+Füge das Ellipse‑Objekt zur Sammlung hinzu.
 
 ```csharp
 public int Add(Ellipse item)
@@ -103,14 +102,14 @@ public int Add(Ellipse item)
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(EllipticalArcTo) {#add_3}
 
-Fügen Sie das EllipticalArcTo-Objekt zur Sammlung hinzu.
+Füge das EllipticalArcTo‑Objekt zur Sammlung hinzu.
 
 ```csharp
 public int Add(EllipticalArcTo item)
@@ -120,14 +119,14 @@ public int Add(EllipticalArcTo item)
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(SplineStart) {#add_15}
 
-SplineStart-Objekt zur Sammlung hinzufügen.
+Fügen Sie das SplineStart-Objekt zur Sammlung hinzu.
 
 ```csharp
 public int Add(SplineStart item)
@@ -137,14 +136,14 @@ public int Add(SplineStart item)
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(SplineKnot) {#add_14}
 
-SplineKnot-Objekt zur Sammlung hinzufügen.
+Fügen Sie das SplineKnot-Objekt zur Sammlung hinzu.
 
 ```csharp
 public int Add(SplineKnot item)
@@ -154,14 +153,14 @@ public int Add(SplineKnot item)
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(PolylineTo) {#add_8}
 
-Fügen Sie das PolylineTo-Objekt zur Sammlung hinzu.
+Füge das PolylineTo‑Objekt zur Sammlung hinzu.
 
 ```csharp
 public int Add(PolylineTo item)
@@ -171,14 +170,14 @@ public int Add(PolylineTo item)
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(NURBSTo) {#add_7}
 
-Fügen Sie das NURBSTo-Objekt zur Sammlung hinzu.
+Füge das NURBSTo‑Objekt zur Sammlung hinzu.
 
 ```csharp
 public int Add(NURBSTo item)
@@ -188,8 +187,8 @@ public int Add(NURBSTo item)
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -205,8 +204,8 @@ public int Add(RelCubBezTo item)
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -222,8 +221,8 @@ public int Add(RelQuadBezTo item)
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -239,8 +238,8 @@ public int Add(RelMoveTo item)
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -256,8 +255,8 @@ public int Add(RelLineTo item)
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -273,7 +272,7 @@ public int Add(RelEllipticalArcTo item)
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* namensraum [Aspose.Diagram](../../coordinatecollection/)
-* Montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,20 +1,19 @@
 ---
-title: Act
-second_title: Aspose.Diagram für .NET-API-Referenz
-description: Definiert benutzerdefinierte Befehlsnamen die im Kontextmenü eines Objekts angezeigt werden und gibt die Aktionen an die die Befehle ausführen.
+title: "Klasse Act"
+second_title: "Aspose.Diagram für .NET API-Referenz"
+description: "Aspose.Diagram.Act Klasse. Definiert benutzerdefinierte Befehlsnamen, die im Kontextmenü eines Objekts erscheinen, und gibt die Aktionen an, die die Befehle ausführen."
 type: docs
-weight: 20
 url: /de/net/aspose.diagram/act/
 ---
 ## Act class
 
-Definiert benutzerdefinierte Befehlsnamen, die im Kontextmenü eines Objekts angezeigt werden, und gibt die Aktionen an, die die Befehle ausführen.
+Definiert benutzerdefinierte Befehlsnamen, die im Kontextmenü eines Objekts erscheinen, und gibt die Aktionen an, die die Befehle ausführen.
 
 ```csharp
 public class Act
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
@@ -24,22 +23,22 @@ public class Act
 
 | Name | Beschreibung |
 | --- | --- |
-| [Action](../../aspose.diagram/act/action/) { get; } | Enthält die auszuführende Formel, wenn ein Benutzer auf den im entsprechenden Menüelement definierten Befehlsnamen klickt. |
+| [Action](../../aspose.diagram/act/action/) { get; } | Enthält die Formel, die ausgeführt wird, wenn ein Benutzer den in dem entsprechenden Menü-Element definierten Befehlsnamen anklickt. |
 | [BeginGroup](../../aspose.diagram/act/begingroup/) { get; } | Gibt an, ob ein Trennzeichen in das Menü über dieser Aktion eingefügt wird. |
-| [ButtonFace](../../aspose.diagram/act/buttonface/) { get; } | Es identifiziert das Symbol, das neben einem Element in einem Kontextmenü angezeigt wird. |
-| [Checked](../../aspose.diagram/act/checked/) { get; } | Legt fest, ob neben dem Befehlsnamen im Kontextmenü einer Form ein Häkchen angezeigt wird. |
+| [ButtonFace](../../aspose.diagram/act/buttonface/) { get; } | Identifiziert das Symbol, das neben einem Element im Schnellzugriffsmenü angezeigt wird. |
+| [Checked](../../aspose.diagram/act/checked/) { get; } | Bestimmt, ob ein Häkchen neben dem Befehlsnamen im Schnellzugriffsmenü einer Form angezeigt wird. |
 | [Del](../../aspose.diagram/act/del/) { get; set; } | Ein Flag, das angibt, ob das Element lokal gelöscht wurde. Ein Wert von 1 zeigt an, dass das Element lokal gelöscht wurde. |
-| [Disabled](../../aspose.diagram/act/disabled/) { get; } | Deaktiviertes Element bestimmt, ob der Befehlsname im Kontextmenü angezeigt wird. |
-| [FlyoutChild](../../aspose.diagram/act/flyoutchild/) { get; } | Bestimmt, ob die Aktionszeile ein untergeordnetes Flyout-Menü der letzten Zeile darüber ist, die kein untergeordnetes Flyout-Menü ist. |
+| [Disabled](../../aspose.diagram/act/disabled/) { get; } | Das deaktivierte Element bestimmt, ob der Befehlsname im Schnellzugriffsmenü angezeigt wird. |
+| [FlyoutChild](../../aspose.diagram/act/flyoutchild/) { get; } | Bestimmt, ob die Aktionszeile ein untergeordnetes Flyout-Menü der letzten Zeile darüber ist, die kein Flyout-Unterelement ist. |
 | [ID](../../aspose.diagram/act/id/) { get; set; } | Die eindeutige ID des Elements innerhalb seines übergeordneten Elements. |
-| [Invisible](../../aspose.diagram/act/invisible/) { get; } | Unsichtbares Element gibt an, ob die Aktion im Smarttag oder im Kontextmenü sichtbar ist. |
+| [Invisible](../../aspose.diagram/act/invisible/) { get; } | Das unsichtbare Element gibt an, ob die Aktion im Smart-Tag oder Schnellzugriffsmenü sichtbar ist. |
 | [IX](../../aspose.diagram/act/ix/) { get; set; } | Der nullbasierte Index des Elements innerhalb seines übergeordneten Elements. |
-| [Menu](../../aspose.diagram/act/menu/) { get; } | Gibt den Namen des Befehls an, der im Kontextmenü für eine Form oder Seite angezeigt wird. |
+| [Menu](../../aspose.diagram/act/menu/) { get; } | Gibt den Namen des Befehls an, der im Schnellzugriffsmenü für eine Form oder Seite erscheint. |
 | [Name](../../aspose.diagram/act/name/) { get; set; } | Der Name des Elements. |
 | [NameU](../../aspose.diagram/act/nameu/) { get; set; } | Der universelle Name des Elements. |
-| [ReadOnly](../../aspose.diagram/act/readonly/) { get; } | Legt fest, ob die Aktion in einem Smarttag oder Kontextmenü schreibgeschützt ist. |
-| [SortKey](../../aspose.diagram/act/sortkey/) { get; } | Gibt eine Zahl an, die die Reihenfolge der Aktionen bestimmt, die in einem Kontextmenü oder Smarttag-Menü angezeigt werden. |
-| [TagName](../../aspose.diagram/act/tagname/) { get; } | Enthält den Namen des Smarttags, dem die Aktion zugeordnet ist. |
+| [ReadOnly](../../aspose.diagram/act/readonly/) { get; } | Bestimmt, ob die Aktion in einem Smart-Tag oder Schnellzugriffsmenü schreibgeschützt ist. |
+| [SortKey](../../aspose.diagram/act/sortkey/) { get; } | Gibt eine Zahl an, die die Reihenfolge der Aktionen bestimmt, die in einem Schnellzugriffs- oder Smart-Tag-Menü angezeigt werden. |
+| [TagName](../../aspose.diagram/act/tagname/) { get; } | Enthält den Namen des Smart-Tags, dem die Aktion zugeordnet ist. |
 
 ## Methoden
 
@@ -49,7 +48,7 @@ public class Act
 
 ### Siehe auch
 
-* namensraum [Aspose.Diagram](../../aspose.diagram/)
-* Montage [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
