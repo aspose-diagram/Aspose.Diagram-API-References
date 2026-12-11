@@ -1,46 +1,70 @@
 ---
-title: MasterCollection
-second_title: Aspose.Diagram for .NET API Referansı
-description: Ana koleksiyon.
+title: "Sınıf MasterCollection"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.MasterCollection sınıfı. Master koleksiyonu"
 type: docs
-weight: 2290
 url: /tr/net/aspose.diagram/mastercollection/
 ---
 ## MasterCollection class
 
-Ana koleksiyon.
+Master koleksiyonu.
 
 ```csharp
-public class MasterCollection : Collection
+public class MasterCollection : Collection<Master>
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Koleksiyonda fiilen bulunan öğelerin sayısını alır. |
-| [Item](../../aspose.diagram/mastercollection/item/) { get; } | Belirtilen dizindeki öğeyi alır. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
 | [MasterShortcuts](../../aspose.diagram/mastercollection/mastershortcuts/) { get; } | MasterShortcut koleksiyonu. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Add](../../aspose.diagram/mastercollection/add/)(Master) | Ana nesneyi koleksiyona ekleyin. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Koleksiyondaki tüm öğeleri kaldırır. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Jenerik olmayan bir koleksiyon üzerinde basit yinelemeyi destekler. |
+| [Add](../../aspose.diagram/mastercollection/add/)(Master) | Koleksiyonda Master nesnesini ekleyin. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Master) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Master, IComparer&lt;Master&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, Master, IComparer&lt;Master&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(Master) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Master[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Master[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, Master[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;Master&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;Master&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;Master&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;Master&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;Master&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;Master&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;Master&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;Master&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;Master&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;Master&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
 | [GetMaster](../../aspose.diagram/mastercollection/getmaster/)(int) | Belirtilen ID'deki öğeyi alır. |
 | [GetMasterByName](../../aspose.diagram/mastercollection/getmasterbyname/)(string) | Master'ı ada göre alın. |
-| [GetMaxRelID](../../aspose.diagram/mastercollection/getmaxrelid/)() | koleksiyondaki maksimum rel kimliğini al. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Koleksiyonda mevcut bir öğedir. |
-| [IsExist](../../aspose.diagram/mastercollection/isexist/#isexist_1)(string) | Koleksiyonda ana var. |
-| [IsExistRelId](../../aspose.diagram/mastercollection/isexistrelid/)(string) | Koleksiyonda ana bağlantı kimliği var. |
-| [Remove](../../aspose.diagram/mastercollection/remove/)(Master) | Ana nesneyi koleksiyondan kaldırın. |
+| [GetMaxRelID](../../aspose.diagram/mastercollection/getmaxrelid/)() | Koleksiyondaki maksimum rel kimliğini alın. |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Master) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Master, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Master, int, int) |  |
+| [IsExist](../../aspose.diagram/mastercollection/isexist/)(string) | Koleksiyonda master var mı. |
+| [IsExistRelId](../../aspose.diagram/mastercollection/isexistrelid/)(string) | Koleksiyonda master rel kimliği var mı. |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Master) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Master, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Master, int, int) |  |
+| [Remove](../../aspose.diagram/mastercollection/remove/)(Master) | Koleksiyondan Master nesnesini kaldırın. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Collection](../collection/)
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [Master](../master/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

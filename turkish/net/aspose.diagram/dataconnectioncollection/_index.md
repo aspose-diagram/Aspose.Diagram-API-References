@@ -1,9 +1,8 @@
 ---
-title: DataConnectionCollection
-second_title: Aspose.Diagram for .NET API Referansı
-description: DataConnection koleksiyonu.
+title: "Sınıf DataConnectionCollection"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.DataConnectionCollection sınıfı. DataConnection koleksiyonu"
 type: docs
-weight: 1130
 url: /tr/net/aspose.diagram/dataconnectioncollection/
 ---
 ## DataConnectionCollection class
@@ -11,32 +10,57 @@ url: /tr/net/aspose.diagram/dataconnectioncollection/
 DataConnection koleksiyonu.
 
 ```csharp
-public class DataConnectionCollection : Collection
+public class DataConnectionCollection : Collection<DataConnection>
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Koleksiyonda fiilen bulunan öğelerin sayısını alır. |
-| [Item](../../aspose.diagram/dataconnectioncollection/item/) { get; } | Belirtilen dizindeki öğeyi alır. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
 | [NextID](../../aspose.diagram/dataconnectioncollection/nextid/) { get; set; } | Yeni bağlantılar için bir sonraki kullanılabilir kimlik. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Add](../../aspose.diagram/dataconnectioncollection/add/)(DataConnection) | Koleksiyona dataConnection'ı ekleyin. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Koleksiyondaki tüm öğeleri kaldırır. |
+| [Add](../../aspose.diagram/dataconnectioncollection/add/)(DataConnection) | dataConnection'ı koleksiyona ekleyin. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataConnection) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataConnection, IComparer&lt;DataConnection&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, DataConnection, IComparer&lt;DataConnection&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(DataConnection) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataConnection[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataConnection[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, DataConnection[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;DataConnection&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;DataConnection&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;DataConnection&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;DataConnection&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;DataConnection&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;DataConnection&gt;) |  |
 | [GetDataConnection](../../aspose.diagram/dataconnectioncollection/getdataconnection/)(uint) | Belirtilen ID'deki öğeyi alır. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Jenerik olmayan bir koleksiyon üzerinde basit yinelemeyi destekler. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Koleksiyonda mevcut bir öğedir. |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataConnection) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataConnection, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataConnection, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataConnection) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataConnection, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataConnection, int, int) |  |
 | [Remove](../../aspose.diagram/dataconnectioncollection/remove/)(DataConnection) | dataConnection'ı koleksiyondan kaldırın. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* class [Collection](../collection/)
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [DataConnection](../dataconnection/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

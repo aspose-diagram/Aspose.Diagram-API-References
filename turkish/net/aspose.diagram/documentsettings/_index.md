@@ -1,9 +1,8 @@
 ---
-title: DocumentSettings
-second_title: Aspose.Diagram for .NET API Referansı
-description: Belge ayarlarını belirten öğeleri içerir.
+title: "Sınıf DocumentSettings"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.DocumentSettings sınıfı. Belge ayarlarını belirten öğeleri içerir."
 type: docs
-weight: 1250
 url: /tr/net/aspose.diagram/documentsettings/
 ---
 ## DocumentSettings class
@@ -14,31 +13,31 @@ Belge ayarlarını belirten öğeleri içerir.
 public class DocumentSettings
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AttachedToolbars](../../aspose.diagram/documentsettings/attachedtoolbars/) { get; set; } | Özel araç çubuklarını temsil eden bir MIME (Çok Amaçlı İnternet Posta Uzantıları) kodlu Microsoft Visio kullanıcı arabirimi (VSU) dosyası. |
-| [CustomMenusFile](../../aspose.diagram/documentsettings/custommenusfile/) { get; set; } | Bir belge için özel menüleri ve hızlandırıcıları tanımlayan Microsoft Visio kullanıcı arabirimi (.vsu) dosyasının adını içerir. |
-| [CustomToolbarsFile](../../aspose.diagram/documentsettings/customtoolbarsfile/) { get; set; } | Bir belge için özel araç çubuklarını ve durum çubuklarını tanımlayan Microsoft Visio kullanıcı arabirimi (.vsu) dosyasının adını içerir. |
-| [DefaultFillStyle](../../aspose.diagram/documentsettings/defaultfillstyle/) { get; set; } | Bir StyleSheet öğesinin kimliğini belirtir. Kullanıcı bir çizim aracı kullanarak bir şekil oluşturduğunda, şekil dolgu stilini belirtilen StyleSheet öğesinden devralır. |
-| [DefaultGuideStyle](../../aspose.diagram/documentsettings/defaultguidestyle/) { get; set; } | Bir StyleSheet öğesinin kimliğini belirtir. Kullanıcı bir sonraki kılavuz oluşturduğunda, kılavuz, kılavuz stilini belirtilen StyleSheet öğesinden devralır. |
-| [DefaultLineStyle](../../aspose.diagram/documentsettings/defaultlinestyle/) { get; set; } | Bir StyleSheet öğesinin kimliğini belirtir. Kullanıcı bir çizim aracı kullanarak bir şekil oluşturduğunda, şekil çizgi stilini belirtilen StyleSheet öğesinden devralır. |
-| [DefaultTextStyle](../../aspose.diagram/documentsettings/defaulttextstyle/) { get; set; } | Bir StyleSheet öğesinin kimliğini belirtir. Kullanıcı bir çizim aracı kullanarak bir şekil oluşturduğunda, şekil metin stilini belirtilen StyleSheet öğesinden devralır. |
-| [DynamicGridEnabled](../../aspose.diagram/documentsettings/dynamicgridenabled/) { get; set; } | Dinamik ızgara özelliğinin bir belge veya pencere için etkinleştirilip etkinleştirilmediğini belirtir. |
-| [GlueSettings](../../aspose.diagram/documentsettings/gluesettings/) { get; set; } | Belgede yapıştırıcı etkinleştirildiğinde yapıştırıcıyı şekillendiren nesneleri belirtir. |
-| [ProtectBkgnds](../../aspose.diagram/documentsettings/protectbkgnds/) { get; set; } | Kullanıcının arka plan sayfalarını silmesinin veya düzenlemesinin engellenip engellenmediğini belirtir. |
-| [ProtectMasters](../../aspose.diagram/documentsettings/protectmasters/) { get; set; } | Kullanıcının master oluşturmasının, düzenlemesinin veya silmesinin engellenip engellenmediğini belirtir. Bu ayardan bağımsız olarak, kullanıcı yine de master örnekleri oluşturabilir. |
-| [ProtectShapes](../../aspose.diagram/documentsettings/protectshapes/) { get; set; } | Kullanıcının LockSelect öğesi 1. olarak ayarlanmış şekilleri seçmesinin engellenip engellenmediğini belirtir. |
-| [ProtectStyles](../../aspose.diagram/documentsettings/protectstyles/) { get; set; } | Kullanıcının stil oluşturmasının veya düzenlemesinin engellenip engellenmediğini belirtir. Ancak, bu ayardan bağımsız olarak, kullanıcı yine de stilleri uygulayabilir. |
-| [SnapAngles](../../aspose.diagram/documentsettings/snapangles/) { get; set; } | Bir SnapAngle öğeleri koleksiyonu içerir. |
-| [SnapExtensions](../../aspose.diagram/documentsettings/snapextensions/) { get; set; } | Etkin pencere için belirli bir ek uzantı ayarının etkinleştirilip etkinleştirilmediğini belirtir. |
-| [SnapSettings](../../aspose.diagram/documentsettings/snapsettings/) { get; set; } | Pencerede yakalama etkin olduğunda şekillerin yapıştığı nesneleri belirtir. |
+| [AttachedToolbars](../../aspose.diagram/documentsettings/attachedtoolbars/) { get; set; } | Özel araç çubuklarını temsil eden MIME (Multipurpose Internet Mail Extensions) kodlu Microsoft Visio kullanıcı arayüzü (VSU) dosyası. |
+| [CustomMenusFile](../../aspose.diagram/documentsettings/custommenusfile/) { get; set; } | Bir belge için özel menüler ve hızlandırıcılar tanımlayan Microsoft Visio kullanıcı arayüzü (.vsu) dosyasının adını içerir. |
+| [CustomToolbarsFile](../../aspose.diagram/documentsettings/customtoolbarsfile/) { get; set; } | Bir belge için özel araç çubukları ve durum çubukları tanımlayan Microsoft Visio kullanıcı arayüzü (.vsu) dosyasının adını içerir. |
+| [DefaultFillStyle](../../aspose.diagram/documentsettings/defaultfillstyle/) { get; set; } | Bir StyleSheet öğesinin kimliğini belirtir. Kullanıcı bir çizim aracıyla bir şekil oluşturduğunda, şekil belirtilen StyleSheet öğesinden dolgu stilini devralır. |
+| [DefaultGuideStyle](../../aspose.diagram/documentsettings/defaultguidestyle/) { get; set; } | Bir StyleSheet öğesinin kimliğini belirtir. Kullanıcı bir kılavuz oluşturduğunda, kılavuz belirtilen StyleSheet öğesinden kılavuz stilini devralır. |
+| [DefaultLineStyle](../../aspose.diagram/documentsettings/defaultlinestyle/) { get; set; } | Bir StyleSheet öğesinin kimliğini belirtir. Kullanıcı bir çizim aracıyla bir şekil oluşturduğunda, şekil belirtilen StyleSheet öğesinden çizgi stilini devralır. |
+| [DefaultTextStyle](../../aspose.diagram/documentsettings/defaulttextstyle/) { get; set; } | Bir StyleSheet öğesinin kimliğini belirtir. Kullanıcı bir çizim aracıyla bir şekil oluşturduğunda, şekil belirtilen StyleSheet öğesinden metin stilini devralır. |
+| [DynamicGridEnabled](../../aspose.diagram/documentsettings/dynamicgridenabled/) { get; set; } | Dinamik ızgara özelliğinin bir belge veya pencere için etkin olup olmadığını belirtir. |
+| [GlueSettings](../../aspose.diagram/documentsettings/gluesettings/) { get; set; } | Belge içinde yapıştırma etkin olduğunda şekillerin yapıştığı nesneleri belirtir. |
+| [ProtectBkgnds](../../aspose.diagram/documentsettings/protectbkgnds/) { get; set; } | Kullanıcının arka plan sayfalarını silmesi veya düzenlemesi engellenip engellenmediğini belirtir. |
+| [ProtectMasters](../../aspose.diagram/documentsettings/protectmasters/) { get; set; } | Kullanıcının ana şablonları oluşturmasını, düzenlemesini veya silmesini engelleyip engellemediğini belirtir. Bu ayara bakılmaksızın, kullanıcı hâlâ ana şablonların örneklerini oluşturabilir. |
+| [ProtectShapes](../../aspose.diagram/documentsettings/protectshapes/) { get; set; } | Kullanıcının LockSelect öğesi 1 olarak ayarlanmış şekilleri seçmesini engelleyip engellemediğini belirtir. |
+| [ProtectStyles](../../aspose.diagram/documentsettings/protectstyles/) { get; set; } | Kullanıcının stilleri oluşturmasını veya düzenlemesini engelleyip engellemediğini belirtir. Ancak, bu ayara bakılmaksızın kullanıcı hâlâ stilleri uygulayabilir. |
+| [SnapAngles](../../aspose.diagram/documentsettings/snapangles/) { get; set; } | SnapAngle öğelerinin bir koleksiyonunu içerir. |
+| [SnapExtensions](../../aspose.diagram/documentsettings/snapextensions/) { get; set; } | Aktif pencere için belirli bir yakalama uzantı ayarının etkin veya devre dışı olduğunu belirtir. |
+| [SnapSettings](../../aspose.diagram/documentsettings/snapsettings/) { get; set; } | Pencere içinde yakalama etkin olduğunda şekillerin yakalandığı nesneleri belirtir. |
 | [TopPage](../../aspose.diagram/documentsettings/toppage/) { get; set; } | Belge Microsoft Visio tarafından açıldığında görüntülenmesi gereken sayfanın kimliğini belirtir. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

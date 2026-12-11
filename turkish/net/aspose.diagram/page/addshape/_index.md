@@ -1,62 +1,118 @@
 ---
-title: AddShape
-second_title: Aspose.Diagram for .NET API Referansı
-description: Tanımlı PinX ve PinY. ile sayfada master tarafından oluşturulan şekli ekler.
+title: "Page.AddShape"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Page yöntemi. Master tarafından sayfada oluşturulan ve tanımlı PinX ve PinY değerlerine sahip şekli ekler."
 type: docs
-weight: 210
 url: /tr/net/aspose.diagram/page/addshape/
 ---
-## AddShape(double, double, string) {#addshape_4}
+## AddShape(double, double, string, bool) {#addshape_6}
 
-Tanımlı PinX ve PinY. ile sayfada master tarafından oluşturulan şekli ekler.
+Ana şablon tarafından oluşturulan şekli, tanımlı PinX ve PinY ile sayfaya ekler.
+
+```csharp
+public long AddShape(double pinX, double pinY, string masterName, bool isCalculate)
+```
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| pinX | Double | Şeklin piminin (dönme merkezi) x koordinatını sayfaya göre belirtir. |
+| pinY | Double | Şeklin piminin (dönme merkezi) y koordinatını sayfaya göre belirtir. |
+| masterName | Dize | Master'ın adı. |
+| isCalculate | Boolean | Calculate şekli mi, değil mi? |
+
+### Dönüş Değeri
+
+Belirtilen sayfadaki şekiller koleksiyonunda şeklin benzersiz kimliği.
+
+### Ayrıca Bakınız
+
+* class [Page](../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
+
+---
+
+## AddShape(double, double, double, double, string, bool) {#addshape_4}
+
+Ana şablon tarafından oluşturulan şekli, tanımlı PinX ve PinY ile sayfaya ekler.
+
+```csharp
+public long AddShape(double pinX, double pinY, double width, double height, string masterName, 
+    bool isCalculate)
+```
+
+| Parametre | Tür | Açıklama |
+| --- | --- | --- |
+| pinX | Double | Şeklin piminin (dönme merkezi) x koordinatını sayfaya göre belirtir. |
+| pinY | Double | Şeklin piminin (dönme merkezi) y koordinatını sayfaya göre belirtir. |
+| genişlik | Double | Şeklin genişliğini inç cinsinden belirtir. |
+| yükseklik | Double | Şeklin yüksekliğini inç cinsinden belirtir. |
+| masterName | Dize | Master'ın adı. |
+| isCalculate | Boolean | Calculate şekli mi, değil mi? |
+
+### Dönüş Değeri
+
+Belirtilen sayfadaki şekiller koleksiyonunda şeklin benzersiz kimliği.
+
+### Ayrıca Bakınız
+
+* class [Page](../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
+
+---
+
+## AddShape(double, double, string) {#addshape_5}
+
+Ana şablon tarafından oluşturulan şekli, tanımlı PinX ve PinY ile sayfaya ekler.
 
 ```csharp
 public long AddShape(double pinX, double pinY, string masterName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pinX | Double | Sayfaya göre şeklin iğnesinin (dönme merkezi) x koordinatını belirtir. |
-| pinY | Double | Sayfaya göre şeklin iğnesinin (dönme merkezi) y koordinatını belirtir. |
-| masterName | String | Ustanın adı. |
+| pinX | Double | Şeklin piminin (dönme merkezi) x koordinatını sayfaya göre belirtir. |
+| pinY | Double | Şeklin piminin (dönme merkezi) y koordinatını sayfaya göre belirtir. |
+| masterName | Dize | Master'ın adı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen sayfadaki şekiller koleksiyonundaki şeklin benzersiz kimliği.
+Belirtilen sayfadaki şekiller koleksiyonunda şeklin benzersiz kimliği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Page](../)
-* ad alanı [Aspose.Diagram](../../page/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddShape(double, double, double, double, string) {#addshape_3}
 
-Tanımlı PinX,PinY,Genişlik ve Yükseklik ile sayfada master tarafından oluşturulan şekli ekler.
+Ana şablon tarafından oluşturulan şekli, tanımlı PinX, PinY, Genişlik ve Yükseklik ile sayfaya ekler.
 
 ```csharp
 public long AddShape(double pinX, double pinY, double width, double height, string masterName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| pinX | Double | Sayfaya göre şeklin iğnesinin (dönme merkezi) x koordinatını belirtir. |
-| pinY | Double | Sayfaya göre şeklin iğnesinin (dönme merkezi) y koordinatını belirtir. |
-| width | Double | Şeklin genişliğini inç cinsinden belirtir. |
-| height | Double | Şeklin yüksekliğini inç cinsinden belirtir. |
-| masterName | String | Ustanın adı. |
+| pinX | Double | Şeklin piminin (dönme merkezi) x koordinatını sayfaya göre belirtir. |
+| pinY | Double | Şeklin piminin (dönme merkezi) y koordinatını sayfaya göre belirtir. |
+| genişlik | Double | Şeklin genişliğini inç cinsinden belirtir. |
+| yükseklik | Double | Şeklin yüksekliğini inç cinsinden belirtir. |
+| masterName | Dize | Master'ın adı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen sayfadaki şekiller koleksiyonundaki şeklin benzersiz kimliği.
+Belirtilen sayfadaki şekiller koleksiyonunda şeklin benzersiz kimliği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Page](../)
-* ad alanı [Aspose.Diagram](../../page/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -67,11 +123,11 @@ public long AddShape(double pinX, double pinY, double width, double height, Stre
     Stream objectDataStream)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Page](../)
-* ad alanı [Aspose.Diagram](../../page/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -81,36 +137,36 @@ public long AddShape(double pinX, double pinY, double width, double height, Stre
 public long AddShape(double pinX, double pinY, double width, double height, Stream stream)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Page](../)
-* ad alanı [Aspose.Diagram](../../page/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## AddShape(Shape, string) {#addshape}
 
-Kalıp tarafından oluşturulan şekli belirli sayfaya ekler.
+Ana şablon tarafından oluşturulan şekli belirli bir sayfaya ekler.
 
 ```csharp
 public long AddShape(Shape newShape, string masterName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | newShape | Shape | Yeni şekil nesnesi[`Shape`](../../shape/). |
-| masterName | String | Ustanın adı. |
+| masterName | Dize | Master'ın adı. |
 
-### Geri dönüş değeri
+### Dönüş Değeri
 
-Belirtilen sayfadaki şekiller koleksiyonundaki şeklin benzersiz kimliği.
+Belirtilen sayfadaki şekiller koleksiyonunda şeklin benzersiz kimliği.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Shape](../../shape/)
 * class [Page](../)
-* ad alanı [Aspose.Diagram](../../page/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

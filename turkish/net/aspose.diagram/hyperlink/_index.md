@@ -1,52 +1,51 @@
 ---
-title: Hyperlink
-second_title: Aspose.Diagram for .NET API Referansı
-description: Bir şekil veya çizim sayfası ile başka bir çizim sayfası başka bir dosya veya Web sitesi arasında çoklu atlamalar oluşturmak için öğeler içerir.
+title: "Sınıf Hyperlink"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.Hyperlink sınıfı. Bir şekil veya çizim sayfası ile başka bir çizim sayfası, başka bir dosya veya bir web sitesi arasında birden çok geçiş oluşturmak için öğeler içerir."
 type: docs
-weight: 1890
 url: /tr/net/aspose.diagram/hyperlink/
 ---
 ## Hyperlink class
 
-Bir şekil veya çizim sayfası ile başka bir çizim sayfası, başka bir dosya veya Web sitesi arasında çoklu atlamalar oluşturmak için öğeler içerir.
+Bir şekil veya çizim sayfası ile başka bir çizim sayfası, başka bir dosya veya bir web sitesi arasında birden fazla atlama oluşturmak için öğeleri içerir.
 
 ```csharp
 public class Hyperlink
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Hyperlink](hyperlink/)() | Yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Address](../../aspose.diagram/hyperlink/address/) { get; } | Atlamak için bir URL adresi, DOS dosya adı veya UNC yolu belirtir. |
-| [Default](../../aspose.diagram/hyperlink/default/) { get; } | Bir şekil veya sayfa için varsayılan köprüyü belirtir. |
-| [Del](../../aspose.diagram/hyperlink/del/) { get; set; } | Öğenin yerel olarak silinip silinmediğini gösteren bir işaret. 1 değeri, öğenin yerel olarak silindiğini gösterir. |
-| [Description](../../aspose.diagram/hyperlink/description/) { get; } | Açıklama öğesi, köprüyü açıklayan bir metin dizesi içerir. |
-| [ExtraInfo](../../aspose.diagram/hyperlink/extrainfo/) { get; } | Bir görüntü haritasının koordinatları gibi bir URL'yi çözümlemek için kullanılacak bilgileri içerir. Örneğin, x=41 y=7, bir görüntü haritasının koordinatlarını belirtir. |
-| [Frame](../../aspose.diagram/hyperlink/frame/) { get; } | Microsoft Visio bir konteyner uygulamasında etkin bir belge olarak açıkken hedeflenecek çerçevenin adını içerir. Varsayılan, boş bir dizedir. |
-| [ID](../../aspose.diagram/hyperlink/id/) { get; set; } | Üst öğe içindeki öğenin benzersiz kimliği. |
-| [Invisible](../../aspose.diagram/hyperlink/invisible/) { get; } | Görünmez öğe, bir şekil veya sayfa için kısayol menüsünde köprü görünüp görünmediğini belirtir. |
+| [Address](../../aspose.diagram/hyperlink/address/) { get; } | Atlanacak bir URL adresi, DOS dosya adı veya UNC yolunu belirtir. |
+| [Default](../../aspose.diagram/hyperlink/default/) { get; } | Bir şekil veya sayfa için varsayılan köprüyi belirtir. |
+| [Del](../../aspose.diagram/hyperlink/del/) { get; set; } | Öğenin yerel olarak silinip silinmediğini gösteren bir bayrak. 1 değeri, öğenin yerel olarak silindiğini gösterir. |
+| [Description](../../aspose.diagram/hyperlink/description/) { get; } | Description öğesi, köprüyü tanımlayan bir metin dizesi içerir. |
+| [ExtraInfo](../../aspose.diagram/hyperlink/extrainfo/) { get; } | Bir URL'yi çözümlemek için kullanılacak bilgileri içerir, örneğin bir görüntü haritasının koordinatları. Örneğin, x=41 y=7 bir görüntü haritasının koordinatlarını belirtir. |
+| [Frame](../../aspose.diagram/hyperlink/frame/) { get; } | Microsoft Visio bir konteyner uygulamasında etkin belge olarak açıldığında hedeflenecek çerçevenin adını içerir. Varsayılan değer boş bir dizedir. |
+| [ID](../../aspose.diagram/hyperlink/id/) { get; set; } | Öğenin ebeveyn öğesi içindeki benzersiz kimliği. |
+| [Invisible](../../aspose.diagram/hyperlink/invisible/) { get; } | Görünmez öğe, bir şekil veya sayfa için kısayol menüsünde köprünün görünüp görünmeyeceğini gösterir. |
 | [Name](../../aspose.diagram/hyperlink/name/) { get; set; } | Öğenin adı. |
 | [NameU](../../aspose.diagram/hyperlink/nameu/) { get; set; } | Öğenin evrensel adı. |
-| [NewWindow](../../aspose.diagram/hyperlink/newwindow/) { get; } | Microsoft Visio'nun bir Web sayfasını veya başka bir Visio belgesini açmak için bir köprüyü takip ettiğinde pencereyi yeni bir konumda açıp açmayacağını belirtir. |
-| [SortKey](../../aspose.diagram/hyperlink/sortkey/) { get; } | Görünmez öğe, bir şekil veya sayfa için kısayol menüsünde köprü görünüp görünmediğini belirtir. |
-| [SubAddress](../../aspose.diagram/hyperlink/subaddress/) { get; } | Hedef belge içinde bağlantı kurulacak bir konumu belirtir. |
+| [NewWindow](../../aspose.diagram/hyperlink/newwindow/) { get; } | Microsoft Visio'nun bir köprüyü izleyerek bir web sayfası veya başka bir Visio belgesi açtığında yeni bir konumda pencere açıp açmayacağını belirtir. |
+| [SortKey](../../aspose.diagram/hyperlink/sortkey/) { get; } | Görünmez öğe, bir şekil veya sayfa için kısayol menüsünde köprünün görünüp görünmeyeceğini gösterir. |
+| [SubAddress](../../aspose.diagram/hyperlink/subaddress/) { get; } | Hedef belge içinde bağlanacak bir konumu belirtir. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Clone](../../aspose.diagram/hyperlink/clone/)() | Bu örneğin derin kopyasını oluşturur. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

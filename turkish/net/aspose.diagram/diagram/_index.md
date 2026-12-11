@@ -1,9 +1,8 @@
 ---
-title: Diagram
-second_title: Aspose.Diagram for .NET API Referansı
-description: Visio nesneleri hiyerarşisinin kök öğesi.
+title: "Sınıf Diyagramı"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.Diagram sınıfı. Visio nesneleri hiyerarşisinin kök öğesi."
 type: docs
-weight: 1170
 url: /tr/net/aspose.diagram/diagram/
 ---
 ## Diagram class
@@ -14,96 +13,96 @@ Visio nesneleri hiyerarşisinin kök öğesi.
 public class Diagram : IDisposable
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Diagram](diagram/#constructor)() | Default_Constructor |
-| [Diagram](diagram/#constructor_1)(Stream) | Genel sınıf yapıcısı, diyagramı akıştan yükler. |
-| [Diagram](diagram/#constructor_4)(string) | Genel sınıf yapıcısı, diyagramı dosyadan yükler. |
-| [Diagram](diagram/#constructor_2)(Stream, LoadFileFormat) | Genel sınıf yapıcısı, önceden tanımlanmış biçimi kullanarak diyagramı akıştan yükler. |
-| [Diagram](diagram/#constructor_3)(Stream, LoadOptions) | Genel sınıf oluşturucu, önceden tanımlanmış yükleme dosyası seçeneklerini kullanarak diyagramı akıştan yükler. |
-| [Diagram](diagram/#constructor_5)(string, LoadFileFormat) | Genel sınıf oluşturucu, önceden tanımlanmış biçimi kullanarak diyagramı dosyadan yükler. |
-| [Diagram](diagram/#constructor_6)(string, LoadOptions) | Genel sınıf oluşturucu, önceden tanımlanmış yükleme dosyası seçeneklerini kullanarak diyagramı dosyadan yükler. |
+| [Diagram](diagram/#constructor)() | Varsayılan yapıcı. |
+| [Diagram](diagram/#constructor_1)(Stream) | Public class constructor, akıştan diyagramı yükler. |
+| [Diagram](diagram/#constructor_4)(string) | Public class constructor, dosyadan diyagramı yükler. |
+| [Diagram](diagram/#constructor_2)(Stream, LoadFileFormat) | Public class constructor, önceden tanımlı formatı kullanarak akıştan diyagramı yükler. |
+| [Diagram](diagram/#constructor_3)(Stream, LoadOptions) | Public class constructor, önceden tanımlı dosya yükleme seçeneklerini kullanarak akıştan diyagramı yükler. |
+| [Diagram](diagram/#constructor_5)(string, LoadFileFormat) | Public class constructor, önceden tanımlı formatı kullanarak dosyadan diyagramı yükler. |
+| [Diagram](diagram/#constructor_6)(string, LoadOptions) | Public class constructor, önceden tanımlı dosya yükleme seçeneklerini kullanarak dosyadan diyagramı yükler. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [ActivePage](../../aspose.diagram/diagram/activepage/) { get; } | Etkin sayfayı belirtir |
+| [ActivePage](../../aspose.diagram/diagram/activepage/) { get; } | Etkin sayfayı belirtir. |
 | [Buildnum](../../aspose.diagram/diagram/buildnum/) { get; set; } | Belgeyi oluşturmak için kullanılan Visio örneğinin yapı numarası. |
-| [Colors](../../aspose.diagram/diagram/colors/) { get; } | Belgenin renk tablosunu içerir. Her belge, belgedeki şekiller, metin ve katmanlar gibi nesnelerine uygulanabilen 24 standart rengi listeleyen tek bir renk tablosu içerir. |
+| [Colors](../../aspose.diagram/diagram/colors/) { get; } | Belgenin renk tablosunu içerir. Her belge, şekiller, metin ve katmanlar gibi nesnelere uygulanabilen 24 standart rengi listeleyen tek bir renk tablosuna sahiptir. |
 | [DataConnections](../../aspose.diagram/diagram/dataconnections/) { get; } | Belge için DataConnection öğelerini içerir. |
-| [DataRecordSets](../../aspose.diagram/diagram/datarecordsets/) { get; } | Bir Belge nesnesiyle ilişkili DataRecordset nesnelerinin koleksiyonu. |
-| [DocLangID](../../aspose.diagram/diagram/doclangid/) { get; set; } | Kullanıcının Microsoft Office 2010 Dil Tercihlerinde belirttiği kullanıcı arabirimi dilinin benzersiz kimliği. |
-| [DocumentProps](../../aspose.diagram/diagram/documentprops/) { get; } | Belgenin başlığı, yazarı vb. gibi belge özellik öğelerini içerir. |
+| [DataRecordSets](../../aspose.diagram/diagram/datarecordsets/) { get; } | Bir Document nesnesiyle ilişkili DataRecordset nesnelerinin koleksiyonu. |
+| [DocLangID](../../aspose.diagram/diagram/doclangid/) { get; set; } | Kullanıcının Microsoft Office 2010 Dil Tercihleri'nde belirttiği kullanıcı arabirimi dilinin benzersiz kimliği. |
+| [DocumentProps](../../aspose.diagram/diagram/documentprops/) { get; } | Belgenin başlığı, yazarı vb. gibi belge özelliği öğelerini içerir. |
 | [DocumentSettings](../../aspose.diagram/diagram/documentsettings/) { get; } | Belge ayarlarını belirten öğeleri içerir. |
 | [DocumentSheet](../../aspose.diagram/diagram/documentsheet/) { get; } | Bir belgenin ShapeSheet yapısını belirtir. |
-| [EmailRoutingData](../../aspose.diagram/diagram/emailroutingdata/) { get; set; } | Belge için bir MIME (Çok Amaçlı İnternet Posta Uzantıları) kodlu MAPI e-posta yönlendirme fişi içerir. |
+| [EmailRoutingData](../../aspose.diagram/diagram/emailroutingdata/) { get; set; } | Belge için MIME (Multipurpose Internet Mail Extensions) kodlu MAPI e-posta yönlendirme fişi içerir. |
 | [EventItems](../../aspose.diagram/diagram/eventitems/) { get; } | Bir nesnenin yanıt vermesi gereken her olay için bir EventItem öğesi içerir. |
-| [FontDirs](../../aspose.diagram/diagram/fontdirs/) { set; } | Yazı Tipleri klasör yolunu gösterir |
-| [Fonts](../../aspose.diagram/diagram/fonts/) { get; } | Yazı Tipi öğelerinin bir koleksiyonunu içerir |
-| [HeaderFooter](../../aspose.diagram/diagram/headerfooter/) { get; } | Bir belgenin üstbilgisi ve altbilgisi için öğeler içerir. |
-| [InterruptMonitor](../../aspose.diagram/diagram/interruptmonitor/) { get; set; } | Kesme monitörünü alır ve ayarlar. |
-| [Key](../../aspose.diagram/diagram/key/) { get; set; } | Belgenin Visio dışında değiştirilip değiştirilmediğini gösterir. Varsa, Visio dosyanın içeriğini tam olarak test eder. Visio. dışında oluşturduğunuz dosyaları atlayın |
-| [Masters](../../aspose.diagram/diagram/masters/) { get; } | Koleksiyon Ana nesneleri. |
-| [Metric](../../aspose.diagram/diagram/metric/) { get; set; } | Çizimde metrik birimlerin kullanılıp kullanılmayacağı. Metrik birimleri kullanmak için bu özelliği True (1) olarak ayarlayın; İngiliz birimlerini kullanmak için Yanlış (0) olarak ayarlayın. |
-| [Pages](../../aspose.diagram/diagram/pages/) { get; } | Koleksiyon Sayfası nesneleri. |
-| [RibbonX](../../aspose.diagram/diagram/ribbonx/) { get; set; } | Şerit kullanıcı arabirimini özelleştirmek için belgeye iletilen Şerit XML dizesi. |
+| [FontDirs](../../aspose.diagram/diagram/fontdirs/) { set; } | Yazı tipleri klasör yolunu gösterir. |
+| [Fonts](../../aspose.diagram/diagram/fonts/) { get; } | Font öğelerinin bir koleksiyonunu içerir. |
+| [HeaderFooter](../../aspose.diagram/diagram/headerfooter/) { get; } | Bir belgenin başlık ve altbilgi öğelerini içerir. |
+| [InterruptMonitor](../../aspose.diagram/diagram/interruptmonitor/) { get; set; } | Kesinti izleyicisini alır ve ayarlar. |
+| [Key](../../aspose.diagram/diagram/key/) { get; set; } | Belgenin Visio dışındaki bir yerde değiştirilip değiştirilmediğini gösterir. Mevcut ise, Visio dosyanın içeriğini tamamen test eder. Visio dışındaki bir yerde oluşturduğunuz dosyalar için atlayın. |
+| [Masters](../../aspose.diagram/diagram/masters/) { get; } | Master nesnelerinin koleksiyonu. |
+| [Metric](../../aspose.diagram/diagram/metric/) { get; set; } | Çizimde metrik birimleri kullanıp kullanmayacağını belirtir. Bu özelliği True (1) olarak ayarlarsanız metrik birimler kullanılır; False (0) olarak ayarlarsanız İngiliz birimleri kullanılır. |
+| [Pages](../../aspose.diagram/diagram/pages/) { get; } | Page nesnelerinin koleksiyonu. |
+| [RibbonX](../../aspose.diagram/diagram/ribbonx/) { get; set; } | Şeridi kullanıcı arabirimini özelleştirmek için belgeye geçirilen Ribbon XML dizesi. |
 | [SolutionXMLs](../../aspose.diagram/diagram/solutionxmls/) { get; } | XML değeri. |
-| [Start](../../aspose.diagram/diagram/start/) { get; set; } | Belgenin Visio dışında değiştirilip değiştirilmediğini gösterir. Varsa, Visio dosyanın içeriğini tam olarak test eder. Visio. dışında oluşturduğunuz dosyaları atlayın |
-| [StyleSheets](../../aspose.diagram/diagram/stylesheets/) { get; } | Koleksiyon StyleSheet nesneleri. |
-| [UserCustomUI](../../aspose.diagram/diagram/usercustomui/) { get; set; } | Hızlı Erişim araç çubuğunu veya şeridi özelleştirmek için belgeye iletilen Şerit XML dizesi. |
-| [Validation](../../aspose.diagram/diagram/validation/) { get; } | Belge için şema doğrulaması hakkında bilgi saklar. |
-| [VbaProject](../../aspose.diagram/diagram/vbaproject/) { get; } | VbaProject'i alır[`VbaProject`](./vbaproject/) . |
-| [VbProjectData](../../aspose.diagram/diagram/vbprojectdata/) { get; set; } | Microsoft Visual Basic for Applications proje verilerini MIME (Çok Amaçlı İnternet Posta Uzantıları) kodlu biçimde içerir. |
+| [Start](../../aspose.diagram/diagram/start/) { get; set; } | Belgenin Visio dışındaki bir yerde değiştirilip değiştirilmediğini gösterir. Mevcut ise, Visio dosyanın içeriğini tamamen test eder. Visio dışındaki bir yerde oluşturduğunuz dosyalar için atlayın. |
+| [StyleSheets](../../aspose.diagram/diagram/stylesheets/) { get; } | Stil Sayfası nesnelerinin koleksiyonu. |
+| [UserCustomUI](../../aspose.diagram/diagram/usercustomui/) { get; set; } | Belgeye, Hızlı Erişim araç çubuğunu veya şeridi özelleştirmek için geçirilen Ribbon XML dizesi. |
+| [Validation](../../aspose.diagram/diagram/validation/) { get; } | Belge için diyagram doğrulama bilgilerini depolar. |
+| [VbaProject](../../aspose.diagram/diagram/vbaproject/) { get; } | VbaProject'i alır[`VbaProject`](./vbaproject/). |
+| [VbProjectData](../../aspose.diagram/diagram/vbprojectdata/) { get; set; } | Microsoft Visual Basic for Applications proje verilerini MIME (Multipurpose Internet Mail Extensions) kodlu formatta içerir. |
 | [Version](../../aspose.diagram/diagram/version/) { get; set; } | Visio örneğinin sürüm numarası. Microsoft Visio 2010 = 14. |
 | [Windows](../../aspose.diagram/diagram/windows/) { get; } | Bir belge için Pencere öğelerini içerir. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [AddMaster](../../aspose.diagram/diagram/addmaster/#addmaster)(Diagram, string) | Master'ın Adına veya NameU. 'ye göre kaynak diyagramdan diyagrama master ekler |
-| [AddMaster](../../aspose.diagram/diagram/addmaster/#addmaster_1)(Stream, int) | Ana kimliğine göre şablon akışından diyagrama ana öğe ekler. |
-| [AddMaster](../../aspose.diagram/diagram/addmaster/#addmaster_2)(Stream, string) | Master'ın Adına veya NameU. 'ye göre şablon akışından diyagrama master ekler |
-| [AddMaster](../../aspose.diagram/diagram/addmaster/#addmaster_3)(string, int) | Ana kimliğine göre şablon dosyasından diyagrama ana bilgisayar ekler. |
-| [AddMaster](../../aspose.diagram/diagram/addmaster/#addmaster_4)(string, string) | Master'ın Adı veya NameU. ile şablon dosyasından diyagrama master ekler |
-| [AddShape](../../aspose.diagram/diagram/addshape/#addshape)(Shape, string, int) | Kalıp tarafından oluşturulan şekli belirli sayfaya ekler. |
-| [AddShape](../../aspose.diagram/diagram/addshape/#addshape_2)(double, double, string, int) | Tanımlı PinX ve PinY. ile sayfada master tarafından oluşturulan şekli ekler. |
-| [AddShape](../../aspose.diagram/diagram/addshape/#addshape_1)(double, double, double, double, string, int) | Tanımlı PinX,PinY,Genişlik ve Yükseklik ile sayfada master tarafından oluşturulan şekli ekler. |
-| [Combine](../../aspose.diagram/diagram/combine/)(Diagram) | Başka bir Diyagram nesnesini birleştirir. |
-| [CopyTheme](../../aspose.diagram/diagram/copytheme/)(Diagram) | Temayı bir kaynak Diyagramdan kopyalar. |
-| [Dispose](../../aspose.diagram/diagram/dispose/)() | Yönetilmeyen kaynakları serbest bırakma, serbest bırakma veya sıfırlama ile ilişkili uygulama tanımlı görevleri gerçekleştirir. |
-| [GetDefaultFontDir](../../aspose.diagram/diagram/getdefaultfontdir/)() | Varsayılan Yazı Tipleri klasör yolunu alın |
-| [GetUnusedStyles](../../aspose.diagram/diagram/getunusedstyles/)() | Kullanılmayan Stilleri Alın |
-| [HasHiddenInfo](../../aspose.diagram/diagram/hashiddeninfo/)() | Bu diyagramda gizli bilgi olup olmadığını gösterir. |
+| [AddMaster](../../aspose.diagram/diagram/addmaster/#addmaster)(Diagram, string) | Kaynak diyagramdan, master'ın Adı veya NameU'su ile diyagrama ekler. |
+| [AddMaster](../../aspose.diagram/diagram/addmaster/#addmaster_1)(Stream, int) | Şablon akışından, master'ın kimliğiyle diyagrama ekler. |
+| [AddMaster](../../aspose.diagram/diagram/addmaster/#addmaster_2)(Stream, string) | Şablon akışından, master'ın Adı veya NameU'su ile diyagrama ekler. |
+| [AddMaster](../../aspose.diagram/diagram/addmaster/#addmaster_3)(string, int) | Şablon dosyasından, master'ın kimliğiyle diyagrama ekler. |
+| [AddMaster](../../aspose.diagram/diagram/addmaster/#addmaster_4)(string, string) | Şablon dosyasından, master'ın Adı veya NameU'su ile diyagrama ekler. |
+| [AddShape](../../aspose.diagram/diagram/addshape/#addshape)(Shape, string, int) | Ana şablon tarafından oluşturulan şekli belirli bir sayfaya ekler. |
+| [AddShape](../../aspose.diagram/diagram/addshape/#addshape_2)(double, double, string, int) | Ana şablon tarafından oluşturulan şekli, tanımlı PinX ve PinY ile sayfaya ekler. |
+| [AddShape](../../aspose.diagram/diagram/addshape/#addshape_1)(double, double, double, double, string, int) | Ana şablon tarafından oluşturulan şekli, tanımlı PinX, PinY, Genişlik ve Yükseklik ile sayfaya ekler. |
+| [Combine](../../aspose.diagram/diagram/combine/)(Diagram) | Başka bir Diagram nesnesiyle birleştirir. |
+| [CopyTheme](../../aspose.diagram/diagram/copytheme/)(Diagram) | Kaynak Diagram'dan Tema kopyalar. |
+| [Dispose](../../aspose.diagram/diagram/dispose/)() | Uygulama tanımlı, yönetilmeyen kaynakların serbest bırakılması, salınması veya sıfırlanmasıyla ilgili görevleri yürütür. |
+| [GetDefaultFontDir](../../aspose.diagram/diagram/getdefaultfontdir/)() | Varsayılan Yazı Tipleri klasör yolunu al |
+| [GetUnusedStyles](../../aspose.diagram/diagram/getunusedstyles/)() | Kullanılmayan Stilleri al |
+| [HasHiddenInfo](../../aspose.diagram/diagram/hashiddeninfo/)() | Bu diyagramın gizli bilgi içerip içermediğini gösterir. |
 | [Layout](../../aspose.diagram/diagram/layout/)(LayoutOptions) | Diyagramın tüm sayfaları için şekilleri düzenler ve/veya bağlayıcıları yeniden yönlendirir. |
-| [Print](../../aspose.diagram/diagram/print/#print)() | Belgenin tamamını varsayılan yazıcıya yazdırır. |
-| [Print](../../aspose.diagram/diagram/print/#print_2)(PrinterSettings) | Standart (Kullanıcı Arayüzü yok) yazdırma denetleyicisini kullanarak belgeyi belirtilen yazıcı ayarlarına göre yazdırır. |
-| [Print](../../aspose.diagram/diagram/print/#print_1)(PrintSaveOptions) | Belgenin tamamını varsayılan yazıcıya yazdırır. |
-| [Print](../../aspose.diagram/diagram/print/#print_6)(string) | Standart (Kullanıcı Arayüzü yok) yazdırma denetleyicisini kullanarak tüm belgeyi belirtilen yazıcıda yazdırın. |
-| [Print](../../aspose.diagram/diagram/print/#print_3)(PrinterSettings, PrintSaveOptions) | Standart (Kullanıcı Arayüzü yok) yazdırma denetleyicisini kullanarak belgeyi belirtilen yazıcı ayarlarına göre yazdırır. |
-| [Print](../../aspose.diagram/diagram/print/#print_4)(PrinterSettings, string) | Standart (Kullanıcı Arayüzü yok) yazdırma denetleyicisini ve bir belge adını kullanarak belgeyi belirtilen yazıcı ayarlarına göre yazdırır. |
-| [Print](../../aspose.diagram/diagram/print/#print_7)(string, PrintSaveOptions) | Standart (Kullanıcı Arayüzü yok) yazdırma denetleyicisini kullanarak tüm belgeyi belirtilen yazıcıda yazdırın. |
-| [Print](../../aspose.diagram/diagram/print/#print_8)(string, string) | Standart (Kullanıcı Arayüzü olmayan) yazdırma denetleyicisini ve bir belge adını kullanarak belgeyi yazdırır. |
-| [Print](../../aspose.diagram/diagram/print/#print_5)(PrinterSettings, string, PrintSaveOptions) | Standart (Kullanıcı Arayüzü yok) yazdırma denetleyicisini ve bir belge adını kullanarak belgeyi belirtilen yazıcı ayarlarına göre yazdırır. |
-| [Print](../../aspose.diagram/diagram/print/#print_9)(string, string, PrintSaveOptions) | Standart (Kullanıcı Arayüzü olmayan) yazdırma denetleyicisini ve bir belge adını kullanarak belgeyi yazdırır. |
-| [Refresh](../../aspose.diagram/diagram/refresh/)() | Diagram. içindeki tüm DataRecordSet için Yenileme yöntemini çağırır |
-| [RemoveHiddenInformation](../../aspose.diagram/diagram/removehiddeninformation/)(int) | Kullanılmayan bilgileri kaldırın |
-| [RemoveMacro](../../aspose.diagram/diagram/removemacro/)() | VBA/makroyu bu şemadan kaldırır. |
+| [Print](../../aspose.diagram/diagram/print/#print)() | Tüm belgeyi varsayılan yazıcıya yazdırır. |
+| [Print](../../aspose.diagram/diagram/print/#print_2)(PrinterSettings) |  |
+| [Print](../../aspose.diagram/diagram/print/#print_1)(PrintSaveOptions) | Tüm belgeyi varsayılan yazıcıya yazdırır. |
+| [Print](../../aspose.diagram/diagram/print/#print_6)(string) | Belgeyi belirtilen yazıcıya, standart (kullanıcı arayüzü olmadan) yazdırma denetleyicisini kullanarak yazdırır. |
+| [Print](../../aspose.diagram/diagram/print/#print_3)(PrinterSettings, PrintSaveOptions) |  |
+| [Print](../../aspose.diagram/diagram/print/#print_4)(PrinterSettings, string) | Belgeyi belirtilen yazıcı ayarlarına göre, standart (kullanıcı arayüzü olmadan) yazdırma denetleyicisini ve bir belge adını kullanarak yazdırır. |
+| [Print](../../aspose.diagram/diagram/print/#print_7)(string, PrintSaveOptions) | Belgeyi belirtilen yazıcıya, standart (kullanıcı arayüzü olmadan) yazdırma denetleyicisini kullanarak yazdırır. |
+| [Print](../../aspose.diagram/diagram/print/#print_8)(string, string) | Belgeyi, standart (kullanıcı arayüzü olmadan) yazdırma denetleyicisini ve bir belge adını kullanarak yazdırır. |
+| [Print](../../aspose.diagram/diagram/print/#print_5)(PrinterSettings, string, PrintSaveOptions) | Belgeyi belirtilen yazıcı ayarlarına göre, standart (kullanıcı arayüzü olmadan) yazdırma denetleyicisini ve bir belge adını kullanarak yazdırır. |
+| [Print](../../aspose.diagram/diagram/print/#print_9)(string, string, PrintSaveOptions) | Belgeyi, standart (kullanıcı arayüzü olmadan) yazdırma denetleyicisini ve bir belge adını kullanarak yazdırır. |
+| [Refresh](../../aspose.diagram/diagram/refresh/)() | Diagram'daki tüm DataRecordSet için Refresh yöntemini çağırır. |
+| [RemoveHiddenInformation](../../aspose.diagram/diagram/removehiddeninformation/)(int) | Kullanılmayan bilgileri kaldır |
+| [RemoveMacro](../../aspose.diagram/diagram/removemacro/)() | Bu diyagramdan VBA/makroyu kaldırır. |
 | [Save](../../aspose.diagram/diagram/save/#save)(Stream, SaveFileFormat) | Diyagram verilerini akışa kaydeder. |
 | [Save](../../aspose.diagram/diagram/save/#save_1)(Stream, SaveOptions) | Belirtilen kaydetme seçeneklerini kullanarak diyagramı bir akışa kaydeder. |
 | [Save](../../aspose.diagram/diagram/save/#save_2)(string, SaveFileFormat) | Diyagram verilerini dosyaya kaydeder. |
 | [Save](../../aspose.diagram/diagram/save/#save_3)(string, SaveOptions) | Belirtilen kaydetme seçeneklerini kullanarak belgeyi bir dosyaya kaydeder. |
-| static [Export](../../aspose.diagram/diagram/export/#export)(Stream, Stream) | Diyagramı vsd akışından vdw akışı formatına aktarır. Henüz uygulanmadı. |
-| static [Export](../../aspose.diagram/diagram/export/#export_1)(Stream, string) | Diyagramı vsd akışından *.vdw dosya biçimine aktarır. Henüz uygulanmadı. |
-| static [Export](../../aspose.diagram/diagram/export/#export_2)(string, Stream) | Diyagramı vsd dosyasından vdw akış biçimine aktarır. Henüz uygulanmadı. |
-| static [Export](../../aspose.diagram/diagram/export/#export_3)(string, string) | Diyagramı vsd'den vdw formatına aktarır. Henüz uygulanmadı. |
+| static [Export](../../aspose.diagram/diagram/export/#export)(Stream, Stream) | Diyagramı vsd akışından vdw akış formatına dışa aktarır. Henüz uygulanmadı. |
+| static [Export](../../aspose.diagram/diagram/export/#export_1)(Stream, string) | Diyagramı vsd akışından *.vdw dosya formatına dışa aktarır. Henüz uygulanmadı. |
+| static [Export](../../aspose.diagram/diagram/export/#export_2)(string, Stream) | Diyagramı vsd dosyasından vdw akış formatına dışa aktarır. Henüz uygulanmadı. |
+| static [Export](../../aspose.diagram/diagram/export/#export_3)(string, string) | Diyagramı vsd'den vdw formatına dışa aktarır. Henüz uygulanmadı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

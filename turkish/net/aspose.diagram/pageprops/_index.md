@@ -1,48 +1,47 @@
 ---
-title: PageProps
-second_title: Aspose.Diagram for .NET API Referansı
-description: Sayfa genişliği yüksekliği ve ölçeği gibi sayfa niteliklerini kontrol eden hücreleri içerir.
+title: "Sınıf PageProps"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.PageProps sınıfı. Sayfa genişliği, yüksekliği ve ölçeği gibi sayfa özelliklerini kontrol eden hücreleri içerir."
 type: docs
-weight: 2560
 url: /tr/net/aspose.diagram/pageprops/
 ---
 ## PageProps class
 
-Sayfa genişliği, yüksekliği ve ölçeği gibi sayfa niteliklerini kontrol eden hücreleri içerir.
+Sayfa genişliği, yüksekliği ve ölçeği gibi sayfa özelliklerini kontrol eden hücreleri içerir.
 
 ```csharp
-public class PageProps
+public class PageProps : ICloneable
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Del](../../aspose.diagram/pageprops/del/) { get; set; } | Öğenin yerel olarak silinip silinmediğini gösteren bir işaret. 1 değeri, öğenin yerel olarak silindiğini gösterir. |
-| [DrawingResizeType](../../aspose.diagram/pageprops/drawingresizetype/) { get; } | Çizim sayfasının şemaya sığması için otomatik olarak yeniden boyutlandırılıp boyutlandırılmayacağını belirler. |
-| [DrawingScale](../../aspose.diagram/pageprops/drawingscale/) { get; } | Geçerli çizim ölçeğindeki çizim biriminin değerini temsil eder. Sayfa için çizim ölçeği, PageScale öğesinde bulunan sayfa biriminin çizim birimine oranıdır. Bu öğenin birimleri, sayfa için varsayılan uzunluk (DL) birimlerini belirler. |
-| [DrawingScaleType](../../aspose.diagram/pageprops/drawingscaletype/) { get; } | Sayfa için kullanılacak çizim ölçeğinin türünü belirtir. |
+| [Del](../../aspose.diagram/pageprops/del/) { get; set; } | Öğenin yerel olarak silinip silinmediğini gösteren bir bayrak. 1 değeri, öğenin yerel olarak silindiğini gösterir. |
+| [DrawingResizeType](../../aspose.diagram/pageprops/drawingresizetype/) { get; } | Çizim sayfasının diyagrama sığacak şekilde otomatik olarak yeniden boyutlandırılıp boyutlandırılmayacağını belirler. |
+| [DrawingScale](../../aspose.diagram/pageprops/drawingscale/) { get; } | Mevcut çizim ölçeğinde çizim biriminin değerini temsil eder. Sayfa için çizim ölçeği, PageScale öğesinde bulunan sayfa biriminin çizim birimine oranıdır. Bu öğenin birimleri, sayfa için varsayılan uzunluk (DL) birimlerini belirler. |
+| [DrawingScaleType](../../aspose.diagram/pageprops/drawingscaletype/) { get; } | Bir sayfa için kullanılacak çizim ölçeği türünü belirtir. |
 | [DrawingSizeType](../../aspose.diagram/pageprops/drawingsizetype/) { get; } | Bir sayfanın çizim boyutunu belirtir. |
-| [InhibitSnap](../../aspose.diagram/pageprops/inhibitsnap/) { get; } | Ön plan sayfasındaki şekillerin sayfadaki diğer nesnelere ve arka plan sayfasındaki şekillere yapışıp yapışmayacağını belirtir. |
-| [PageHeight](../../aspose.diagram/pageprops/pageheight/) { get; } | Çizim birimlerinde sayfanın yüksekliğini belirtir. |
-| [PageScale](../../aspose.diagram/pageprops/pagescale/) { get; } | Geçerli çizim ölçeğindeki varsayılan sayfa biriminin değerini belirtir. Sayfa için çizim ölçeği, PageScale öğesindeki sayfa biriminin DrawingScale öğesinde gösterilen çizim birimine oranıdır. |
+| [InhibitSnap](../../aspose.diagram/pageprops/inhibitsnap/) { get; } | Ön plan sayfasındaki şekillerin sayfadaki diğer nesnelere ve arka plan sayfasındaki şekillere tutunup tutunmayacağını belirtir. |
+| [PageHeight](../../aspose.diagram/pageprops/pageheight/) { get; } | Sayfanın yüksekliğini çizim birimlerinde belirtir. |
+| [PageScale](../../aspose.diagram/pageprops/pagescale/) { get; } | Geçerli çizim ölçeğinde varsayılan sayfa biriminin değerini belirtir. Sayfa için çizim ölçeği, PageScale öğesindeki sayfa birimi ile DrawingScale öğesinde gösterilen çizim biriminin oranıdır. |
 | [PageWidth](../../aspose.diagram/pageprops/pagewidth/) { get; } | Sayfanın genişliğini çizim birimlerinde belirtir. |
 | [ShdwObliqueAngle](../../aspose.diagram/pageprops/shdwobliqueangle/) { get; } | Varsayılan sayfa gölge türü uygulandığında eğik yön açısını belirten bir sayı içerir. |
-| [ShdwOffsetX](../../aspose.diagram/pageprops/shdwoffsetx/) { get; } | Bir şeklin alt gölgesinin şekilden yatay olarak kaydırıldığı mesafeyi sayfa birimleri cinsinden belirtir. |
-| [ShdwOffsetY](../../aspose.diagram/pageprops/shdwoffsety/) { get; } | Bir şeklin alt gölgesinin şekilden dikey olarak kaydırıldığı mesafeyi sayfa birimleri cinsinden belirtir. |
-| [ShdwScaleFactor](../../aspose.diagram/pageprops/shdwscalefactor/) { get; } | Bir şeklin gölgesini büyütme veya küçültme yüzdesini belirtir. |
-| [ShdwType](../../aspose.diagram/pageprops/shdwtype/) { get; } | Bir sayfa için varsayılan gölge türünü belirtir. |
-| [UIVisibility](../../aspose.diagram/pageprops/uivisibility/) { get; } | Kullanıcı arabiriminde (UI) sayfa adının gösterilip gösterilmediğini belirler. Bir değeri, sayfanın görünür olmadığını belirtir; sıfır değeri, sayfanın visible olduğunu belirtir |
+| [ShdwOffsetX](../../aspose.diagram/pageprops/shdwoffsetx/) { get; } | Bir şeklin düşen gölgesinin şekilden yatay olarak kaydırıldığı mesafeyi sayfa birimlerinde belirtir. |
+| [ShdwOffsetY](../../aspose.diagram/pageprops/shdwoffsety/) { get; } | Bir şeklin düşen gölgesinin şekilden dikey olarak kaydırıldığı mesafeyi sayfa birimlerinde belirtir. |
+| [ShdwScaleFactor](../../aspose.diagram/pageprops/shdwscalefactor/) { get; } | Bir şeklin gölgesini büyütmek veya küçültmek için yüzdeyi belirtir. |
+| [ShdwType](../../aspose.diagram/pageprops/shdwtype/) { get; } | Bir sayfa için varsayılan gölge tipini gösterir. |
+| [UIVisibility](../../aspose.diagram/pageprops/uivisibility/) { get; } | Sayfa adının kullanıcı arayüzünde (UI) gösterilip gösterilmeyeceğini belirler. Bir değeri bir, sayfanın görünür olmadığını; sıfır değeri ise sayfanın görünür olduğunu belirtir. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Clone](../../aspose.diagram/pageprops/clone/)() | Bu örneğin derin kopyasını oluşturur. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,46 +1,51 @@
 ---
-title: Layout
-second_title: Aspose.Diagram for .NET API Referansı
-description: Şekil yerleşimini ve bağlayıcı yönlendirme ayarlarını kontrol eden öğeler içerir.
+title: "Sınıf Düzeni"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.Layout sınıfı. Şekil yerleştirmesini ve bağlayıcı yönlendirme ayarlarını kontrol eden öğeleri içerir"
 type: docs
-weight: 2050
 url: /tr/net/aspose.diagram/layout/
 ---
 ## Layout class
 
-Şekil yerleşimini ve bağlayıcı yönlendirme ayarlarını kontrol eden öğeler içerir.
+Şekil yerleşimini ve bağlayıcı yönlendirme ayarlarını kontrol eden öğeleri içerir.
 
 ```csharp
 public class Layout
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [ConFixedCode](../../aspose.diagram/layout/confixedcode/) { get; } | Bir bağlayıcının ne zaman yeniden yönlendirileceğini belirler. |
-| [ConLineJumpCode](../../aspose.diagram/layout/conlinejumpcode/) { get; } | İki bağlayıcı kesiştiğinde bir bağlayıcının atlayıp atlamayacağını belirler, |
-| [ConLineJumpDirX](../../aspose.diagram/layout/conlinejumpdirx/) { get; } | Dinamik bağlayıcının yatay bir parçasında meydana gelen satır atlamaları için satır atlama yönünü belirler. |
-| [ConLineJumpDirY](../../aspose.diagram/layout/conlinejumpdiry/) { get; } | Dinamik bağlayıcının dikey bir parçasında meydana gelen satır atlamaları için satır atlama yönünü belirler. |
-| [ConLineJumpStyle](../../aspose.diagram/layout/conlinejumpstyle/) { get; } | Dinamik bağlayıcıdaki satır atlamaları için satır atlama stilini belirler. |
+| [ConLineJumpCode](../../aspose.diagram/layout/conlinejumpcode/) { get; } | İki bağlayıcı kesiştiğinde bir bağlayıcının atlayıp atlamadığını belirler, |
+| [ConLineJumpDirX](../../aspose.diagram/layout/conlinejumpdirx/) { get; } | Dinamik bir bağlayıcının yatay bir segmentinde gerçekleşen çizgi atlamalarının yönünü belirler. |
+| [ConLineJumpDirY](../../aspose.diagram/layout/conlinejumpdiry/) { get; } | Dinamik bağlayıcının dikey segmentinde gerçekleşen satır atlamalarının yönünü belirler. |
+| [ConLineJumpStyle](../../aspose.diagram/layout/conlinejumpstyle/) { get; } | Dinamik bağlayıcı üzerindeki satır atlamalarının stilini belirler. |
 | [ConLineRouteExt](../../aspose.diagram/layout/conlinerouteext/) { get; } | Bir bağlayıcının görünümünü belirler. |
-| [Del](../../aspose.diagram/layout/del/) { get; set; } | Öğenin yerel olarak silinip silinmediğini gösteren bir işaret. 1 değeri, öğenin yerel olarak silindiğini gösterir. |
-| [DisplayLevel](../../aspose.diagram/layout/displaylevel/) { get; } | Şekil için görüntüleme düzeyi bandını (Z sırası gruplamasının göreli aralığı) belirler. |
-| [Relationships](../../aspose.diagram/layout/relationships/) { get; } | Kaplar, listeler, bilgiler ve şekiller arasındaki ilişkileri saklar. |
+| [Del](../../aspose.diagram/layout/del/) { get; set; } | Öğenin yerel olarak silinip silinmediğini gösteren bir bayrak. 1 değeri, öğenin yerel olarak silindiğini gösterir. |
+| [DisplayLevel](../../aspose.diagram/layout/displaylevel/) { get; } | Şekil için görüntüleme seviyesi bandını (Z-sırası gruplamasının göreceli aralığını) belirler. |
+| [Relationships](../../aspose.diagram/layout/relationships/) { get; } | Kapsayıcılar, listeler, açıklamalar ve şekiller arasındaki ilişkileri depolar. |
 | [ShapeFixedCode](../../aspose.diagram/layout/shapefixedcode/) { get; } | Yerleştirilebilir bir şekil için yerleştirme davranışını belirtir. |
-| [ShapePermeablePlace](../../aspose.diagram/layout/shapepermeableplace/) { get; } | Bir kullanıcı Şekilleri Yerleştir'i (Şekiller menüsü) seçtiğinde, yerleştirilebilir şekillerin bir şeklin üstüne yerleştirilip yerleştirilemeyeceğini belirtir. |
-| [ShapePermeableX](../../aspose.diagram/layout/shapepermeablex/) { get; } | Bir bağlayıcının bir şekilden yatay olarak yönlendirilip yönlendirilemeyeceğini belirtir. |
-| [ShapePermeableY](../../aspose.diagram/layout/shapepermeabley/) { get; } | Bir bağlayıcının bir şekilden dikey olarak yönlendirilip yönlendirilemeyeceğini belirtir. |
-| [ShapePlaceFlip](../../aspose.diagram/layout/shapeplaceflip/) { get; } | Bir kullanıcı Şekilleri Yerleştir'i (Şekiller menüsü) seçtiğinde, yerleştirilebilir bir şeklin sayfada nasıl döndürüleceğini ve/veya döndürüleceğini belirtir. |
-| [ShapePlaceStyle](../../aspose.diagram/layout/shapeplacestyle/) { get; set; } | Çocuklar için yerleştirme stilini belirler. |
-| [ShapePlowCode](../../aspose.diagram/layout/shapeplowcode/) { get; } | Çizim sayfasındaki şeklin yanına başka bir yerleştirilebilir şekli sürüklediğinizde yerleştirilebilir bir şeklin uzaklaşıp uzaklaşmayacağını belirtir. |
+| [ShapePermeablePlace](../../aspose.diagram/layout/shapepermeableplace/) { get; } | Kullanıcı Şekilleri Düzenle (Şekiller menüsü) seçeneğini seçtiğinde yerleştirilebilir şekillerin bir şeklin üzerine konulup konulamayacağını belirtir. |
+| [ShapePermeableX](../../aspose.diagram/layout/shapepermeablex/) { get; } | Bir bağlayıcının bir şekil üzerinden yatay olarak yönlendirilip yönlendirilemeyeceğini belirtir. |
+| [ShapePermeableY](../../aspose.diagram/layout/shapepermeabley/) { get; } | Bir bağlayıcının bir şekil üzerinden dikey olarak yönlendirilip yönlendirilemeyeceğini belirtir. |
+| [ShapePlaceFlip](../../aspose.diagram/layout/shapeplaceflip/) { get; } | Kullanıcı Lay Out Shapes (Shapes menüsü) seçtiğinde, yerleştirilebilir bir şeklin sayfada nasıl döndüğünü ve/veya çevrildiğini belirtir. |
+| [ShapePlaceStyle](../../aspose.diagram/layout/shapeplacestyle/) { get; set; } | Alt öğeler için yerleştirme stilini belirler. |
+| [ShapePlowCode](../../aspose.diagram/layout/shapeplowcode/) { get; } | Çizim sayfasında bir yerleştirilebilir şeklin yanına başka bir yerleştirilebilir şekil sürüklendiğinde, şeklin uzaklaşıp uzaklaşmayacağını belirtir. |
 | [ShapeRouteStyle](../../aspose.diagram/layout/shaperoutestyle/) { get; } | Çizim sayfasındaki bir bağlayıcı için yönlendirme stilini ve yönünü belirtir. |
-| [ShapeSplit](../../aspose.diagram/layout/shapesplit/) { get; } | Bu şeklin bölünebilir olan şekilleri bölüp bölemeyeceğini belirler. |
-| [ShapeSplittable](../../aspose.diagram/layout/shapesplittable/) { get; } | Bu 1 boyutlu şeklin bölünüp bölünemeyeceğini belirler. |
+| [ShapeSplit](../../aspose.diagram/layout/shapesplit/) { get; } | Bu şeklin bölünebilir şekilleri ayırıp ayıramayacağını belirler. |
+| [ShapeSplittable](../../aspose.diagram/layout/shapesplittable/) { get; } | Bu 1-D şeklin bölünüp bölünemeyeceğini belirler. |
 
-### Ayrıca bakınız
+## Yöntemler
 
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+| Ad | Açıklama |
+| --- | --- |
+| [Clone](../../aspose.diagram/layout/clone/)() | Bu örneğin derin kopyasını oluşturur. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+### Ayrıca Bakınız
+
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
+
+

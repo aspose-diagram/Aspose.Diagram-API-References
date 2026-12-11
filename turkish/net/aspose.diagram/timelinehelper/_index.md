@@ -1,56 +1,55 @@
 ---
-title: TimeLineHelper
-second_title: Aspose.Diagram for .NET API Referansı
-description: Zaman çizelgesi şeklinin özelliğini ayarlamak için TimeLineHelper.
+title: "Sınıf TimeLineHelper"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.TimeLineHelper sınıfı. Zaman çizelgesi şeklinin özelliğini ayarlamak için TimeLineHelper"
 type: docs
-weight: 4050
 url: /tr/net/aspose.diagram/timelinehelper/
 ---
 ## TimeLineHelper class
 
-Zaman çizelgesi şeklinin özelliğini ayarlamak için TimeLineHelper.
+TimeLineHelper, zaman çizelgesi şeklinin özelliğini ayarlamak için kullanılır.
 
 ```csharp
 public class TimeLineHelper
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [TimeLineHelper](timelinehelper/)(Shape) | TimeLineHelper. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [ArrowHead](../../aspose.diagram/timelinehelper/arrowhead/) { set; } | ArrowZaman çizelgesi şeklinin başı |
-| [BeginWeek](../../aspose.diagram/timelinehelper/beginweek/) { set; } | Shape zaman çizelgesi haftasının başlangıcı |
-| [DateFormatForBE](../../aspose.diagram/timelinehelper/dateformatforbe/) { set; } | Zaman çizelgesinin başlangıcı ve bitişi için DateFormat shape |
-| [DateFormatForIntm](../../aspose.diagram/timelinehelper/dateformatforintm/) { set; } | DateFormat for intm of timeline shape |
-| [DateFormatStringForBE](../../aspose.diagram/timelinehelper/dateformatstringforbe/) { set; } | DateFormat Zaman çizelgesinin başlangıcı ve bitişi için dize shape |
-| [DateFormatStringForIntm](../../aspose.diagram/timelinehelper/dateformatstringforintm/) { set; } | Shape zaman çizelgesinin Intm'si için DateFormat Dizesi |
+| [ArrowHead](../../aspose.diagram/timelinehelper/arrowhead/) { set; } | Zaman çizelgesi şeklinin ArrowHead |
+| [BeginWeek](../../aspose.diagram/timelinehelper/beginweek/) { set; } | Zaman çizelgesi şeklinin Başlangıç haftası |
+| [DateFormatForBE](../../aspose.diagram/timelinehelper/dateformatforbe/) { set; } | Zaman çizelgesi şeklinin başlangıç ve bitişi için DateFormat |
+| [DateFormatForIntm](../../aspose.diagram/timelinehelper/dateformatforintm/) { set; } | Zaman çizelgesi şeklinin ara (Intm) için DateFormat |
+| [DateFormatStringForBE](../../aspose.diagram/timelinehelper/dateformatstringforbe/) { set; } | Zaman çizelgesi şeklinin başlangıç ve bitişi için DateFormat Dizesi |
+| [DateFormatStringForIntm](../../aspose.diagram/timelinehelper/dateformatstringforintm/) { set; } | Zaman çizelgesi şeklinin ara (Intm) için DateFormat Dizesi |
 | [FiscalStart](../../aspose.diagram/timelinehelper/fiscalstart/) { set; } | Mali yılın ilk günü |
-| [IsAutoUpdate](../../aspose.diagram/timelinehelper/isautoupdate/) { set; } | timeline üzerinde taşınırken işaretçiler (kilometre taşları, aralıklar) için verilerin güncellenip güncellenmeyeceği |
-| [IsDisplayBE](../../aspose.diagram/timelinehelper/isdisplaybe/) { set; } | timeline üzerinde Başlangıç ve Bitiş tarihlerinin görüntülenip görüntülenmeyeceği |
-| [IsDisplayIntm](../../aspose.diagram/timelinehelper/isdisplayintm/) { set; } | timeline üzerinde geçici tarih/saat işaretlerinin görüntülenip görüntülenmeyeceği |
-| [IsDisplayIntmDates](../../aspose.diagram/timelinehelper/isdisplayintmdates/) { set; } | ara tarihlerde ara tarihlerin görüntülenip görüntülenmeyeceği |
-| [TimeLineType](../../aspose.diagram/timelinehelper/timelinetype/) { set; } | Shape zaman çizelgesi haftasının başlangıcı |
-| [TimePeriodFinish](../../aspose.diagram/timelinehelper/timeperiodfinish/) { get; set; } | Zaman çizelgesi shape bitişi için Zaman Dönemi |
-| [TimePeriodStart](../../aspose.diagram/timelinehelper/timeperiodstart/) { get; set; } | Shape zaman çizelgesinin başlangıcı için Zaman Dönemi |
-| [TimeScale](../../aspose.diagram/timelinehelper/timescale/) { get; set; } | zaman çizelgesi şeklinin ölçeği |
+| [IsAutoUpdate](../../aspose.diagram/timelinehelper/isautoupdate/) { set; } | Zaman çizelgesinde taşındıkça işaretçiler (kilometre taşları, aralıklar) için verilerin güncellenip güncellenmeyeceği |
+| [IsDisplayBE](../../aspose.diagram/timelinehelper/isdisplaybe/) { set; } | Zaman çizelgesinde Başlangıç ve Bitiş tarihlerini gösterip göstermeme |
+| [IsDisplayIntm](../../aspose.diagram/timelinehelper/isdisplayintm/) { set; } | Zaman çizelgesinde ara tarih/saat işaretçilerini gösterip göstermeme |
+| [IsDisplayIntmDates](../../aspose.diagram/timelinehelper/isdisplayintmdates/) { set; } | Ara işaretçilerin üzerinde ara tarihleri gösterip göstermeme |
+| [TimeLineType](../../aspose.diagram/timelinehelper/timelinetype/) { set; } | Zaman çizelgesi şeklinin Başlangıç haftası |
+| [TimePeriodFinish](../../aspose.diagram/timelinehelper/timeperiodfinish/) { get; set; } | Zaman çizelgesi şeklinin bitişi için Zaman Periyodu |
+| [TimePeriodStart](../../aspose.diagram/timelinehelper/timeperiodstart/) { get; set; } | Zaman çizelgesi şeklinin başlangıcı için Zaman Periyodu |
+| [TimeScale](../../aspose.diagram/timelinehelper/timescale/) { get; set; } | Zaman çizelgesi şeklinin ölçeği |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [RefreshTimeLine](../../aspose.diagram/timelinehelper/refreshtimeline/)() | Zaman çizelgesi şekillerinin yenileme zamanı |
-| static [GetDoubleStringFromDateTime](../../aspose.diagram/timelinehelper/getdoublestringfromdatetime/)(DateTime) | Tarih saatini çift değere dönüştürün. |
+| static [GetDoubleStringFromDateTime](../../aspose.diagram/timelinehelper/getdoublestringfromdatetime/)(DateTime) | Tarih saatini çift (double) değere dönüştür. |
 | static [GetWeekEnd](../../aspose.diagram/timelinehelper/getweekend/)(DateTime, int) | getweekstart |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

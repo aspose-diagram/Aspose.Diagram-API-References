@@ -1,25 +1,24 @@
 ---
-title: Remove
-second_title: Aspose.Diagram for .NET API Referansı
-description: Koordinat nesnesini koleksiyondan kaldırın.
+title: "CoordinateCollection.Remove"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "CoordinateCollection yöntemi. Koordinat nesnesini koleksiyondan kaldır"
 type: docs
-weight: 180
 url: /tr/net/aspose.diagram/coordinatecollection/remove/
 ---
 ## Remove(Coordinate) {#remove_1}
 
-Koordinat nesnesini koleksiyondan kaldırın.
+Koleksiyondan Coordinate nesnesini kaldırın.
 
 ```csharp
 public void Remove(Coordinate item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -31,29 +30,29 @@ Koleksiyondan MoveTo nesnesini kaldırın.
 public void Remove(MoveTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(LineTo) {#remove_5}
 
-LineTo nesnesini koleksiyondan kaldırın.
+Koleksiyondan LineTo nesnesini kaldırın.
 
 ```csharp
 public void Remove(LineTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -65,12 +64,12 @@ Koleksiyondan ArcTo nesnesini kaldırın.
 public void Remove(ArcTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -82,46 +81,46 @@ Koleksiyondan InfiniteLine nesnesini kaldırın.
 public void Remove(InfiniteLine item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(Ellipse) {#remove_2}
 
-Ellipse nesnesini koleksiyondan kaldırın.
+Koleksiyondan Ellipse nesnesini kaldırın.
 
 ```csharp
 public void Remove(Ellipse item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(EllipticalArcTo) {#remove_3}
 
-EllipticalArcTo nesnesini koleksiyondan kaldırın.
+Koleksiyondan EllipticalArcTo nesnesini kaldırın.
 
 ```csharp
 public void Remove(EllipticalArcTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -133,12 +132,12 @@ Koleksiyondan SplineStart nesnesini kaldırın.
 public void Remove(SplineStart item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -150,12 +149,12 @@ Koleksiyondan SplineKnot nesnesini kaldırın.
 public void Remove(SplineKnot item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -167,29 +166,29 @@ Koleksiyondan PolylineTo nesnesini kaldırın.
 public void Remove(PolylineTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(NURBSTo) {#remove_7}
 
-NURBSTo nesnesini koleksiyondan kaldırın.
+Koleksiyondan NURBSTo nesnesini kaldırın.
 
 ```csharp
 public void Remove(NURBSTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -201,29 +200,29 @@ Koleksiyondan RelCubBezTo nesnesini kaldırın.
 public void Remove(RelCubBezTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(RelQuadBezTo) {#remove_13}
 
-RelQuadBezTo nesnesini koleksiyondan kaldırın.
+Koleksiyondan RelQuadBezTo nesnesini kaldırın.
 
 ```csharp
 public void Remove(RelQuadBezTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -235,12 +234,12 @@ Koleksiyondan RelMoveTo nesnesini kaldırın.
 public void Remove(RelMoveTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -252,12 +251,12 @@ Koleksiyondan RelLineTo nesnesini kaldırın.
 public void Remove(RelLineTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -269,11 +268,11 @@ Koleksiyondan RelEllipticalArcTo nesnesini kaldırın.
 public void Remove(RelEllipticalArcTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

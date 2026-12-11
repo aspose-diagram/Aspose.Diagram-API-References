@@ -1,279 +1,278 @@
 ---
-title: Add
-second_title: Aspose.Diagram for .NET API Referansı
-description: Koordinat nesnesini koleksiyona ekleyin.
+title: "CoordinateCollection.Add"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "CoordinateCollection yöntemi. Koordinat nesnesini koleksiyona ekle"
 type: docs
-weight: 170
 url: /tr/net/aspose.diagram/coordinatecollection/add/
 ---
 ## Add(Coordinate) {#add_1}
 
-Koordinat nesnesini koleksiyona ekleyin.
+Koleksiyona Coordinate nesnesini ekle.
 
 ```csharp
 public int Add(Coordinate item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(MoveTo) {#add_6}
 
-Koleksiyona MoveTo nesnesini ekleyin.
+Koleksiyona MoveTo nesnesini ekle.
 
 ```csharp
 public int Add(MoveTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(LineTo) {#add_5}
 
-LineTo nesnesini koleksiyona ekleyin.
+Koleksiyona LineTo nesnesini ekle.
 
 ```csharp
 public int Add(LineTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(ArcTo) {#add}
 
-ArcTo nesnesini koleksiyona ekleyin.
+Koleksiyona ArcTo nesnesini ekle.
 
 ```csharp
 public int Add(ArcTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(InfiniteLine) {#add_4}
 
-Koleksiyona InfiniteLine nesnesini ekleyin.
+Koleksiyona InfiniteLine nesnesini ekle.
 
 ```csharp
 public int Add(InfiniteLine item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(Ellipse) {#add_2}
 
-Koleksiyona Ellipse nesnesini ekleyin.
+Koleksiyona Ellipse nesnesini ekle.
 
 ```csharp
 public int Add(Ellipse item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(EllipticalArcTo) {#add_3}
 
-EllipticalArcTo nesnesini koleksiyona ekleyin.
+Koleksiyona EllipticalArcTo nesnesini ekle.
 
 ```csharp
 public int Add(EllipticalArcTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(SplineStart) {#add_15}
 
-SplineStart nesnesini koleksiyona ekleyin.
+Koleksiyona SplineStart nesnesini ekleyin.
 
 ```csharp
 public int Add(SplineStart item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(SplineKnot) {#add_14}
 
-SplineKnot nesnesini koleksiyona ekleyin.
+Koleksiyona SplineKnot nesnesini ekleyin.
 
 ```csharp
 public int Add(SplineKnot item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(PolylineTo) {#add_8}
 
-Koleksiyona PolylineTo nesnesini ekleyin.
+Koleksiyona PolylineTo nesnesini ekle.
 
 ```csharp
 public int Add(PolylineTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(NURBSTo) {#add_7}
 
-NURBSTo nesnesini koleksiyona ekleyin.
+Koleksiyona NURBSTo nesnesini ekle.
 
 ```csharp
 public int Add(NURBSTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelCubBezTo) {#add_9}
 
-RelCubBezTo nesnesini koleksiyona ekleyin.
+Koleksiyona RelCubBezTo nesnesini ekleyin.
 
 ```csharp
 public int Add(RelCubBezTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelQuadBezTo) {#add_13}
 
-RelQuadBezTo nesnesini koleksiyona ekleyin.
+Koleksiyona RelQuadBezTo nesnesini ekleyin.
 
 ```csharp
 public int Add(RelQuadBezTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelMoveTo) {#add_12}
 
-RelMoveTo nesnesini koleksiyona ekleyin.
+Koleksiyona RelMoveTo nesnesini ekleyin.
 
 ```csharp
 public int Add(RelMoveTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelLineTo) {#add_11}
 
-RelLineTo nesnesini koleksiyona ekleyin.
+Koleksiyona RelLineTo nesnesini ekleyin.
 
 ```csharp
 public int Add(RelLineTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelEllipticalArcTo) {#add_10}
 
-RelEllipticalArcTo nesnesini koleksiyona ekleyin.
+Koleksiyona RelEllipticalArcTo nesnesini ekleyin.
 
 ```csharp
 public int Add(RelEllipticalArcTo item)
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* ad alanı [Aspose.Diagram](../../coordinatecollection/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,53 +1,53 @@
 ---
-title: SVGSaveOptions
-second_title: Aspose.Diagram for .NET API Referansı
-description: Diyagram sayfalarını SVG. olarak işlerken ek seçenekler belirlemeye izin verir
+title: "Sınıf SVGSaveOptions"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.Saving.SVGSaveOptions sınıfı. Diyagram sayfalarını SVG'ye render ederken ek seçenekler belirtmeye olanak tanır."
 type: docs
-weight: 3460
 url: /tr/net/aspose.diagram.saving/svgsaveoptions/
 ---
 ## SVGSaveOptions class
 
-Diyagram sayfalarını SVG. olarak işlerken ek seçenekler belirlemeye izin verir
+Diyagram sayfalarını SVG'ye render ederken ek seçenekleri belirtmeye izin verir
 
 ```csharp
 public class SVGSaveOptions : RenderingSaveOptions
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [SVGSaveOptions](svgsaveoptions/)() | Bir belgeyi kaydetmek için kullanılabilecek bu sınıfın yeni bir örneğini başlatır.[`XPS`](../../aspose.diagram/savefileformat/) biçim. |
+| [SVGSaveOptions](svgsaveoptions/)() | Bu sınıfın yeni bir örneğini başlatır; bu örnek bir belgeyi [`XPS`](../../aspose.diagram/savefileformat/) formatında kaydetmek için kullanılabilir. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Area](../../aspose.diagram.saving/renderingsaveoptions/area/) { get; set; } | Kaydedilecek şekillerin alanını alır veya ayarlar . |
-| [CustomImagePath](../../aspose.diagram.saving/svgsaveoptions/customimagepath/) { get; set; } | Görüntü için oluşturulan svg dosyasına kaydedilen kullanıcı özel yolu (URL). Kullanıcı tarafından tanımlanmamışsa Geçerli dizin kullanılacaktır. |
-| virtual [DefaultFont](../../aspose.diagram.saving/saveoptions/defaultfont/) { get; set; } | Diyagramdaki karakterler unicode olduğunda ve doğru yazı tipi değeriyle ayarlanmadığında veya yazı tipi yerel olarak yüklenmediğinde, pdf, resim veya XPS'de blok olarak görünebilirler. Bunları göstermek için MingLiu veya MS Gothic gibi Varsayılan Yazı Tipini ayarlayın karakterler. |
-| [EmfRenderSetting](../../aspose.diagram.saving/renderingsaveoptions/emfrendersetting/) { get; set; } | Emf meta dosyası oluşturma ayarı. |
-| [EnlargePage](../../aspose.diagram.saving/renderingsaveoptions/enlargepage/) { get; set; } | Sayfanın büyütülüp büyütülmediğini belirtir . |
-| [ExportElementAsRectTag](../../aspose.diagram.saving/svgsaveoptions/exportelementasrecttag/) { get; set; } | Dikdörtgen öğelerin rect etiketi olarak dışa aktarılmasının gerekip gerekmediğini tanımlar. |
-| [ExportGuideShapes](../../aspose.diagram.saving/renderingsaveoptions/exportguideshapes/) { get; set; } | Kılavuz şekillerin dışa aktarılmasının gerekip gerekmediğini tanımlar. |
-| [ExportHiddenPage](../../aspose.diagram.saving/svgsaveoptions/exporthiddenpage/) { get; set; } | Gizli sayfayı dışa aktarmanın gerekip gerekmediğini tanımlar. |
-| [IsExportComments](../../aspose.diagram.saving/renderingsaveoptions/isexportcomments/) { get; set; } | Yorumların dışa aktarılması gerekip gerekmediğini tanımlar. |
-| [IsExportScaleInMatrix](../../aspose.diagram.saving/svgsaveoptions/isexportscaleinmatrix/) { get; set; } | Matriste dışa aktarma ölçeğine ihtiyaç olup olmadığını tanımlar. |
-| [IsSavingCustomLinePattern](../../aspose.diagram.saving/svgsaveoptions/issavingcustomlinepattern/) { get; set; } | Özel çizgi deseninin kaydedilip kaydedilmediğini tanımlar. |
-| [IsSavingImageSeparately](../../aspose.diagram.saving/svgsaveoptions/issavingimageseparately/) { get; set; } | Görüntünün Ayrı Olarak Kaydedilip Kaydedilmeyeceğini tanımlar. |
-| [PageIndex](../../aspose.diagram.saving/svgsaveoptions/pageindex/) { get; set; } | İşlenecek sayfanın 0 tabanlı dizinini alır veya ayarlar. Varsayılan 0. |
-| [PageSize](../../aspose.diagram.saving/renderingsaveoptions/pagesize/) { get; set; } | Oluşturulan görüntüler için sayfa boyutunu alır veya ayarlar. Olabilir[`PageSize`](../pagesize/) veya null. |
-| [Quality](../../aspose.diagram.saving/svgsaveoptions/quality/) { get; set; } | Oluşturulan görüntülerin kalitesini belirleyen bir değer alır veya ayarlar yalnızca sayfaları kaydederken uygulanacak`jpeg` biçim. Varsayılan değer 100 'dir. |
-| virtual [SaveFormat](../../aspose.diagram.saving/saveoptions/saveformat/) { get; set; } | Bu kaydetme seçenekleri nesnesi kullanılırsa belgenin kaydedileceği biçimi belirtir. |
-| [Shapes](../../aspose.diagram.saving/renderingsaveoptions/shapes/) { get; set; } | İşlenecek şekilleri alır veya ayarlar. Varsayılan sayı 0. |
-| [SVGFitToViewPort](../../aspose.diagram.saving/svgsaveoptions/svgfittoviewport/) { get; set; } | bu özellik doğruysa, oluşturulan svg, port. 'yi görüntülemek için sığacaktır. |
-| [WarningCallback](../../aspose.diagram.saving/saveoptions/warningcallback/) { get; set; } | Uyarı geri aramasını alır veya ayarlar. |
+| [Area](../../aspose.diagram.saving/renderingsaveoptions/area/) { get; set; } | Şekillerin kaydedileceği alanı alır veya ayarlar. |
+| [Bookmark](../../aspose.diagram.saving/renderingsaveoptions/bookmark/) { get; set; } |  |
+| [CustomImagePath](../../aspose.diagram.saving/svgsaveoptions/customimagepath/) { get; set; } | Kullanıcı tarafından belirlenen özel yol (URL), oluşturulan svg dosyasında görüntü için kaydedilir. Kullanıcı tarafından tanımlanmazsa, geçerli dizin kullanılacaktır. |
+| virtual [DefaultFont](../../aspose.diagram.saving/saveoptions/defaultfont/) { get; set; } | Diyagramdaki karakterler Unicode olduğunda ve doğru yazı tipi değeri ayarlanmamış ya da yazı tipi yerel olarak yüklü değilse, PDF, resim veya XPS'de blok olarak görünebilir. Bu karakterleri göstermek için MingLiu veya MS Gothic gibi DefaultFont'u ayarlayın. |
+| [EmfRenderSetting](../../aspose.diagram.saving/renderingsaveoptions/emfrendersetting/) { get; set; } | Emf metafilesi oluşturma ayarı. |
+| [EnlargePage](../../aspose.diagram.saving/renderingsaveoptions/enlargepage/) { get; set; } | Sayfanın büyütülüp büyütülmeyeceğini belirtir. |
+| [ExportElementAsRectTag](../../aspose.diagram.saving/svgsaveoptions/exportelementasrecttag/) { get; set; } | Dikdörtgen öğelerinin rect etiketi olarak dışa aktarılıp aktarılmayacağını tanımlar. |
+| [ExportGuideShapes](../../aspose.diagram.saving/renderingsaveoptions/exportguideshapes/) { get; set; } | Kılavuz şekillerinin dışa aktarılıp aktarılmayacağını tanımlar. |
+| [ExportHiddenPage](../../aspose.diagram.saving/svgsaveoptions/exporthiddenpage/) { get; set; } | Gizli sayfanın dışa aktarılıp aktarılmayacağını tanımlar. |
+| [IsExportComments](../../aspose.diagram.saving/renderingsaveoptions/isexportcomments/) { get; set; } | Yorumların dışa aktarılıp aktarılmayacağını tanımlar. |
+| [IsExportScaleInMatrix](../../aspose.diagram.saving/svgsaveoptions/isexportscaleinmatrix/) { get; set; } | Ölçek matrisinin dışa aktarılıp aktarılmayacağını tanımlar. |
+| [IsSavingCustomLinePattern](../../aspose.diagram.saving/svgsaveoptions/issavingcustomlinepattern/) { get; set; } | Özel çizgi deseninin kaydedilip kaydedilmeyeceğini tanımlar. |
+| [IsSavingImageSeparately](../../aspose.diagram.saving/svgsaveoptions/issavingimageseparately/) { get; set; } | Görselin ayrı ayrı kaydedilip kaydedilmeyeceğini tanımlar. |
+| [PageIndex](../../aspose.diagram.saving/svgsaveoptions/pageindex/) { get; set; } | Render edilecek sayfanın 0 tabanlı indeksini alır veya ayarlar. Varsayılan değer 0'dır. |
+| [PageSize](../../aspose.diagram.saving/renderingsaveoptions/pagesize/) { get; set; } | Oluşturulan görüntüler için sayfa boyutunu alır veya ayarlar. [`PageSize`](../pagesize/) veya null olabilir. |
+| [Quality](../../aspose.diagram.saving/svgsaveoptions/quality/) { get; set; } | Sayfaları `Jpeg` formatında kaydederken uygulanacak oluşturulan görüntülerin kalitesini belirleyen bir değeri alır veya ayarlar. Varsayılan değer 100'dür. |
+| virtual [SaveFormat](../../aspose.diagram.saving/saveoptions/saveformat/) { get; set; } | Bu kaydetme seçenekleri nesnesi kullanıldığında belgenin kaydedileceği formatı belirtir. |
+| [Shapes](../../aspose.diagram.saving/renderingsaveoptions/shapes/) { get; set; } | Render edilecek şekilleri alır veya ayarlar. Varsayılan sayı 0'dır. |
+| [SVGFitToViewPort](../../aspose.diagram.saving/svgsaveoptions/svgfittoviewport/) { get; set; } | Bu özellik true ise, oluşturulan svg görüntüleme alanına sığacaktır. |
+| [WarningCallback](../../aspose.diagram.saving/saveoptions/warningcallback/) { get; set; } | Uyarı geri çağrısını alır veya ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [RenderingSaveOptions](../renderingsaveoptions/)
-* ad alanı [Aspose.Diagram.Saving](../../aspose.diagram.saving/)
-* toplantı [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.Saving](../../aspose.diagram.saving/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

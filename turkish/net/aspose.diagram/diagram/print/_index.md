@@ -1,232 +1,214 @@
 ---
-title: Print
-second_title: Aspose.Diagram for .NET API Referansı
-description: Belgenin tamamını varsayılan yazıcıya yazdırır.
+title: "Diagram.Print"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Diagram yöntemi. Tüm belgeyi varsayılan yazıcıya yazdırır"
 type: docs
-weight: 400
 url: /tr/net/aspose.diagram/diagram/print/
 ---
 ## Print(PrintSaveOptions) {#print_1}
 
-Belgenin tamamını varsayılan yazıcıya yazdırır.
+Tüm belgeyi varsayılan yazıcıya yazdırır.
 
 ```csharp
 public void Print(PrintSaveOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | options | PrintSaveOptions | Yazdırma seçenekleri. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print() {#print}
 
-Belgenin tamamını varsayılan yazıcıya yazdırır.
+Tüm belgeyi varsayılan yazıcıya yazdırır.
 
 ```csharp
 public void Print()
 ```
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string) {#print_6}
 
-Standart (Kullanıcı Arayüzü yok) yazdırma denetleyicisini kullanarak tüm belgeyi belirtilen yazıcıda yazdırın.
+Belgeyi belirtilen yazıcıya, standart (kullanıcı arayüzü olmadan) yazdırma denetleyicisini kullanarak yazdırır.
 
 ```csharp
 public void Print(string printerName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| printerName | String | Yazıcının adı.Null olabilir |
+| printerName | Dize | Yazıcının adı.Null olabilir |
 
-### Notlar
+## Açıklamalar
 
-YazıcıAdı Null veya boş ise, varsayılan yazıcı kullanılacaktır.
+printerName Null veya boş ise varsayılan yazıcı kullanılacaktır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string, PrintSaveOptions) {#print_7}
 
-Standart (Kullanıcı Arayüzü yok) yazdırma denetleyicisini kullanarak tüm belgeyi belirtilen yazıcıda yazdırın.
+Belgeyi belirtilen yazıcıya, standart (kullanıcı arayüzü olmadan) yazdırma denetleyicisini kullanarak yazdırır.
 
 ```csharp
 public void Print(string printerName, PrintSaveOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| printerName | String | Yazıcının adı.Null olabilir |
+| printerName | Dize | Yazıcının adı.Null olabilir |
 | options | PrintSaveOptions | Yazdırma seçenekleri. |
 
-### Notlar
+## Açıklamalar
 
-YazıcıAdı Null veya boş ise, varsayılan yazıcı kullanılacaktır.
+printerName Null veya boş ise varsayılan yazıcı kullanılacaktır.
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings, PrintSaveOptions) {#print_3}
 
-Standart (Kullanıcı Arayüzü yok) yazdırma denetleyicisini kullanarak belgeyi belirtilen yazıcı ayarlarına göre yazdırır.
-
 ```csharp
 public void Print(PrinterSettings printerSettings, PrintSaveOptions options)
 ```
 
-| Parametre | Tip | Tanım |
-| --- | --- | --- |
-| printerSettings | PrinterSettings | Kullanılacak yazıcı ayarları. |
-| options | PrintSaveOptions | Yazdırma seçenekleri. |
+| Parametre | Açıklama |
+| --- | --- |
+| options | Yazdırma seçenekleri. |
 
-### Notlar
-
-System.Drawing.Printing.PrinterSettingsobject yazdırılacak yazıcıyı, yazdırılacak sayfa aralığını ve diğer seçenekleri belirtmenize olanak tanır.
-
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings) {#print_2}
 
-Standart (Kullanıcı Arayüzü yok) yazdırma denetleyicisini kullanarak belgeyi belirtilen yazıcı ayarlarına göre yazdırır.
-
 ```csharp
 public void Print(PrinterSettings printerSettings)
 ```
 
-| Parametre | Tip | Tanım |
-| --- | --- | --- |
-| printerSettings | PrinterSettings | Kullanılacak yazıcı ayarları. |
-
-### Notlar
-
-System.Drawing.Printing.PrinterSettingsobject yazdırılacak yazıcıyı, yazdırılacak sayfa aralığını ve diğer seçenekleri belirtmenize olanak tanır.
-
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings, string, PrintSaveOptions) {#print_5}
 
-Standart (Kullanıcı Arayüzü yok) yazdırma denetleyicisini ve bir belge adını kullanarak belgeyi belirtilen yazıcı ayarlarına göre yazdırır.
+Belgeyi belirtilen yazıcı ayarlarına göre, standart (kullanıcı arayüzü olmadan) yazdırma denetleyicisini ve bir belge adını kullanarak yazdırır.
 
 ```csharp
 public void Print(PrinterSettings printerSettings, string documentName, PrintSaveOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | printerSettings | PrinterSettings | Kullanılacak yazıcı ayarları. |
-| documentName | String | Belgeyi yazdırırken görüntülenecek belge adı (örneğin, bir yazdırma durumu iletişim kutusunda veya yazıcı kuyruğunda). |
+| documentName | Dize | Belgeyi yazdırırken (örneğin, bir yazdırma durumu iletişim kutusunda veya yazıcı kuyruğunda) görüntülenecek belge adı. |
 | options | PrintSaveOptions | Yazdırma seçenekleri. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings, string) {#print_4}
 
-Standart (Kullanıcı Arayüzü yok) yazdırma denetleyicisini ve bir belge adını kullanarak belgeyi belirtilen yazıcı ayarlarına göre yazdırır.
+Belgeyi belirtilen yazıcı ayarlarına göre, standart (kullanıcı arayüzü olmadan) yazdırma denetleyicisini ve bir belge adını kullanarak yazdırır.
 
 ```csharp
 public void Print(PrinterSettings printerSettings, string documentName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
 | printerSettings | PrinterSettings | Kullanılacak yazıcı ayarları. |
-| documentName | String | Belgeyi yazdırırken görüntülenecek belge adı (örneğin, bir yazdırma durumu iletişim kutusunda veya yazıcı kuyruğunda). |
+| documentName | Dize | Belgeyi yazdırırken (örneğin, bir yazdırma durumu iletişim kutusunda veya yazıcı kuyruğunda) görüntülenecek belge adı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string, string, PrintSaveOptions) {#print_9}
 
-Standart (Kullanıcı Arayüzü olmayan) yazdırma denetleyicisini ve bir belge adını kullanarak belgeyi yazdırır.
+Belgeyi, standart (kullanıcı arayüzü olmadan) yazdırma denetleyicisini ve bir belge adını kullanarak yazdırır.
 
 ```csharp
 public void Print(string printerName, string documentName, PrintSaveOptions options)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| printerName | String | Yazıcının adı.Null olabilir |
-| documentName | String | Belgeyi yazdırırken görüntülenecek belge adı (örneğin, bir yazdırma durumu iletişim kutusunda veya yazıcı kuyruğunda). |
+| printerName | Dize | Yazıcının adı.Null olabilir |
+| documentName | Dize | Belgeyi yazdırırken (örneğin, bir yazdırma durumu iletişim kutusunda veya yazıcı kuyruğunda) görüntülenecek belge adı. |
 | options | PrintSaveOptions | Yazdırma seçenekleri. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string, string) {#print_8}
 
-Standart (Kullanıcı Arayüzü olmayan) yazdırma denetleyicisini ve bir belge adını kullanarak belgeyi yazdırır.
+Belgeyi, standart (kullanıcı arayüzü olmadan) yazdırma denetleyicisini ve bir belge adını kullanarak yazdırır.
 
 ```csharp
 public void Print(string printerName, string documentName)
 ```
 
-| Parametre | Tip | Tanım |
+| Parametre | Tür | Açıklama |
 | --- | --- | --- |
-| printerName | String | Yazıcının adı.Null olabilir |
-| documentName | String | Belgeyi yazdırırken görüntülenecek belge adı (örneğin, bir yazdırma durumu iletişim kutusunda veya yazıcı kuyruğunda). |
+| printerName | Dize | Yazıcının adı.Null olabilir |
+| documentName | Dize | Belgeyi yazdırırken (örneğin, bir yazdırma durumu iletişim kutusunda veya yazıcı kuyruğunda) görüntülenecek belge adı. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [Diagram](../)
-* ad alanı [Aspose.Diagram](../../diagram/)
-* toplantı [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

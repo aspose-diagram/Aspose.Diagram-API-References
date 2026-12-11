@@ -1,9 +1,8 @@
 ---
-title: Para
-second_title: Aspose.Diagram for .NET API Referansı
-description: Şeklin metni için girintiler satır aralığı madde işaretleri ve paragrafların yatay hizalaması gibi paragraf biçimlendirme öğelerini içerir.
+title: "Sınıf Para"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.Para sınıfı. Şekil metni için girintiler, satır aralığı, madde işaretleri ve paragrafların yatay hizalaması gibi paragraf biçimlendirme öğelerini içerir."
 type: docs
-weight: 2580
 url: /tr/net/aspose.diagram/para/
 ---
 ## Para class
@@ -14,42 +13,42 @@ url: /tr/net/aspose.diagram/para/
 public class Para : ICloneable
 ```
 
-## yapıcılar
+## Yapıcılar
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Para](para/)() | Yapıcı. |
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Bullet](../../aspose.diagram/para/bullet/) { get; set; } | Madde işareti stilini belirler. |
-| [BulletFont](../../aspose.diagram/para/bulletfont/) { get; set; } | Özel bir madde işareti dizesi belirtildiğinde ve Madde İşareti öğesindeki değer sıfır olmadığında metni biçimlendirmek için kullanılan yazı tipinin sayısını temsil eder. |
-| [BulletFontSize](../../aspose.diagram/para/bulletfontsize/) { get; set; } | Madde işaretinin boyutunu belirtir. |
-| [BulletStr](../../aspose.diagram/para/bulletstr/) { get; set; } | "Özel madde işareti stili oluşturmak için kullanılır. Stili bir dize olarak girin (tırnak işaretleri içinde). Örneğin, ""ooo.""" dizesini girebilirsiniz. |
-| [Del](../../aspose.diagram/para/del/) { get; set; } | Öğenin yerel olarak silinip silinmediğini gösteren bir işaret. 1 değeri, öğenin yerel olarak silindiğini gösterir. |
+| [BulletFont](../../aspose.diagram/para/bulletfont/) { get; set; } | Özel bir madde işareti dizesi belirtildiğinde ve Bullet öğesindeki değer sıfırdan farklı olduğunda metni biçimlendirmek için kullanılan yazı tipi numarasını temsil eder. |
+| [BulletFontSize](../../aspose.diagram/para/bulletfontsize/) { get; set; } | Bir madde işaretinin boyutunu belirtir. |
+| [BulletStr](../../aspose.diagram/para/bulletstr/) { get; set; } | "Custom bir madde işareti stili oluşturmak için kullanılır. Stili bir dize (tırnak işaretleri içinde) olarak girin. Örneğin, ""ooo.""" |
+| [Del](../../aspose.diagram/para/del/) { get; set; } | Öğenin yerel olarak silinip silinmediğini gösteren bir bayrak. 1 değeri, öğenin yerel olarak silindiğini gösterir. |
 | [Flags](../../aspose.diagram/para/flags/) { get; set; } | Metin yönünün soldan sağa mı yoksa sağdan sola mı olduğunu gösterir. |
 | [HorzAlign](../../aspose.diagram/para/horzalign/) { get; set; } | Şeklin metin bloğundaki metnin yatay hizalamasını belirtir. |
-| [IndFirst](../../aspose.diagram/para/indfirst/) { get; set; } | Şeklin metin bloğundaki her paragrafın ilk satırının paragrafın sol girintisinden girintili olduğu mesafeyi belirtir. Bu değer çizimin ölçeğinden bağımsızdır. Çizim ölçeklenirse, ilk satır girintisi aynı kalır. |
-| [IndLeft](../../aspose.diagram/para/indleft/) { get; set; } | Bir paragraftaki tüm metin satırlarının, metin bloğunun sol kenar boşluğundan girintili olduğu mesafeyi belirtir. Bu değer çizimin ölçeğinden bağımsızdır. Çizim ölçeklenirse sol girinti aynı kalır. |
-| [IndRight](../../aspose.diagram/para/indright/) { get; set; } | Bir paragraftaki tüm metin satırlarının, metin bloğunun sağ kenar boşluğundan girintili olarak uzaklığını belirtir. Bu değer çizimin ölçeğinden bağımsızdır. Çizim ölçeklenirse sağ girinti aynı kalır. |
-| [IX](../../aspose.diagram/para/ix/) { get; set; } | Üst öğe içindeki öğenin sıfır tabanlı dizini. |
-| [LocalizeBulletFont](../../aspose.diagram/para/localizebulletfont/) { get; set; } | Madde işareti yazı tipinin yerelleştirilmesinin (başka bir dile çevrilmesinin) gerekip gerekmediğini belirtir. |
-| [SpAfter](../../aspose.diagram/para/spafter/) { get; set; } | Şeklin metin bloğundaki her paragraftan sonra eklenen boşluk miktarını belirtir. |
-| [SpBefore](../../aspose.diagram/para/spbefore/) { get; set; } | Şeklin metin bloğundaki her paragraftan önce eklenen boşluk miktarını belirtir. |
-| [SpLine](../../aspose.diagram/para/spline/) { get; set; } | Metnin bir satırı ile sonraki arasındaki mesafeyi belirtir; burada %100, bir metin satırının yüksekliğidir. |
+| [IndFirst](../../aspose.diagram/para/indfirst/) { get; set; } | Şekil metin bloğundaki her paragrafın ilk satırının paragrafın sol girintisinden ne kadar içeriye kaydırıldığını belirtir. Bu değer çizimin ölçeğinden bağımsızdır. Çizim ölçeklendirilirse, ilk satır girintisi aynı kalır. |
+| [IndLeft](../../aspose.diagram/para/indleft/) { get; set; } | Paragraftaki tüm metin satırlarının metin bloğunun sol kenar boşluğundan ne kadar içeriye kaydırıldığını belirtir. Bu değer çizimin ölçeğinden bağımsızdır. Çizim ölçeklendirilirse, sol girinti aynı kalır. |
+| [IndRight](../../aspose.diagram/para/indright/) { get; set; } | Paragraftaki tüm metin satırlarının metin bloğunun sağ kenar boşluğundan ne kadar içeriye kaydırıldığını belirtir. Bu değer çizimin ölçeğinden bağımsızdır. Çizim ölçeklendirilirse, sağ girinti aynı kalır. |
+| [IX](../../aspose.diagram/para/ix/) { get; set; } | Öğenin ebeveyn öğesi içindeki sıfır tabanlı dizini. |
+| [LocalizeBulletFont](../../aspose.diagram/para/localizebulletfont/) { get; set; } | Madde işareti yazı tipinin yerelleştirilip (başka bir dile çevrilip) edilip edilmeyeceğini belirtir. |
+| [SpAfter](../../aspose.diagram/para/spafter/) { get; set; } | Şekil metin bloğundaki her paragraftan sonra eklenen boşluk miktarını belirtir. |
+| [SpBefore](../../aspose.diagram/para/spbefore/) { get; set; } | Şekil metin bloğundaki her paragraftan önce eklenen boşluk miktarını belirtir. |
+| [SpLine](../../aspose.diagram/para/spline/) { get; set; } | Bir metin satırı ile bir sonraki satır arasındaki mesafeyi belirtir; %100 bir metin satırının yüksekliğine eşittir. |
 | [TextPosAfterBullet](../../aspose.diagram/para/textposafterbullet/) { get; set; } | Paragrafın ilk satırı ile madde işareti arasındaki mesafeyi temsil eder. |
 
-## yöntemler
+## Yöntemler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
 | [Clone](../../aspose.diagram/para/clone/)() | Bu örneğin derin kopyasını oluşturur. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
-* ad alanı [Aspose.Diagram](../../aspose.diagram/)
-* toplantı [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

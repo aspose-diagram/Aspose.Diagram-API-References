@@ -1,51 +1,50 @@
 ---
-title: RadioButtonActiveXControl
-second_title: Aspose.Diagram for .NET API Referansı
-description: Bir RadioButton ActiveX kontrolünü temsil eder.
+title: "Sınıf RadioButtonActiveXControl"
+second_title: "Aspose.Diagram .NET için API Referansı"
+description: "Aspose.Diagram.ActiveXControls.RadioButtonActiveXControl sınıfı. Bir RadioButton ActiveX denetimini temsil eder"
 type: docs
-weight: 280
 url: /tr/net/aspose.diagram.activexcontrols/radiobuttonactivexcontrol/
 ---
 ## RadioButtonActiveXControl class
 
-Bir RadioButton ActiveX kontrolünü temsil eder.
+Bir RadioButton ActiveX denetimini temsil eder.
 
 ```csharp
 public class RadioButtonActiveXControl : ToggleButtonActiveXControl
 ```
 
-## Özellikleri
+## Özellikler
 
-| İsim | Tanım |
+| Ad | Açıklama |
 | --- | --- |
-| [Accelerator](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/accelerator/) { get; set; } | Denetim için hızlandırıcı anahtarı alır ve ayarlar. |
-| [Alignment](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/alignment/) { get; set; } | Kontrole göre Resim Yazısının konumunu alır ve ayarlar. |
+| [Accelerator](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/accelerator/) { get; set; } | Denetim için hızlandırıcı tuşu alır ve ayarlar. |
+| [Alignment](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/alignment/) { get; set; } | Denetime göre Başlığın konumunu alır ve ayarlar. |
 | [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Arka planın ole rengini alır ve ayarlar. |
-| [Caption](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/caption/) { get; set; } | Bir kontrolde görünen açıklayıcı metni alır ve ayarlar. |
-| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | Kontrolün ikili verilerini alır ve ayarlar. |
+| [Caption](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/caption/) { get; set; } | Denetim üzerinde görünen açıklayıcı metni alır ve ayarlar. |
+| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | Denetimin ikili verisini alır ve ayarlar. |
 | virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Ön planın ole rengini alır ve ayarlar. |
 | [GroupName](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/groupname/) { get; set; } | Grubun adını alır ve ayarlar. |
-| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Kontrolün yüksekliğini nokta birimi cinsinden alır ve ayarlar. |
-| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Odaklandıkça denetim için Giriş Yöntemi Düzenleyicisinin varsayılan çalışma zamanı modunu alır ve ayarlar. |
-| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Denetimin tüm içeriğini görüntülemek için otomatik olarak yeniden boyutlandırılıp boyutlandırılmayacağını belirtir. |
-| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | Denetimin odağı alıp alamayacağını ve kullanıcı tarafından oluşturulan olaylara yanıt verip veremeyeceğini belirtir. |
+| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Denetimin yüksekliğini puan biriminde alır ve ayarlar. |
+| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Denetim odaklandığında Input Method Editor'ün varsayılan çalışma zamanı modunu alır ve ayarlar. |
+| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Denetimin tüm içeriğini göstermek için otomatik olarak yeniden boyutlandırılıp yeniden boyutlandırılmayacağını gösterir. |
+| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | Denetimin odağı alıp kullanıcı tarafından oluşturulan olaylara yanıt verip veremeyeceğini gösterir. |
 | [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | Denetimdeki verilerin düzenleme için kilitli olup olmadığını gösterir. |
-| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | Kontrolün şeffaf olup olmadığını gösterir. |
-| [IsTripleState](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/istriplestate/) { get; set; } | Belirtilen kontrolün Boş değerleri nasıl görüntüleyeceğini gösterir. |
-| [IsWordWrapped](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/iswordwrapped/) { get; set; } | Denetim içeriğinin otomatik olarak satırın sonuna kaydırılıp kaydırılmayacağını belirtir. |
-| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Kontrol için fare işaretçisi olarak görüntülenecek özel bir simge alır ve ayarlar. |
-| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Kontrol için fare işaretçisi olarak görüntülenen simge türünü alır ve ayarlar. |
-| [Picture](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/picture/) { get; set; } | Resmin verilerini alır ve ayarlar. |
-| [PicturePosition](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/pictureposition/) { get; set; } | Kontrol resminin başlığına göre konumunu alır ve ayarlar. |
-| [SpecialEffect](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/specialeffect/) { get; set; } | Kontrolün özel efektini alır ve ayarlar. |
+| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | Denetimin şeffaf olup olmadığını gösterir. |
+| [IsTripleState](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/istriplestate/) { get; set; } | Belirtilen denetimin Null değerleri nasıl görüntüleyeceğini gösterir. |
+| [IsWordWrapped](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/iswordwrapped/) { get; set; } | Denetimin içeriğinin bir satırın sonunda otomatik olarak kaydırılıp kaydırılmayacağını gösterir. |
+| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Denetim için fare imleci olarak gösterilecek özel bir simgeyi alır ve ayarlar. |
+| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Denetim için fare imleci olarak gösterilen simge türünü alır ve ayarlar. |
+| [Picture](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/picture/) { get; set; } | Resmin verisini alır ve ayarlar. |
+| [PicturePosition](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/pictureposition/) { get; set; } | Denetimin resminin konumunu başlığa göre alır ve ayarlar. |
+| [SpecialEffect](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/specialeffect/) { get; set; } | Denetimin özel etkisini alır ve ayarlar. |
 | override [Type](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/type/) { get; } | ActiveX denetiminin türünü alır. |
-| [Value](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/value/) { get; set; } | Kontrolün kontrol edilip edilmediğini gösterir. |
-| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Nokta biriminde kontrolün genişliğini alır ve ayarlar. |
+| [Value](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/value/) { get; set; } | Denetimin işaretli olup olmadığını gösterir. |
+| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Denetimin genişliğini nokta biriminde alır ve ayarlar. |
 
-### Ayrıca bakınız
+### Ayrıca Bakınız
 
 * class [ToggleButtonActiveXControl](../togglebuttonactivexcontrol/)
-* ad alanı [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
-* toplantı [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
