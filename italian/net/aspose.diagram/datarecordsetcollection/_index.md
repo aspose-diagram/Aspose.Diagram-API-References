@@ -1,42 +1,66 @@
 ---
-title: DataRecordSetCollection
-second_title: Aspose.Diagram per riferimento API .NET
-description: raccolta DataRecordSet.
+title: "Classe DataRecordSetCollection"
+second_title: "Riferimento API di Aspose.Diagram per .NET"
+description: "Classe Aspose.Diagram.DataRecordSetCollection. Collezione DataRecordSet"
 type: docs
-weight: 1150
 url: /it/net/aspose.diagram/datarecordsetcollection/
 ---
 ## DataRecordSetCollection class
 
-raccolta DataRecordSet.
+Collezione DataRecordSet.
 
 ```csharp
-public class DataRecordSetCollection : Collection
+public class DataRecordSetCollection : Collection<DataRecordSet>
 ```
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [ActiveRecordsetId](../../aspose.diagram/datarecordsetcollection/activerecordsetid/) { get; set; } | IDset record attivo |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Ottiene il numero di elementi effettivamente contenuti nella raccolta. |
-| [Item](../../aspose.diagram/datarecordsetcollection/item/) { get; } | Ottiene l'elemento in corrispondenza dell'indice specificato. |
-| [NextId](../../aspose.diagram/datarecordsetcollection/nextid/) { get; set; } | ID successivo |
+| [ActiveRecordsetId](../../aspose.diagram/datarecordsetcollection/activerecordsetid/) { get; set; } | ActiveRecordsetID |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
+| [NextId](../../aspose.diagram/datarecordsetcollection/nextid/) { get; set; } | NextID |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| [Add](../../aspose.diagram/datarecordsetcollection/add/)(DataRecordSet) | Aggiungi il dataRecordSet nella raccolta. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Rimuove tutti gli elementi dalla raccolta. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Supporta una semplice iterazione su una raccolta non generica. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Esiste un elemento nella raccolta. |
-| [Remove](../../aspose.diagram/datarecordsetcollection/remove/)(DataRecordSet) | Rimuove il dataRecordSet dalla raccolta. |
+| [Add](../../aspose.diagram/datarecordsetcollection/add/)(DataRecordSet) | Aggiungi il dataRecordSet nella collezione. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataRecordSet) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataRecordSet, IComparer&lt;DataRecordSet&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, DataRecordSet, IComparer&lt;DataRecordSet&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(DataRecordSet) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataRecordSet[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataRecordSet[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, DataRecordSet[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;DataRecordSet&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;DataRecordSet&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;DataRecordSet&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;DataRecordSet&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;DataRecordSet&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;DataRecordSet&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;DataRecordSet&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;DataRecordSet&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;DataRecordSet&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;DataRecordSet&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataRecordSet) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataRecordSet, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataRecordSet, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataRecordSet) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataRecordSet, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataRecordSet, int, int) |  |
+| [Remove](../../aspose.diagram/datarecordsetcollection/remove/)(DataRecordSet) | Rimuovi il dataRecordSet dalla collezione. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
-### Guarda anche
+### Vedi anche
 
-* class [Collection](../collection/)
-* spazio dei nomi [Aspose.Diagram](../../aspose.diagram/)
-* assemblea [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [DataRecordSet](../datarecordset/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,14 +1,13 @@
 ---
-title: Line
-second_title: Aspose.Diagram per riferimento API .NET
-description: Contiene elementi che specificano informazioni generali sul posizionamento di una forma.
+title: "Classe Line"
+second_title: "Riferimento API di Aspose.Diagram per .NET"
+description: "Aspose.Diagram.Line classe. Contiene elementi che specificano informazioni generali di posizionamento su una forma"
 type: docs
-weight: 2080
 url: /it/net/aspose.diagram/line/
 ---
 ## Line class
 
-Contiene elementi che specificano informazioni generali sul posizionamento di una forma.
+Contiene elementi che specificano informazioni generali di posizionamento su una forma.
 
 ```csharp
 public class Line : ICloneable
@@ -18,29 +17,29 @@ public class Line : ICloneable
 
 | Nome | Descrizione |
 | --- | --- |
-| [BeginArrow](../../aspose.diagram/line/beginarrow/) { get; set; } | Indica se una linea ha una punta di freccia o un altro formato di fine linea nel primo vertice. Inserisci un numero da 0 a 45 o la funzione USE con il nome di un fine riga personalizzato. |
-| [BeginArrowSize](../../aspose.diagram/line/beginarrowsize/) { get; set; } | Determina la dimensione della punta della freccia all'inizio della riga. Inserisci un numero da 0 a 6. |
-| [CompoundType](../../aspose.diagram/line/compoundtype/) { get; set; } | Specifica la linea CompoundType della forma. |
-| [Del](../../aspose.diagram/line/del/) { get; set; } | Un flag che indica se l'elemento è stato eliminato localmente. Un valore pari a 1 indica che l'elemento è stato eliminato localmente. |
-| [EndArrow](../../aspose.diagram/line/endarrow/) { get; set; } | Indica se una linea ha una punta di freccia o un altro formato di fine linea nell'ultimo vertice. |
-| [EndArrowSize](../../aspose.diagram/line/endarrowsize/) { get; set; } | Specifica la dimensione della punta della freccia alla fine della riga. |
-| [GradientLine](../../aspose.diagram/line/gradientline/) { get; } | Contiene i valori correnti di formattazione della linea del gradiente per shape |
+| [BeginArrow](../../aspose.diagram/line/beginarrow/) { get; set; } | Indica se una linea ha una punta di freccia o altro formato di estremità della linea al suo primo vertice. Inserire un numero da 0 a 45 o la funzione USE con il nome di un'estremità di linea personalizzata. |
+| [BeginArrowSize](../../aspose.diagram/line/beginarrowsize/) { get; set; } | Determina la dimensione della punta di freccia all'inizio della linea. Inserire un numero da 0 a 6. |
+| [CompoundType](../../aspose.diagram/line/compoundtype/) { get; set; } | Specifica il CompoundType della linea della forma. |
+| [Del](../../aspose.diagram/line/del/) { get; set; } | Un flag che indica se l'elemento è stato eliminato localmente. Un valore di 1 indica che l'elemento è stato eliminato localmente. |
+| [EndArrow](../../aspose.diagram/line/endarrow/) { get; set; } | Indica se una linea ha una punta di freccia o altro formato di estremità della linea al suo ultimo vertice. |
+| [EndArrowSize](../../aspose.diagram/line/endarrowsize/) { get; set; } | Specifica la dimensione della punta di freccia alla fine della linea. |
+| [GradientLine](../../aspose.diagram/line/gradientline/) { get; } | Contiene i valori correnti di formattazione della linea gradiente per la forma |
 | [LineCap](../../aspose.diagram/line/linecap/) { get; set; } | Specifica se una linea ha estremità arrotondate o quadrate. |
 | [LineColor](../../aspose.diagram/line/linecolor/) { get; set; } | Specifica il colore della linea della forma. |
 | [LineColorTrans](../../aspose.diagram/line/linecolortrans/) { get; set; } | Specifica il livello di trasparenza del colore della linea di una forma, da 0 (opaco) a 1 (completamente trasparente). Il valore predefinito è 0. |
-| [LinePattern](../../aspose.diagram/line/linepattern/) { get; set; } | Specifica il modello di linea della forma |
-| [LineWeight](../../aspose.diagram/line/lineweight/) { get; set; } | Specifica lo spessore della linea di una forma. Lo spessore della linea è indipendente dalla scala del disegno. Se il disegno viene ridimensionato, lo spessore della linea rimane lo stesso. |
-| [Rounding](../../aspose.diagram/line/rounding/) { get; set; } | Specifica il raggio dell'arco di arrotondamento applicato nel punto in cui si incontrano due segmenti contigui di un percorso. Ad esempio, l'arrotondamento può essere utilizzato per dare a un rettangolo angoli arrotondati. |
+| [LinePattern](../../aspose.diagram/line/linepattern/) { get; set; } | Specifica il modello della linea della forma |
+| [LineWeight](../../aspose.diagram/line/lineweight/) { get; set; } | Specifica lo spessore della linea di una forma. Lo spessore della linea è indipendente dalla scala del disegno. Se il disegno è scalato, lo spessore della linea rimane invariato. |
+| [Rounding](../../aspose.diagram/line/rounding/) { get; set; } | Specifica il raggio dell'arco di arrotondamento applicato dove due segmenti contigui di un percorso si incontrano. Ad esempio, l'arrotondamento può essere usato per dare a un rettangolo angoli arrotondati. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| [Clone](../../aspose.diagram/line/clone/)() | Crea una copia completa di questa istanza. |
+| [Clone](../../aspose.diagram/line/clone/)() | Crea una copia profonda di questa istanza. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Diagram](../../aspose.diagram/)
-* assemblea [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

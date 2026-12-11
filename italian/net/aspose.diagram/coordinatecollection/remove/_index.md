@@ -1,279 +1,278 @@
 ---
-title: Remove
-second_title: Aspose.Diagram per riferimento API .NET
-description: Rimuove loggetto Coordinate dalla raccolta.
+title: "CoordinateCollection.Remove"
+second_title: "Riferimento API di Aspose.Diagram per .NET"
+description: "Metodo CoordinateCollection. Rimuove l'oggetto Coordinate dalla collezione"
 type: docs
-weight: 180
 url: /it/net/aspose.diagram/coordinatecollection/remove/
 ---
 ## Remove(Coordinate) {#remove_1}
 
-Rimuove l'oggetto Coordinate dalla raccolta.
+Rimuovi l'oggetto Coordinate dalla collezione.
 
 ```csharp
 public void Remove(Coordinate item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(MoveTo) {#remove_6}
 
-Rimuove l'oggetto MoveTo dalla raccolta.
+Rimuovi l'oggetto MoveTo dalla collezione.
 
 ```csharp
 public void Remove(MoveTo item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(LineTo) {#remove_5}
 
-Rimuove l'oggetto LineTo dalla raccolta.
+Rimuovi l'oggetto LineTo dalla collezione.
 
 ```csharp
 public void Remove(LineTo item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(ArcTo) {#remove}
 
-Rimuove l'oggetto ArcTo dalla raccolta.
+Rimuovi l'oggetto ArcTo dalla collezione.
 
 ```csharp
 public void Remove(ArcTo item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(InfiniteLine) {#remove_4}
 
-Rimuove l'oggetto InfiniteLine dalla raccolta.
+Rimuovi l'oggetto InfiniteLine dalla collezione.
 
 ```csharp
 public void Remove(InfiniteLine item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(Ellipse) {#remove_2}
 
-Rimuove l'oggetto Ellipse dalla raccolta.
+Rimuovi l'oggetto Ellipse dalla collezione.
 
 ```csharp
 public void Remove(Ellipse item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(EllipticalArcTo) {#remove_3}
 
-Rimuove l'oggetto EllipticalArcTo dalla raccolta.
+Rimuovi l'oggetto EllipticalArcTo dalla collezione.
 
 ```csharp
 public void Remove(EllipticalArcTo item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(SplineStart) {#remove_15}
 
-Rimuove l'oggetto SplineStart dalla raccolta.
+Rimuovi l'oggetto SplineStart dalla collezione.
 
 ```csharp
 public void Remove(SplineStart item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(SplineKnot) {#remove_14}
 
-Rimuove l'oggetto SplineKnot dalla raccolta.
+Rimuovi l'oggetto SplineKnot dalla collezione.
 
 ```csharp
 public void Remove(SplineKnot item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(PolylineTo) {#remove_8}
 
-Rimuove l'oggetto PolylineTo dalla raccolta.
+Rimuovi l'oggetto PolylineTo dalla collezione.
 
 ```csharp
 public void Remove(PolylineTo item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(NURBSTo) {#remove_7}
 
-Rimuove l'oggetto NURBSTo dalla raccolta.
+Rimuovi l'oggetto NURBSTo dalla collezione.
 
 ```csharp
 public void Remove(NURBSTo item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(RelCubBezTo) {#remove_9}
 
-Rimuove l'oggetto RelCubBezTo dalla raccolta.
+Rimuovi l'oggetto RelCubBezTo dalla collezione.
 
 ```csharp
 public void Remove(RelCubBezTo item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(RelQuadBezTo) {#remove_13}
 
-Rimuove l'oggetto RelQuadBezTo dalla raccolta.
+Rimuovi l'oggetto RelQuadBezTo dalla collezione.
 
 ```csharp
 public void Remove(RelQuadBezTo item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(RelMoveTo) {#remove_12}
 
-Rimuove l'oggetto RelMoveTo dalla raccolta.
+Rimuovi l'oggetto RelMoveTo dalla collezione.
 
 ```csharp
 public void Remove(RelMoveTo item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(RelLineTo) {#remove_11}
 
-Rimuove l'oggetto RelLineTo dalla raccolta.
+Rimuovi l'oggetto RelLineTo dalla collezione.
 
 ```csharp
 public void Remove(RelLineTo item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(RelEllipticalArcTo) {#remove_10}
 
-Rimuove l'oggetto RelEllipticalArcTo dalla raccolta.
+Rimuovi l'oggetto RelEllipticalArcTo dalla collezione.
 
 ```csharp
 public void Remove(RelEllipticalArcTo item)
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* spazio dei nomi [Aspose.Diagram](../../coordinatecollection/)
-* assemblea [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

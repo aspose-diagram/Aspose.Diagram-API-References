@@ -1,9 +1,8 @@
 ---
-title: PrintSaveOptions
-second_title: Aspose.Diagram per riferimento API .NET
-description: Consente di specificare opzioni aggiuntive durante la stampa del diagramma.
+title: "Classe PrintSaveOptions"
+second_title: "Riferimento API di Aspose.Diagram per .NET"
+description: "Classe Aspose.Diagram.Saving.PrintSaveOptions. Consente di specificare opzioni aggiuntive durante la stampa del diagramma."
 type: docs
-weight: 3440
 url: /it/net/aspose.diagram.saving/printsaveoptions/
 ---
 ## PrintSaveOptions class
@@ -24,23 +23,24 @@ public class PrintSaveOptions : RenderingSaveOptions
 
 | Nome | Descrizione |
 | --- | --- |
-| [Area](../../aspose.diagram.saving/renderingsaveoptions/area/) { get; set; } | Ottiene o imposta l'area delle forme che verranno salvate . |
-| virtual [DefaultFont](../../aspose.diagram.saving/saveoptions/defaultfont/) { get; set; } | Quando i caratteri nel diagramma sono Unicode e non devono essere impostati con il valore del font corretto o il font non è installato localmente, possono apparire come blocchi in pdf, immagine o XPS. Imposta il DefaultFont come MingLiu o MS Gothic per mostrarli caratteri. |
+| [Area](../../aspose.diagram.saving/renderingsaveoptions/area/) { get; set; } | Ottiene o imposta l'area delle forme che verrà salvata. |
+| [Bookmark](../../aspose.diagram.saving/renderingsaveoptions/bookmark/) { get; set; } |  |
+| virtual [DefaultFont](../../aspose.diagram.saving/saveoptions/defaultfont/) { get; set; } | Quando i caratteri nel diagramma sono Unicode e non vengono impostati con il valore di carattere corretto o il carattere non è installato localmente, potrebbero apparire come blocchi in PDF, immagine o XPS. Imposta la proprietà DefaultFont, ad esempio MingLiu o MS Gothic, per visualizzare questi caratteri. |
 | [EmfRenderSetting](../../aspose.diagram.saving/renderingsaveoptions/emfrendersetting/) { get; set; } | Impostazione per il rendering del metafile Emf. |
-| [EnlargePage](../../aspose.diagram.saving/renderingsaveoptions/enlargepage/) { get; set; } | Specifica se ingrandire la pagina . |
-| [ExportGuideShapes](../../aspose.diagram.saving/renderingsaveoptions/exportguideshapes/) { get; set; } | Definisce se è necessario esportare o meno le forme guida. |
-| [IsExportComments](../../aspose.diagram.saving/renderingsaveoptions/isexportcomments/) { get; set; } | Definisce se è necessario esportare o meno i commenti. |
-| [PageCount](../../aspose.diagram.saving/printsaveoptions/pagecount/) { get; set; } | Ottiene o imposta il numero di pagine di cui eseguire il rendering durante il salvataggio in un file multipagina. L'impostazione predefinita è MaxValue, il che significa che verranno stampate tutte le pagine del diagramma. |
-| [PageSize](../../aspose.diagram.saving/renderingsaveoptions/pagesize/) { get; set; } | Ottiene o imposta la dimensione della pagina per le immagini generate. Può essere[`PageSize`](../pagesize/) o nullo. |
-| [SaveForegroundPagesOnly](../../aspose.diagram.saving/printsaveoptions/saveforegroundpagesonly/) { get; set; } | Specifica se verranno stampate tutte le pagine o solo in primo piano. |
-| virtual [SaveFormat](../../aspose.diagram.saving/saveoptions/saveformat/) { get; set; } | Specifica il formato in cui verrà salvato il documento se viene utilizzato questo oggetto delle opzioni di salvataggio. |
-| [Shapes](../../aspose.diagram.saving/renderingsaveoptions/shapes/) { get; set; } | Ottiene o imposta le forme di cui eseguire il rendering. Il conteggio predefinito è 0. |
-| [WarningCallback](../../aspose.diagram.saving/saveoptions/warningcallback/) { get; set; } | Ottiene o imposta la richiamata di avviso. |
+| [EnlargePage](../../aspose.diagram.saving/renderingsaveoptions/enlargepage/) { get; set; } | Specifica se ingrandire la pagina. |
+| [ExportGuideShapes](../../aspose.diagram.saving/renderingsaveoptions/exportguideshapes/) { get; set; } | Definisce se è necessario esportare le forme guida o meno. |
+| [IsExportComments](../../aspose.diagram.saving/renderingsaveoptions/isexportcomments/) { get; set; } | Definisce se è necessario esportare i commenti. |
+| [PageCount](../../aspose.diagram.saving/printsaveoptions/pagecount/) { get; set; } | Ottiene o imposta il numero di pagine da renderizzare quando si salva in un file multipagina. Il valore predefinito è MaxValue, il che significa che tutte le pagine del diagramma saranno stampate. |
+| [PageSize](../../aspose.diagram.saving/renderingsaveoptions/pagesize/) { get; set; } | Ottiene o imposta la dimensione della pagina per le immagini generate. Può essere [`PageSize`](../pagesize/) o null. |
+| [SaveForegroundPagesOnly](../../aspose.diagram.saving/printsaveoptions/saveforegroundpagesonly/) { get; set; } | Specifica se verranno stampate tutte le pagine o solo il primo piano. |
+| virtual [SaveFormat](../../aspose.diagram.saving/saveoptions/saveformat/) { get; set; } | Specifica il formato in cui il documento verrà salvato se viene utilizzato questo oggetto di opzioni di salvataggio. |
+| [Shapes](../../aspose.diagram.saving/renderingsaveoptions/shapes/) { get; set; } | Ottiene o imposta le forme da renderizzare. Il conteggio predefinito è 0. |
+| [WarningCallback](../../aspose.diagram.saving/saveoptions/warningcallback/) { get; set; } | Ottiene o imposta il callback di avviso. |
 
-### Guarda anche
+### Vedi anche
 
 * class [RenderingSaveOptions](../renderingsaveoptions/)
-* spazio dei nomi [Aspose.Diagram.Saving](../../aspose.diagram.saving/)
-* assemblea [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.Saving](../../aspose.diagram.saving/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

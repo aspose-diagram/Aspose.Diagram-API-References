@@ -1,56 +1,55 @@
 ---
-title: ShapePlaceStyleValue
-second_title: Aspose.Diagram per riferimento API .NET
-description: Determina lo stile di posizionamento per i bambini.
+title: "Enum ShapePlaceStyleValue"
+second_title: "Riferimento API di Aspose.Diagram per .NET"
+description: "Aspose.Diagram.ShapePlaceStyleValue enum. Determina lo stile di posizionamento per i figli"
 type: docs
-weight: 3640
 url: /it/net/aspose.diagram/shapeplacestylevalue/
 ---
 ## ShapePlaceStyleValue enumeration
 
-Determina lo stile di posizionamento per i bambini.
+Determina lo stile di posizionamento per i figli.
 
 ```csharp
 public enum ShapePlaceStyleValue
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| PlaceDefault | `0` | Luogo predefinito. |
+| PlaceDefault | `0` | Posizionamento predefinito. |
 | PlaceTopToBottom | `1` | Posiziona dall'alto verso il basso. |
 | PlaceToRight | `2` | Posiziona a destra. |
-| PlaceRadial | `3` | Posiziona radiale. |
+| PlaceRadial | `3` | Posiziona radialmente. |
 | PlaceBottomToTop | `4` | Posiziona dal basso verso l'alto. |
 | PlaceRightToLeft | `5` | Posiziona da destra a sinistra. |
-| PlaceCircular | `6` | Posiziona circolare. |
-| PlaceCompactDownRight | `7` | Posiziona il compatto in basso a destra. |
-| PlaceCompactRightDown | `8` | Posiziona il compatto proprio in basso. |
-| PlaceCompactRightUp | `9` | Posiziona il compatto verso l'alto. |
-| PlaceCompactUpRight | `10` | Posiziona il compatto in alto a destra. |
-| PlaceCompactUpLeft | `11` | Posiziona il compatto in alto a sinistra. |
-| PlaceCompactLeftUp | `12` | Posiziona il compatto a sinistra in alto. |
-| PlaceCompactLeftDown | `13` | Posiziona il compatto a sinistra in basso. |
-| PlaceCompactDownLeft | `14` | Posiziona il compatto in basso a sinistra. |
-| PlaceParentDefault | `15` | Posiziona il genitore predefinito. |
-| PlaceHierarchyTopToBottomLeft | `16` | Posiziona la gerarchia dall'alto verso il basso a sinistra. |
-| PlaceHierarchyTopToBottomCenter | `17` | Posiziona la gerarchia dall'alto verso il basso al centro. |
-| PlaceHierarchyTopToBottomRight | `18` | Posiziona la gerarchia dall'alto in basso a destra. |
-| PlaceHierarchyBottomToLeft | `19` | Posiziona la gerarchia in basso a sinistra. |
-| PlaceHierarchyBottomToCenter | `20` | Posiziona la gerarchia dal basso al centro. |
-| PlaceHierarchyBottomToRight | `21` | Posiziona la gerarchia in basso a destra. |
-| PlaceHierarchyLeftToRightTop | `22` | Posiziona la gerarchia da sinistra a destra in alto. |
-| PlaceHierarchyLeftToRightMiddle | `23` | Posiziona la gerarchia da sinistra a destra al centro. |
-| PlaceHierarchyLeftToRightBottom | `24` | posiziona la gerarchia da sinistra a destra in basso. |
-| PlaceHierarchyRightToLeftTop | `25` | Posiziona la gerarchia da destra a sinistra in alto. |
-| PlaceHierarchyRightToLeftMiddle | `26` | Posiziona la gerarchia da destra a sinistra in alto. |
-| PlaceHierarchyRightToLeftBottom | `27` | Posiziona la gerarchia da destra a sinistra in basso. |
+| PlaceCircular | `6` | Posiziona in modo circolare. |
+| PlaceCompactDownRight | `7` | Posiziona compatto verso il basso a destra. |
+| PlaceCompactRightDown | `8` | Posiziona compatto verso destra in basso. |
+| PlaceCompactRightUp | `9` | Posiziona compatto in alto a destra. |
+| PlaceCompactUpRight | `10` | Posiziona compatto in alto a destra. |
+| PlaceCompactUpLeft | `11` | Posiziona compatto in alto a sinistra. |
+| PlaceCompactLeftUp | `12` | Posiziona compatto a sinistra in alto. |
+| PlaceCompactLeftDown | `13` | Posiziona compatto a sinistra in basso. |
+| PlaceCompactDownLeft | `14` | Posiziona compatto in basso a sinistra. |
+| PlaceParentDefault | `15` | Posiziona genitore predefinito. |
+| PlaceHierarchyTopToBottomLeft | `16` | Posiziona gerarchia dall'alto al basso a sinistra. |
+| PlaceHierarchyTopToBottomCenter | `17` | Posiziona gerarchia dall'alto al basso al centro. |
+| PlaceHierarchyTopToBottomRight | `18` | Posiziona gerarchia dall'alto al basso a destra. |
+| PlaceHierarchyBottomToLeft | `19` | Posiziona gerarchia dal basso a sinistra. |
+| PlaceHierarchyBottomToCenter | `20` | Posiziona gerarchia dal basso al centro. |
+| PlaceHierarchyBottomToRight | `21` | Posiziona gerarchia dal basso a destra. |
+| PlaceHierarchyLeftToRightTop | `22` | Posiziona gerarchia da sinistra a destra in alto. |
+| PlaceHierarchyLeftToRightMiddle | `23` | Posiziona gerarchia da sinistra a destra al centro. |
+| PlaceHierarchyLeftToRightBottom | `24` | posiziona gerarchia da sinistra a destra in basso. |
+| PlaceHierarchyRightToLeftTop | `25` | Posiziona gerarchia da destra a sinistra in alto. |
+| PlaceHierarchyRightToLeftMiddle | `26` | Posiziona gerarchia da destra a sinistra in alto. |
+| PlaceHierarchyRightToLeftBottom | `27` | Posiziona gerarchia da destra a sinistra in basso. |
 | Undefined | `28` | Non definito. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Diagram](../../aspose.diagram/)
-* assemblea [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
