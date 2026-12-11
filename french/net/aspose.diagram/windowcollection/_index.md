@@ -1,9 +1,8 @@
 ---
-title: WindowCollection
-second_title: Référence de l'API Aspose.Diagram pour .NET
-description: Collection de fenêtres.
+title: "Classe WindowCollection"
+second_title: "Référence de l'API Aspose.Diagram pour .NET"
+description: "Aspose.Diagram.WindowCollection classe. Collection de fenêtres"
 type: docs
-weight: 4400
 url: /fr/net/aspose.diagram/windowcollection/
 ---
 ## WindowCollection class
@@ -11,32 +10,57 @@ url: /fr/net/aspose.diagram/windowcollection/
 Collection de fenêtres.
 
 ```csharp
-public class WindowCollection : Collection
+public class WindowCollection : Collection<Window>
 ```
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [ClientHeight](../../aspose.diagram/windowcollection/clientheight/) { get; set; } | Facultatif int. |
-| [ClientWidth](../../aspose.diagram/windowcollection/clientwidth/) { get; set; } | Facultatif int. |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Obtient le nombre d'éléments réellement contenus dans la collection. |
-| [Item](../../aspose.diagram/windowcollection/item/) { get; } | Obtient l'élément à l'index spécifié. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [ClientHeight](../../aspose.diagram/windowcollection/clientheight/) { get; set; } | Entier optionnel. |
+| [ClientWidth](../../aspose.diagram/windowcollection/clientwidth/) { get; set; } | Entier optionnel. |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Add](../../aspose.diagram/windowcollection/add/)(Window) | Ajouter la fenêtre dans la collection. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Supprime tous les éléments de la collection. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Prend en charge une itération simple sur une collection non générique. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Existe-t-il un élément dans la collection. |
-| [Remove](../../aspose.diagram/windowcollection/remove/)(Window) | Supprimer la fenêtre de la collection. |
+| [Add](../../aspose.diagram/windowcollection/add/)(Window) | Ajoutez la fenêtre dans la collection. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Window) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Window, IComparer&lt;Window&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, Window, IComparer&lt;Window&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(Window) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Window[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Window[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, Window[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;Window&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;Window&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;Window&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;Window&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;Window&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;Window&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;Window&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;Window&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;Window&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;Window&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Window) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Window, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Window, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Window) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Window, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Window, int, int) |  |
+| [Remove](../../aspose.diagram/windowcollection/remove/)(Window) | Supprimez la fenêtre de la collection. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
-### Voir également
+### Voir aussi
 
-* class [Collection](../collection/)
-* espace de noms [Aspose.Diagram](../../aspose.diagram/)
-* Assemblée [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [Window](../window/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

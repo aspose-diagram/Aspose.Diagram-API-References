@@ -1,85 +1,84 @@
 ---
-title: ConnectShapesViaConnector
-second_title: Référence de l'API Aspose.Diagram pour .NET
-description: Connecter les formes via le connecteur.
+title: "Page.ConnectShapesViaConnector"
+second_title: "Référence de l'API Aspose.Diagram pour .NET"
+description: "Méthode Page. Connecter les formes via un connecteur"
 type: docs
-weight: 280
 url: /fr/net/aspose.diagram/page/connectshapesviaconnector/
 ---
 ## ConnectShapesViaConnector(Shape, ConnectionPointPlace, Shape, ConnectionPointPlace, Shape) {#connectshapesviaconnector}
 
-Connecter les formes via le connecteur.
+Connecte les formes via un connecteur.
 
 ```csharp
 public void ConnectShapesViaConnector(Shape shapeFrom, ConnectionPointPlace placeFrom, 
     Shape shapeTo, ConnectionPointPlace placeTo, Shape connector)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| shapeFrom | Shape | La forme où commence le connecteur[`Shape`](../../shape/). |
-| placeFrom | ConnectionPointPlace | L'emplacement sur la première forme où le connecteur sera connecté[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| shapeTo | Shape | La forme où le connecteur se termine[`Shape`](../../shape/). |
-| placeTo | ConnectionPointPlace | L'emplacement sur la deuxième forme où le connecteur sera connecté[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| connector | Shape | La forme avec le type Connecteur dynamique[`Shape`](../../shape/). |
+| shapeFrom | Shape | La forme où le connecteur commence [`Shape`](../../shape/). |
+| placeFrom | ConnectionPointPlace | L'emplacement sur la première forme où le connecteur sera connecté [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| shapeTo | Shape | La forme où le connecteur se termine [`Shape`](../../shape/). |
+| placeTo | ConnectionPointPlace | L'emplacement sur la deuxième forme où le connecteur sera connecté [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| connector | Shape | La forme de type Connecteur dynamique [`Shape`](../../shape/). |
 
-### Voir également
+### Voir aussi
 
 * class [Shape](../../shape/)
 * enum [ConnectionPointPlace](../../../aspose.diagram.manipulation/connectionpointplace/)
 * class [Page](../)
-* espace de noms [Aspose.Diagram](../../page/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## ConnectShapesViaConnector(long, ConnectionPointPlace, long, ConnectionPointPlace, long) {#connectshapesviaconnector_1}
 
-Connecter les formes via le connecteur.
+Connecte les formes via un connecteur.
 
 ```csharp
 public void ConnectShapesViaConnector(long shapeFromId, ConnectionPointPlace placeFrom, 
     long shapeToId, ConnectionPointPlace placeTo, long connectorId)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| shapeFromId | Int64 | L'ID de la forme où commence le connecteur[`Shape`](../../shape/). |
-| placeFrom | ConnectionPointPlace | L'emplacement sur la première forme où le connecteur sera connecté[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| shapeToId | Int64 | L'ID de la forme où se termine le connecteur[`Shape`](../../shape/). |
-| placeTo | ConnectionPointPlace | L'emplacement sur la deuxième forme où le connecteur sera connecté[`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
-| connectorId | Int64 | L'ID de la forme avec le type Connecteur dynamique[`Shape`](../../shape/). |
+| shapeFromId | Int64 | L'ID de la forme où le connecteur commence [`Shape`](../../shape/). |
+| placeFrom | ConnectionPointPlace | L'emplacement sur la première forme où le connecteur sera connecté [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| shapeToId | Int64 | L'ID de la forme où le connecteur se termine [`Shape`](../../shape/). |
+| placeTo | ConnectionPointPlace | L'emplacement sur la deuxième forme où le connecteur sera connecté [`ConnectionPointPlace`](../../../aspose.diagram.manipulation/connectionpointplace/). |
+| connectorId | Int64 | L'ID de la forme de type connecteur dynamique [`Shape`](../../shape/). |
 
-### Voir également
+### Voir aussi
 
 * enum [ConnectionPointPlace](../../../aspose.diagram.manipulation/connectionpointplace/)
 * class [Page](../)
-* espace de noms [Aspose.Diagram](../../page/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## ConnectShapesViaConnector(long, string, long, string, long) {#connectshapesviaconnector_2}
 
-Connecter les formes via le connecteur.
+Connecte les formes via un connecteur.
 
 ```csharp
 public void ConnectShapesViaConnector(long shapeFromId, string fromConnectionName, long shapeToId, 
     string toConnectionName, long connectorId)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| shapeFromId | Int64 | L'ID de la forme où commence le connecteur[`Shape`](../../shape/). |
-| fromConnectionName | String | Le nom de la connexion sur la première forme où le connecteur sera connecté. |
-| shapeToId | Int64 | L'ID de la forme où se termine le connecteur[`Shape`](../../shape/). |
-| toConnectionName | String | Le nom de la connexion sur la deuxième forme où le connecteur sera connecté. |
-| connectorId | Int64 | L'ID de la forme avec le type Connecteur dynamique[`Shape`](../../shape/). |
+| shapeFromId | Int64 | L'ID de la forme où le connecteur commence [`Shape`](../../shape/). |
+| fromConnectionName | Chaîne | Le nom de connexion sur la première forme où le connecteur sera connecté. |
+| shapeToId | Int64 | L'ID de la forme où le connecteur se termine [`Shape`](../../shape/). |
+| toConnectionName | Chaîne | Le nom de connexion sur la deuxième forme où le connecteur sera connecté. |
+| connectorId | Int64 | L'ID de la forme de type connecteur dynamique [`Shape`](../../shape/). |
 
-### Voir également
+### Voir aussi
 
 * class [Page](../)
-* espace de noms [Aspose.Diagram](../../page/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../page/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

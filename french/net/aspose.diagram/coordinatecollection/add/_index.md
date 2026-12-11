@@ -1,279 +1,278 @@
 ---
-title: Add
-second_title: Référence de l'API Aspose.Diagram pour .NET
-description: Ajouter lobjet Coordinate dans la collection.
+title: "CoordinateCollection.Add"
+second_title: "Référence de l'API Aspose.Diagram pour .NET"
+description: "Méthode CoordinateCollection. Ajoute l'objet Coordinate dans la collection"
 type: docs
-weight: 170
 url: /fr/net/aspose.diagram/coordinatecollection/add/
 ---
 ## Add(Coordinate) {#add_1}
 
-Ajouter l'objet Coordinate dans la collection.
+Ajoute l'objet Coordinate dans la collection.
 
 ```csharp
 public int Add(Coordinate item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(MoveTo) {#add_6}
 
-Ajouter l'objet MoveTo dans la collection.
+Ajoute l'objet MoveTo dans la collection.
 
 ```csharp
 public int Add(MoveTo item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(LineTo) {#add_5}
 
-Ajouter l'objet LineTo dans la collection.
+Ajoute l'objet LineTo dans la collection.
 
 ```csharp
 public int Add(LineTo item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(ArcTo) {#add}
 
-Ajouter l'objet ArcTo dans la collection.
+Ajoute l'objet ArcTo dans la collection.
 
 ```csharp
 public int Add(ArcTo item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(InfiniteLine) {#add_4}
 
-Ajouter l'objet InfiniteLine dans la collection.
+Ajoute l'objet InfiniteLine dans la collection.
 
 ```csharp
 public int Add(InfiniteLine item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(Ellipse) {#add_2}
 
-Ajouter l'objet Ellipse dans la collection.
+Ajoute l'objet Ellipse dans la collection.
 
 ```csharp
 public int Add(Ellipse item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(EllipticalArcTo) {#add_3}
 
-Ajouter l'objet EllipticalArcTo dans la collection.
+Ajoute l'objet EllipticalArcTo dans la collection.
 
 ```csharp
 public int Add(EllipticalArcTo item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(SplineStart) {#add_15}
 
-Ajouter l'objet SplineStart dans la collection.
+Ajoutez l'objet SplineStart dans la collection.
 
 ```csharp
 public int Add(SplineStart item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(SplineKnot) {#add_14}
 
-Ajouter l'objet SplineKnot dans la collection.
+Ajoutez l'objet SplineKnot dans la collection.
 
 ```csharp
 public int Add(SplineKnot item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(PolylineTo) {#add_8}
 
-Ajouter l'objet PolylineTo dans la collection.
+Ajoute l'objet PolylineTo dans la collection.
 
 ```csharp
 public int Add(PolylineTo item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(NURBSTo) {#add_7}
 
-Ajouter l'objet NURBSTo dans la collection.
+Ajoute l'objet NURBSTo dans la collection.
 
 ```csharp
 public int Add(NURBSTo item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelCubBezTo) {#add_9}
 
-Ajouter l'objet RelCubBezTo dans la collection.
+Ajoutez l'objet RelCubBezTo dans la collection.
 
 ```csharp
 public int Add(RelCubBezTo item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelQuadBezTo) {#add_13}
 
-Ajouter l'objet RelQuadBezTo dans la collection.
+Ajoutez l'objet RelQuadBezTo dans la collection.
 
 ```csharp
 public int Add(RelQuadBezTo item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelMoveTo) {#add_12}
 
-Ajouter l'objet RelMoveTo dans la collection.
+Ajoutez l'objet RelMoveTo dans la collection.
 
 ```csharp
 public int Add(RelMoveTo item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelLineTo) {#add_11}
 
-Ajouter l'objet RelLineTo dans la collection.
+Ajoutez l'objet RelLineTo dans la collection.
 
 ```csharp
 public int Add(RelLineTo item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelEllipticalArcTo) {#add_10}
 
-Ajouter l'objet RelEllipticalArcTo dans la collection.
+Ajoutez l'objet RelEllipticalArcTo dans la collection.
 
 ```csharp
 public int Add(RelEllipticalArcTo item)
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* espace de noms [Aspose.Diagram](../../coordinatecollection/)
-* Assemblée [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

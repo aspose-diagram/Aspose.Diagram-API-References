@@ -1,9 +1,8 @@
 ---
-title: DataColumnCollection
-second_title: Référence de l'API Aspose.Diagram pour .NET
-description: Collection DataColumn.
+title: "Classe DataColumnCollection"
+second_title: "Référence de l'API Aspose.Diagram pour .NET"
+description: "Classe Aspose.Diagram.DataColumnCollection. Collection de DataColumn"
 type: docs
-weight: 1110
 url: /fr/net/aspose.diagram/datacolumncollection/
 ---
 ## DataColumnCollection class
@@ -11,32 +10,57 @@ url: /fr/net/aspose.diagram/datacolumncollection/
 Collection DataColumn.
 
 ```csharp
-public class DataColumnCollection : Collection
+public class DataColumnCollection : Collection<DataColumn>
 ```
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Obtient le nombre d'éléments réellement contenus dans la collection. |
-| [Item](../../aspose.diagram/datacolumncollection/item/) { get; } | Obtient l'élément à l'index spécifié. |
-| [SortAsc](../../aspose.diagram/datacolumncollection/sortasc/) { get; set; } | S'il faut trier la colonne SortColumn dans l'ordre croissant (1) ou décroissant (0). |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
+| [SortAsc](../../aspose.diagram/datacolumncollection/sortasc/) { get; set; } | Indique s'il faut trier la colonne SortColumn en ordre croissant (1) ou décroissant (0). |
 | [SortColumn](../../aspose.diagram/datacolumncollection/sortcolumn/) { get; set; } | La colonne sur laquelle trier les données. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Add](../../aspose.diagram/datacolumncollection/add/)(DataColumn) | Ajouter la dataColumn dans la collection. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Supprime tous les éléments de la collection. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Prend en charge une itération simple sur une collection non générique. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Existe-t-il un élément dans la collection. |
-| [Remove](../../aspose.diagram/datacolumncollection/remove/)(DataColumn) | Supprimer la dataColumn de la collection. |
+| [Add](../../aspose.diagram/datacolumncollection/add/)(DataColumn) | Ajouter le dataColumn à la collection. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataColumn) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(DataColumn, IComparer&lt;DataColumn&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, DataColumn, IComparer&lt;DataColumn&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(DataColumn) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataColumn[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(DataColumn[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, DataColumn[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;DataColumn&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;DataColumn&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;DataColumn&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;DataColumn&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;DataColumn&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;DataColumn&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;DataColumn&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;DataColumn&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;DataColumn&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;DataColumn&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataColumn) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataColumn, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(DataColumn, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataColumn) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataColumn, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(DataColumn, int, int) |  |
+| [Remove](../../aspose.diagram/datacolumncollection/remove/)(DataColumn) | Supprimer le dataColumn de la collection. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
-### Voir également
+### Voir aussi
 
-* class [Collection](../collection/)
-* espace de noms [Aspose.Diagram](../../aspose.diagram/)
-* Assemblée [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [DataColumn](../datacolumn/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

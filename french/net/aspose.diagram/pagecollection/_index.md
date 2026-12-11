@@ -1,43 +1,67 @@
 ---
-title: PageCollection
-second_title: Référence de l'API Aspose.Diagram pour .NET
-description: Collection de pages.
+title: "Classe PageCollection"
+second_title: "Référence de l'API Aspose.Diagram pour .NET"
+description: "Classe Aspose.Diagram.PageCollection. Collection de pages"
 type: docs
-weight: 2500
 url: /fr/net/aspose.diagram/pagecollection/
 ---
 ## PageCollection class
 
-Collection de pages.
+Collection Page.
 
 ```csharp
-public class PageCollection : Collection, IDisposable
+public class PageCollection : Collection<Page>, IDisposable
 ```
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Obtient le nombre d'éléments réellement contenus dans la collection. |
-| [Item](../../aspose.diagram/pagecollection/item/) { get; } | Obtient l'élément à l'index spécifié. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Add](../../aspose.diagram/pagecollection/add/)(Page) | Ajouter la page dans la collection. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Supprime tous les éléments de la collection. |
-| [Dispose](../../aspose.diagram/pagecollection/dispose/)() | Effectue des tâches définies par l'application associées à la libération, à la libération ou à la réinitialisation des ressources non gérées. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Prend en charge une itération simple sur une collection non générique. |
+| [Add](../../aspose.diagram/pagecollection/add/)(Page) | Ajoutez la page dans la collection. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Page) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(Page, IComparer&lt;Page&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, Page, IComparer&lt;Page&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(Page) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Page[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(Page[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, Page[], int, int) |  |
+| [Dispose](../../aspose.diagram/pagecollection/dispose/)() | Effectue les tâches définies par l'application associées à la libération, la remise ou la réinitialisation des ressources non gérées. |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;Page&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;Page&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;Page&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;Page&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;Page&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;Page&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;Page&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;Page&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;Page&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;Page&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
 | [GetPage](../../aspose.diagram/pagecollection/getpage/#getpage)(int) | Obtient l'élément à l'ID spécifié. |
 | [GetPage](../../aspose.diagram/pagecollection/getpage/#getpage_1)(string) | Obtient l'élément au nom spécifié. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Existe-t-il un élément dans la collection. |
-| [Remove](../../aspose.diagram/pagecollection/remove/)(Page) | Supprimer la page de la collection. |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Page) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Page, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(Page, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Page) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Page, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(Page, int, int) |  |
+| [Remove](../../aspose.diagram/pagecollection/remove/)(Page) | Supprimez la page de la collection. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
-### Voir également
+### Voir aussi
 
-* class [Collection](../collection/)
-* espace de noms [Aspose.Diagram](../../aspose.diagram/)
-* Assemblée [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [Page](../page/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
