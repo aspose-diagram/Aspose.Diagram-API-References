@@ -1,9 +1,8 @@
 ---
-title: Print
-second_title: .NET API 참조용 Aspose.Diagram
-description: 전체 문서를 기본 프린터로 인쇄합니다.
+title: "Diagram.Print"
+second_title: "Aspose.Diagram용 .NET API 참조"
+description: "Diagram 메서드. 전체 문서를 기본 프린터로 인쇄합니다."
 type: docs
-weight: 400
 url: /ko/net/aspose.diagram/diagram/print/
 ---
 ## Print(PrintSaveOptions) {#print_1}
@@ -14,16 +13,16 @@ url: /ko/net/aspose.diagram/diagram/print/
 public void Print(PrintSaveOptions options)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| options | PrintSaveOptions | 인쇄 옵션. |
+| 옵션 | PrintSaveOptions | 인쇄 옵션. |
 
-### 또한보십시오
+### 또 보기
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* 네임스페이스 [Aspose.Diagram](../../diagram/)
-* 집회 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -35,111 +34,94 @@ public void Print(PrintSaveOptions options)
 public void Print()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Diagram](../)
-* 네임스페이스 [Aspose.Diagram](../../diagram/)
-* 집회 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string) {#print_6}
 
-표준(사용자 인터페이스 없음) 인쇄 컨트롤러를 사용하여 전체 문서를 지정된 프린터로 인쇄합니다.
+표준(사용자 인터페이스 없음) 인쇄 컨트롤러를 사용하여 지정된 프린터에 전체 문서를 인쇄합니다.
 
 ```csharp
 public void Print(string printerName)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| printerName | String | 프린터의 이름입니다. Null일 수 있습니다. |
+| printerName | 문자열 | 프린터 이름. Null일 수 있습니다 |
 
-### 비고
+## 비고
 
 printerName이 Null이거나 비어 있으면 기본 프린터가 사용됩니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [Diagram](../)
-* 네임스페이스 [Aspose.Diagram](../../diagram/)
-* 집회 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string, PrintSaveOptions) {#print_7}
 
-표준(사용자 인터페이스 없음) 인쇄 컨트롤러를 사용하여 전체 문서를 지정된 프린터로 인쇄합니다.
+표준(사용자 인터페이스 없음) 인쇄 컨트롤러를 사용하여 지정된 프린터에 전체 문서를 인쇄합니다.
 
 ```csharp
 public void Print(string printerName, PrintSaveOptions options)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| printerName | String | 프린터의 이름입니다. Null일 수 있습니다. |
-| options | PrintSaveOptions | 인쇄 옵션. |
+| printerName | 문자열 | 프린터 이름. Null일 수 있습니다 |
+| 옵션 | PrintSaveOptions | 인쇄 옵션. |
 
-### 비고
+## 비고
 
 printerName이 Null이거나 비어 있으면 기본 프린터가 사용됩니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* 네임스페이스 [Aspose.Diagram](../../diagram/)
-* 집회 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings, PrintSaveOptions) {#print_3}
 
-표준(사용자 인터페이스 없음) 인쇄 컨트롤러를 사용하여 지정된 프린터 설정에 따라 문서를 인쇄합니다.
-
 ```csharp
 public void Print(PrinterSettings printerSettings, PrintSaveOptions options)
 ```
 
-| 모수 | 유형 | 설명 |
-| --- | --- | --- |
-| printerSettings | PrinterSettings | 사용할 프린터 설정입니다. |
-| options | PrintSaveOptions | 인쇄 옵션. |
+| 매개변수 | 설명 |
+| --- | --- |
+| 옵션 | 인쇄 옵션. |
 
-### 비고
-
-System.Drawing.Printing.PrinterSettings 개체를 사용하면 인쇄할 프린터, 인쇄할 페이지 범위 및 기타 옵션을 지정할 수 있습니다.
-
-### 또한보십시오
+### 또 보기
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* 네임스페이스 [Aspose.Diagram](../../diagram/)
-* 집회 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings) {#print_2}
 
-표준(사용자 인터페이스 없음) 인쇄 컨트롤러를 사용하여 지정된 프린터 설정에 따라 문서를 인쇄합니다.
-
 ```csharp
 public void Print(PrinterSettings printerSettings)
 ```
 
-| 모수 | 유형 | 설명 |
-| --- | --- | --- |
-| printerSettings | PrinterSettings | 사용할 프린터 설정입니다. |
-
-### 비고
-
-System.Drawing.Printing.PrinterSettings 개체를 사용하면 인쇄할 프린터, 인쇄할 페이지 범위 및 기타 옵션을 지정할 수 있습니다.
-
-### 또한보십시오
+### 또 보기
 
 * class [Diagram](../)
-* 네임스페이스 [Aspose.Diagram](../../diagram/)
-* 집회 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -151,18 +133,18 @@ System.Drawing.Printing.PrinterSettings 개체를 사용하면 인쇄할 프린�
 public void Print(PrinterSettings printerSettings, string documentName, PrintSaveOptions options)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| printerSettings | PrinterSettings | 사용할 프린터 설정입니다. |
-| documentName | String | 문서를 인쇄하는 동안 표시할 문서 이름(예: 인쇄 상태 대화 상자 또는 프린터 대기열). |
-| options | PrintSaveOptions | 인쇄 옵션. |
+| printerSettings | PrinterSettings | 사용할 프린터 설정. |
+| documentName | 문자열 | 문서를 인쇄하는 동안 표시할 문서 이름(예: 인쇄 상태 대화 상자 또는 프린터 대기열). |
+| 옵션 | PrintSaveOptions | 인쇄 옵션. |
 
-### 또한보십시오
+### 또 보기
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* 네임스페이스 [Aspose.Diagram](../../diagram/)
-* 집회 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -174,16 +156,16 @@ public void Print(PrinterSettings printerSettings, string documentName, PrintSav
 public void Print(PrinterSettings printerSettings, string documentName)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| printerSettings | PrinterSettings | 사용할 프린터 설정입니다. |
-| documentName | String | 문서를 인쇄하는 동안 표시할 문서 이름(예: 인쇄 상태 대화 상자 또는 프린터 대기열). |
+| printerSettings | PrinterSettings | 사용할 프린터 설정. |
+| documentName | 문자열 | 문서를 인쇄하는 동안 표시할 문서 이름(예: 인쇄 상태 대화 상자 또는 프린터 대기열). |
 
-### 또한보십시오
+### 또 보기
 
 * class [Diagram](../)
-* 네임스페이스 [Aspose.Diagram](../../diagram/)
-* 집회 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -195,18 +177,18 @@ public void Print(PrinterSettings printerSettings, string documentName)
 public void Print(string printerName, string documentName, PrintSaveOptions options)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| printerName | String | 프린터의 이름입니다. Null일 수 있습니다. |
-| documentName | String | 문서를 인쇄하는 동안 표시할 문서 이름(예: 인쇄 상태 대화 상자 또는 프린터 대기열). |
-| options | PrintSaveOptions | 인쇄 옵션. |
+| printerName | 문자열 | 프린터 이름. Null일 수 있습니다 |
+| documentName | 문자열 | 문서를 인쇄하는 동안 표시할 문서 이름(예: 인쇄 상태 대화 상자 또는 프린터 대기열). |
+| 옵션 | PrintSaveOptions | 인쇄 옵션. |
 
-### 또한보십시오
+### 또 보기
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* 네임스페이스 [Aspose.Diagram](../../diagram/)
-* 집회 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -218,15 +200,15 @@ public void Print(string printerName, string documentName, PrintSaveOptions opti
 public void Print(string printerName, string documentName)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| printerName | String | 프린터의 이름입니다. Null일 수 있습니다. |
-| documentName | String | 문서를 인쇄하는 동안 표시할 문서 이름(예: 인쇄 상태 대화 상자 또는 프린터 대기열). |
+| printerName | 문자열 | 프린터 이름. Null일 수 있습니다 |
+| documentName | 문자열 | 문서를 인쇄하는 동안 표시할 문서 이름(예: 인쇄 상태 대화 상자 또는 프린터 대기열). |
 
-### 또한보십시오
+### 또 보기
 
 * class [Diagram](../)
-* 네임스페이스 [Aspose.Diagram](../../diagram/)
-* 집회 [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
