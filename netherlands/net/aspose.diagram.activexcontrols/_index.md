@@ -1,51 +1,50 @@
 ---
-title: Aspose.Diagram.ActiveXControls
-second_title: Aspose.Diagram voor .NET API-referentie
-description: 
+title: "Aspose.Diagram.ActiveXControls"
+second_title: "Aspose.Diagram voor .NET API-referentie"
+description: "De Aspose.Diagram.ActiveXControls namespace biedt klassen die het mogelijk maken om ActiveXControl te tekenen en te benaderen"
 type: docs
-weight: 20
 url: /nl/net/aspose.diagram.activexcontrols/
 ---
-
+De **Aspose.Diagram.ActiveXControls** namespace biedt klassen die het mogelijk maken om ActiveXControl te tekenen en te benaderen.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [ActiveXControl](./activexcontrol/) | Vertegenwoordigt het ActiveX-besturingselement. |
-| [ActiveXControlBase](./activexcontrolbase/) | Vertegenwoordigt het ActiveX-besturingselement. |
-| [CheckBoxActiveXControl](./checkboxactivexcontrol/) | Vertegenwoordigt een CheckBox ActiveX-besturingselement. |
-| [ComboBoxActiveXControl](./comboboxactivexcontrol/) | Vertegenwoordigt een ComboBox ActiveX-besturingselement. |
-| [CommandButtonActiveXControl](./commandbuttonactivexcontrol/) | Vertegenwoordigt een opdrachtknop. |
-| [ImageActiveXControl](./imageactivexcontrol/) | Vertegenwoordigt het afbeeldingsbesturingselement. |
-| [LabelActiveXControl](./labelactivexcontrol/) | Vertegenwoordigt het label ActiveX-besturingselement. |
-| [ListBoxActiveXControl](./listboxactivexcontrol/) | Vertegenwoordigt een ListBox ActiveX-besturingselement. |
-| [RadioButtonActiveXControl](./radiobuttonactivexcontrol/) | Vertegenwoordigt een RadioButton ActiveX-besturingselement. |
-| [ScrollBarActiveXControl](./scrollbaractivexcontrol/) | Vertegenwoordigt het ScrollBar-besturingselement. |
-| [SpinButtonActiveXControl](./spinbuttonactivexcontrol/) | Vertegenwoordigt het SpinButton-besturingselement. |
-| [TextBoxActiveXControl](./textboxactivexcontrol/) | Vertegenwoordigt een ActiveX-besturingselement in een tekstvak. |
-| [ToggleButtonActiveXControl](./togglebuttonactivexcontrol/) | Vertegenwoordigt een ToggleButton ActiveX-besturingselement. |
-| [UnknownControl](./unknowncontrol/) | Controle onbekend. |
-## Opsomming
+| [ActiveXControl](./activexcontrol/) | Stelt de ActiveX‑control voor. |
+| [ActiveXControlBase](./activexcontrolbase/) | Stelt de ActiveX‑control voor. |
+| [CheckBoxActiveXControl](./checkboxactivexcontrol/) | Stelt een CheckBox‑ActiveX‑control voor. |
+| [ComboBoxActiveXControl](./comboboxactivexcontrol/) | Stelt een ComboBox‑ActiveX‑control voor. |
+| [CommandButtonActiveXControl](./commandbuttonactivexcontrol/) | Stelt een opdrachtknop voor. |
+| [ImageActiveXControl](./imageactivexcontrol/) | Stelt de afbeelding‑control voor. |
+| [LabelActiveXControl](./labelactivexcontrol/) | Stelt de label‑ActiveX‑control voor. |
+| [ListBoxActiveXControl](./listboxactivexcontrol/) | Stelt een ListBox ActiveX-besturingselement voor. |
+| [RadioButtonActiveXControl](./radiobuttonactivexcontrol/) | Stelt een RadioButton ActiveX-besturingselement voor. |
+| [ScrollBarActiveXControl](./scrollbaractivexcontrol/) | Stelt het ScrollBar-besturingselement voor. |
+| [SpinButtonActiveXControl](./spinbuttonactivexcontrol/) | Stelt het SpinButton-besturingselement voor. |
+| [TextBoxActiveXControl](./textboxactivexcontrol/) | Stelt een tekstvak ActiveX-besturingselement voor. |
+| [ToggleButtonActiveXControl](./togglebuttonactivexcontrol/) | Stelt een ToggleButton ActiveX-besturingselement voor. |
+| [UnknownControl](./unknowncontrol/) | Onbekende besturingselement. |
+## Enumeratie
 
-| Opsomming | Beschrijving |
+| Enumeratie | Beschrijving |
 | --- | --- |
-| [ActiveXPersistenceType](./activexpersistencetype/) | Vertegenwoordigt de persistentiemethode om een ActiveX-besturingselement te behouden. |
-| [CheckValueType](./checkvaluetype/) | Vertegenwoordigt het controlewaardetype van het selectievakje. |
-| [ControlBorderType](./controlbordertype/) | Vertegenwoordigt het randtype van het ActiveX-besturingselement. |
-| [ControlCaptionAlignmentType](./controlcaptionalignmenttype/) | Vertegenwoordigt de positie van het bijschrift ten opzichte van het besturingselement. |
-| [ControlListStyle](./controlliststyle/) | Vertegenwoordigt de visuele weergave van de lijst in een ListBox of ComboBox. |
-| [ControlMatchEntryType](./controlmatchentrytype/) | Vertegenwoordigt hoe een ListBox of ComboBox zijn lijst doorzoekt terwijl de gebruiker typt. |
-| [ControlMousePointerType](./controlmousepointertype/) | Vertegenwoordigt het type pictogram dat wordt weergegeven als de muisaanwijzer voor het besturingselement. |
-| [ControlPictureAlignmentType](./controlpicturealignmenttype/) | Vertegenwoordigt de uitlijning van de afbeelding in het formulier of de afbeelding. |
-| [ControlPicturePositionType](./controlpicturepositiontype/) | Vertegenwoordigt de locatie van de afbeelding van het besturingselement ten opzichte van het bijschrift. |
-| [ControlPictureSizeMode](./controlpicturesizemode/) | Vertegenwoordigt hoe de afbeelding moet worden weergegeven. |
-| [ControlScrollBarType](./controlscrollbartype/) | Vertegenwoordigt het type schuifbalk. |
-| [ControlScrollOrientation](./controlscrollorientation/) | Vertegenwoordigt type schuiforiëntatie |
-| [ControlSpecialEffectType](./controlspecialeffecttype/) | Vertegenwoordigt het type speciaal effect. |
-| [ControlType](./controltype/) | Vertegenwoordigt alle typen ActiveX-besturingselementen. |
-| [DropButtonStyle](./dropbuttonstyle/) | Vertegenwoordigt het symbool dat wordt weergegeven op de neerzetknop. |
-| [InputMethodEditorMode](./inputmethodeditormode/) | Vertegenwoordigt de standaard runtime-modus van de Input Method Editor. |
-| [ShowDropButtonType](./showdropbuttontype/) | Geeft aan wanneer de neerzetknop moet worden weergegeven |
+| [ActiveXPersistenceType](./activexpersistencetype/) | Stelt de persistentiemethode voor om een ActiveX-besturingselement op te slaan. |
+| [CheckValueType](./checkvaluetype/) | Stelt het type controlewaarde van het selectievakje voor. |
+| [ControlBorderType](./controlbordertype/) | Stelt het type rand van het ActiveX-besturingselement voor. |
+| [ControlCaptionAlignmentType](./controlcaptionalignmenttype/) | Stelt de positie van het bijschrift ten opzichte van het besturingselement voor. |
+| [ControlListStyle](./controlliststyle/) | Stelt het visuele uiterlijk van de lijst in een ListBox of ComboBox voor. |
+| [ControlMatchEntryType](./controlmatchentrytype/) | Stelt in hoe een ListBox of ComboBox zijn lijst doorzoekt terwijl de gebruiker typt. |
+| [ControlMousePointerType](./controlmousepointertype/) | Stelt het type pictogram dat als muisaanwijzer voor het besturingselement wordt weergegeven voor. |
+| [ControlPictureAlignmentType](./controlpicturealignmenttype/) | Stelt de uitlijning van de afbeelding binnen het Formulier of de Afbeelding voor. |
+| [ControlPicturePositionType](./controlpicturepositiontype/) | Stelt de locatie van de afbeelding van het besturingselement ten opzichte van het bijschrift voor. |
+| [ControlPictureSizeMode](./controlpicturesizemode/) | Stelt in hoe de afbeelding wordt weergegeven. |
+| [ControlScrollBarType](./controlscrollbartype/) | Stelt het type schuifbalk voor. |
+| [ControlScrollOrientation](./controlscrollorientation/) | Stelt het type scrolloriëntatie voor |
+| [ControlSpecialEffectType](./controlspecialeffecttype/) | Stelt het type speciale effect voor. |
+| [ControlType](./controltype/) | Stelt alle typen ActiveX-besturingselementen voor. |
+| [DropButtonStyle](./dropbuttonstyle/) | Stelt het symbool voor dat op de vervolgkeuzeknop wordt weergegeven. |
+| [InputMethodEditorMode](./inputmethodeditormode/) | Stelt de standaard runtime-modus van de Input Method Editor voor. |
+| [ShowDropButtonType](./showdropbuttontype/) | Specificeert wanneer de vervolgkeuzeknop moet worden weergegeven |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

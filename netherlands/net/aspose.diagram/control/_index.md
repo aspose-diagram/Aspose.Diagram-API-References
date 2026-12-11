@@ -1,52 +1,51 @@
 ---
-title: Control
-second_title: Aspose.Diagram voor .NET API-referentie
-description: Bevat elementen voor de x en ycoördinaten van elke besturingsgreep die voor een vorm is gedefinieerd en elementen die specificeren hoe de besturingsgreep zich moet gedragen.
+title: "Klasse Control"
+second_title: "Aspose.Diagram voor .NET API-referentie"
+description: "Aspose.Diagram.Control klasse. Bevat elementen voor de x- en y-coördinaten van elk controlehandvat dat voor een vorm is gedefinieerd en elementen die de manier specificeren waarop het controlehandvat zich moet gedragen."
 type: docs
-weight: 1010
 url: /nl/net/aspose.diagram/control/
 ---
 ## Control class
 
-Bevat elementen voor de x- en y-coördinaten van elke besturingsgreep die voor een vorm is gedefinieerd, en elementen die specificeren hoe de besturingsgreep zich moet gedragen.
+Bevat elementen voor de x- en y-coördinaten van elk controlehandvat dat voor een vorm is gedefinieerd, en elementen die de manier specificeren waarop het controlehandvat zich moet gedragen.
 
 ```csharp
 public class Control : ICloneable
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Control](control/)() | Aannemer. |
+| [Control](control/)() | Constructor. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CanGlue](../../aspose.diagram/control/canglue/) { get; set; } | Bepaalt of een besturingsgreep aan andere vormen kan worden gelijmd. |
+| [CanGlue](../../aspose.diagram/control/canglue/) { get; set; } | Bepaalt of een controlehandvat aan andere vormen kan worden geplakt. |
 | [Del](../../aspose.diagram/control/del/) { get; set; } | Een vlag die aangeeft of het element lokaal is verwijderd. Een waarde van 1 geeft aan dat het element lokaal is verwijderd. |
 | [ID](../../aspose.diagram/control/id/) { get; set; } | De unieke ID van het element binnen het bovenliggende element. |
-| [IX](../../aspose.diagram/control/ix/) { get; set; } | De op nul gebaseerde index van het element binnen het bovenliggende element. |
+| [IX](../../aspose.diagram/control/ix/) { get; set; } | De nulgebaseerde index van het element binnen zijn bovenliggende element. |
 | [Name](../../aspose.diagram/control/name/) { get; set; } | De naam van het element. |
 | [NameU](../../aspose.diagram/control/nameu/) { get; set; } | De universele naam van het element. |
-| [Prompt](../../aspose.diagram/control/prompt/) { get; set; } | Prompt-element specificeert beschrijvende tekst die verschijnt als tooltip wanneer de muisaanwijzer wordt gepauzeerd boven de besturingsgreep van een vorm. |
-| [X](../../aspose.diagram/control/x/) { get; set; } | De x-coördinaat die de locatie van de besturingsgreep van een vorm aangeeft. |
-| [XCon](../../aspose.diagram/control/xcon/) { get; set; } | Specificeert het type gedrag dat de x-coördinaat van de besturingshendel vertoont nadat de hendel is verplaatst. |
-| [XDyn](../../aspose.diagram/control/xdyn/) { get; set; } | Specificeert de x-coördinaat voor het ankerpunt van een besturingshendel in lokale coördinaten. Het ankerpunt wordt gebruikt voor rubberbanding tijdens dynamiek. |
-| [Y](../../aspose.diagram/control/y/) { get; set; } | De y-coördinaat die de locatie van de besturingsgreep van een vorm aangeeft. |
-| [YCon](../../aspose.diagram/control/ycon/) { get; set; } | Specificeert het type gedrag dat de x-coördinaat van de besturingshendel vertoont nadat de hendel is verplaatst. |
-| [YDyn](../../aspose.diagram/control/ydyn/) { get; set; } | Specificeert de y-coördinaat voor het ankerpunt van een besturingsgreep in lokale coördinaten. Het ankerpunt wordt gebruikt voor rubberbanding tijdens dynamiek. |
+| [Prompt](../../aspose.diagram/control/prompt/) { get; set; } | Prompt-element specificeert beschrijvende tekst die verschijnt als een tooltip wanneer de muisaanwijzer boven het controlehandvat van een vorm wordt gehouden. |
+| [X](../../aspose.diagram/control/x/) { get; set; } | De x-coördinaat die de locatie van het controlehandvat van een vorm aangeeft. |
+| [XCon](../../aspose.diagram/control/xcon/) { get; set; } | Specificeert het type gedrag dat de x-coördinaat van het controlehandvat vertoont nadat het handvat is verplaatst. |
+| [XDyn](../../aspose.diagram/control/xdyn/) { get; set; } | Specificeert de x-coördinaat voor het ankerpunt van een controlehandvat in lokale coördinaten. Het ankerpunt wordt gebruikt voor rubberbanden tijdens dynamiek. |
+| [Y](../../aspose.diagram/control/y/) { get; set; } | De y-coördinaat die de locatie van het controlehandvat van een vorm aangeeft. |
+| [YCon](../../aspose.diagram/control/ycon/) { get; set; } | Specificeert het type gedrag dat de x-coördinaat van het controlehandvat vertoont nadat het handvat is verplaatst. |
+| [YDyn](../../aspose.diagram/control/ydyn/) { get; set; } | Specificeert de y-coördinaat voor het ankerpunt van een controlehandvat in lokale coördinaten. Het ankerpunt wordt gebruikt voor rubberbanden tijdens dynamiek. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Clone](../../aspose.diagram/control/clone/)() | Maakt diepe kopie van deze instantie. |
+| [Clone](../../aspose.diagram/control/clone/)() | Maakt een diepe kopie van deze instantie. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Diagram](../../aspose.diagram/)
-* montage [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

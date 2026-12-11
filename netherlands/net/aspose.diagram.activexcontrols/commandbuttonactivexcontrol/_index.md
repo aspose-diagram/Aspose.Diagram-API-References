@@ -1,14 +1,13 @@
 ---
-title: CommandButtonActiveXControl
-second_title: Aspose.Diagram voor .NET API-referentie
-description: Vertegenwoordigt een opdrachtknop.
+title: "Class CommandButtonActiveXControl"
+second_title: "Aspose.Diagram voor .NET API-referentie"
+description: "Aspose.Diagram.ActiveXControls.CommandButtonActiveXControl class. Geeft een opdrachtknop weer."
 type: docs
-weight: 100
 url: /nl/net/aspose.diagram.activexcontrols/commandbuttonactivexcontrol/
 ---
 ## CommandButtonActiveXControl class
 
-Vertegenwoordigt een opdrachtknop.
+Stelt een opdrachtknop voor.
 
 ```csharp
 public class CommandButtonActiveXControl : ActiveXControl
@@ -18,30 +17,30 @@ public class CommandButtonActiveXControl : ActiveXControl
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Accelerator](../../aspose.diagram.activexcontrols/commandbuttonactivexcontrol/accelerator/) { get; set; } | Haalt de versnellingssleutel voor de besturing op en stelt deze in. |
-| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Haalt de oude kleur van de achtergrond op en stelt deze in. |
-| [Caption](../../aspose.diagram.activexcontrols/commandbuttonactivexcontrol/caption/) { get; set; } | Haalt de beschrijvende tekst op die verschijnt op een besturingselement en stelt deze in. |
-| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | Haalt de binaire gegevens van het besturingselement op en stelt deze in. |
-| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Haalt de ole-kleur van de voorgrond op en stelt deze in. |
-| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Haalt de hoogte van het besturingselement op en stelt deze in in punteneenheid. |
-| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Haalt de standaard runtime-modus van de Input Method Editor op en stelt deze in voor het besturingselement terwijl het focus krijgt. |
-| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Geeft aan of het besturingselement automatisch wordt aangepast om de volledige inhoud weer te geven. |
+| [Accelerator](../../aspose.diagram.activexcontrols/commandbuttonactivexcontrol/accelerator/) { get; set; } | Haalt de accelerator-toets op en stelt deze in voor het besturingselement. |
+| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Haalt op en stelt de OLE-kleur van de achtergrond in. |
+| [Caption](../../aspose.diagram.activexcontrols/commandbuttonactivexcontrol/caption/) { get; set; } | Haalt de beschrijvende tekst op die op een besturingselement verschijnt en stelt deze in. |
+| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | Haalt op en stelt de binaire gegevens van het besturingselement in. |
+| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Haalt op en stelt de OLE-kleur van de voorgrond in. |
+| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Haalt op en stelt de hoogte van het besturingselement in punten in. |
+| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Haalt op en stelt de standaard runtime-modus van de Input Method Editor voor het besturingselement in wanneer het de focus krijgt. |
+| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Geeft aan of het besturingselement automatisch van grootte verandert om de volledige inhoud weer te geven. |
 | [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | Geeft aan of het besturingselement de focus kan ontvangen en kan reageren op door de gebruiker gegenereerde gebeurtenissen. |
-| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | Geeft aan of gegevens in het besturingselement zijn vergrendeld voor bewerking. |
+| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | Geeft aan of gegevens in het besturingselement vergrendeld zijn voor bewerking. |
 | [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | Geeft aan of het besturingselement transparant is. |
-| [IsWordWrapped](../../aspose.diagram.activexcontrols/commandbuttonactivexcontrol/iswordwrapped/) { get; set; } | Geeft aan of de inhoud van het besturingselement automatisch terugloopt aan het einde van een regel. |
-| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Haalt een aangepast pictogram op en stelt het in om weer te geven als de muisaanwijzer voor het besturingselement. |
-| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Haalt het type pictogram op dat wordt weergegeven als de muisaanwijzer voor het besturingselement en stelt het in. |
+| [IsWordWrapped](../../aspose.diagram.activexcontrols/commandbuttonactivexcontrol/iswordwrapped/) { get; set; } | Geeft aan of de inhoud van het besturingselement automatisch wordt afgebroken aan het einde van een regel. |
+| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Haalt op en stelt een aangepast pictogram in dat als muiscursor voor het besturingselement wordt weergegeven. |
+| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Haalt op en stelt het type pictogram in dat als muiscursor voor het besturingselement wordt weergegeven. |
 | [Picture](../../aspose.diagram.activexcontrols/commandbuttonactivexcontrol/picture/) { get; set; } | Haalt de gegevens van de afbeelding op en stelt deze in. |
 | [PicturePosition](../../aspose.diagram.activexcontrols/commandbuttonactivexcontrol/pictureposition/) { get; set; } | Haalt de locatie van de afbeelding van het besturingselement op en stelt deze in ten opzichte van het bijschrift. |
 | [TakeFocusOnClick](../../aspose.diagram.activexcontrols/commandbuttonactivexcontrol/takefocusonclick/) { get; set; } | Geeft aan of het besturingselement de focus krijgt wanneer erop wordt geklikt. |
 | override [Type](../../aspose.diagram.activexcontrols/commandbuttonactivexcontrol/type/) { get; } | Haalt het type van het ActiveX-besturingselement op. |
-| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Haalt de breedte van het besturingselement op en stelt deze in als punteenheid. |
+| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Haalt de breedte van het besturingselement op en stelt deze in eenheden van punten in. |
 
 ### Zie ook
 
 * class [ActiveXControl](../activexcontrol/)
-* naamruimte [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
-* montage [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

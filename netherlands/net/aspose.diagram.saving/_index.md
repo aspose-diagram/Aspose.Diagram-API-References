@@ -1,55 +1,57 @@
 ---
-title: Aspose.Diagram.Saving
-second_title: Aspose.Diagram voor .NET API-referentie
-description: Bevat klassen voor opslagopties.
+title: "Aspose.Diagram.Saving"
+second_title: "Aspose.Diagram voor .NET API-referentie"
+description: "Bevat klassen voor opslaanopties"
 type: docs
-weight: 60
 url: /nl/net/aspose.diagram.saving/
 ---
-Bevat klassen voor opslagopties.
+Bevat klassen voor opslaanopties.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [DiagramSaveOptions](./diagramsaveoptions/) | Kan worden gebruikt om aanvullende opties op te geven bij het opslaan van een diagram in Visio-indeling (VDX\VSX). |
-| [HTMLSaveOptions](./htmlsaveoptions/) | Maakt het mogelijk om extra opties te specificeren bij het renderen van diagrampagina's naar HTML. |
-| [ImageSaveOptions](./imagesaveoptions/) | Maakt het mogelijk om extra opties te specificeren bij het renderen van diagrampagina's naar afbeeldingen. |
-| [PageEndSavingArgs](./pageendsavingargs/) | Info voor een pagina beëindigt het opslagproces. |
-| [PageSavingArgs](./pagesavingargs/) | Info voor een paginaopslagproces. |
-| [PageSize](./pagesize/) | Bevat informatie over het paginaformaat voor de gegenereerde afbeeldingen. |
-| [PageStartSavingArgs](./pagestartsavingargs/) | Info voor een pagina wordt opgeslagen. |
-| [PdfDigitalSignatureDetails](./pdfdigitalsignaturedetails/) | Bevat gegevens voor een digitale handtekening in pdf. |
-| [PdfEncryptionDetails](./pdfencryptiondetails/) | Bevat details voor een pdf-encryptie. |
-| [PdfSaveOptions](./pdfsaveoptions/) | Maakt het mogelijk om extra opties te specificeren bij het renderen van diagrampagina's naar PDF. |
-| [PrintSaveOptions](./printsaveoptions/) | Maakt het mogelijk om extra opties te specificeren bij het afdrukken van een diagram. |
-| [RenderingSaveOptions](./renderingsaveoptions/) | Dit is een abstracte basisklasse voor klassen waarmee de gebruiker aanvullende opties kan specificeren bij het opslaan van een diagram in een bepaald formaat. |
-| [SaveOptions](./saveoptions/) | Dit is een abstracte basisklasse voor klassen waarmee de gebruiker aanvullende opties kan specificeren bij het opslaan van een diagram in een bepaald formaat. |
-| [SVGSaveOptions](./svgsaveoptions/) | Maakt het mogelijk om extra opties te specificeren bij het renderen van diagrampagina's naar SVG. |
-| [SWFSaveOptions](./swfsaveoptions/) | Maakt het mogelijk om extra opties te specificeren bij het renderen van diagrampagina's naar SWF. |
-| [XAMLSaveOptions](./xamlsaveoptions/) | Maakt het mogelijk om extra opties te specificeren bij het renderen van diagrampagina's naar XAML. |
-| [XPSSaveOptions](./xpssaveoptions/) | Maakt het mogelijk om extra opties te specificeren bij het renderen van diagrampagina's naar XPS. |
+| [DiagramSaveOptions](./diagramsaveoptions/) | Kan worden gebruikt om extra opties op te geven bij het opslaan van een diagram in Visio (VDX\\VSX)-formaat. |
+| [DrawioSaveOptions](./drawiosaveoptions/) | Stelt de opslaanopties voor het drawio-formaat voor. |
+| [HTMLSaveOptions](./htmlsaveoptions/) | Staat toe om extra opties te specificeren bij het renderen van diagrampagina's naar HTML. |
+| [ImageSaveOptions](./imagesaveoptions/) | Staat toe om extra opties te specificeren bij het renderen van diagrampagina's naar afbeeldingen. |
+| [PageEndSavingArgs](./pageendsavingargs/) | Info voor een pagina beëindigt het opslaanproces. |
+| [PageSavingArgs](./pagesavingargs/) | Info voor een pagina opslaanproces. |
+| [PageSize](./pagesize/) | Bevat informatie over paginagrootte voor de gegenereerde afbeeldingen. |
+| [PageStartSavingArgs](./pagestartsavingargs/) | Info voor een pagina start het opslaanproces. |
+| [PdfBookmarkEntry](./pdfbookmarkentry/) |  |
+| [PdfDigitalSignatureDetails](./pdfdigitalsignaturedetails/) | Bevat details voor een digitale PDF-handtekening. |
+| [PdfEncryptionDetails](./pdfencryptiondetails/) | Bevat details voor een PDF-versleuteling. |
+| [PdfSaveOptions](./pdfsaveoptions/) | Staat toe om extra opties te specificeren bij het renderen van diagrampagina's naar PDF. |
+| [PrintSaveOptions](./printsaveoptions/) | Staat toe om extra opties te specificeren bij het afdrukken van een diagram. |
+| [RenderingSaveOptions](./renderingsaveoptions/) | Dit is een abstracte basisklasse voor klassen die de gebruiker toestaan extra opties op te geven bij het opslaan van een diagram in een specifiek formaat. |
+| [SaveOptions](./saveoptions/) | Dit is een abstracte basisklasse voor klassen die de gebruiker toestaan extra opties op te geven bij het opslaan van een diagram in een specifiek formaat. |
+| [SVGSaveOptions](./svgsaveoptions/) | Staat toe om extra opties te specificeren bij het renderen van diagrampagina's naar SVG. |
+| [SWFSaveOptions](./swfsaveoptions/) | Staat toe om extra opties te specificeren bij het renderen van diagrampagina's naar SWF. |
+| [TxtSaveOptions](./txtsaveoptions/) | Stelt de opslagopties voor csv/andere tekstformaten voor. |
+| [XAMLSaveOptions](./xamlsaveoptions/) | Staat toe extra opties op te geven bij het renderen van diagrampagina's naar XAML. |
+| [XPSSaveOptions](./xpssaveoptions/) | Staat toe extra opties op te geven bij het renderen van diagrampagina's naar XPS. |
 ## Interfaces
 
-| Koppel | Beschrijving |
+| Interface | Beschrijving |
 | --- | --- |
-| [IPageSavingCallback](./ipagesavingcallback/) | Voortgang van het opslaan van pagina's controleren/aangeven. |
-| [IStreamProvider](./istreamprovider/) | Vertegenwoordigt de geëxporteerde streamprovider. |
-## Opsomming
+| [IPageSavingCallback](./ipagesavingcallback/) | Beheer/Geef voortgang aan van het pagina-opslagproces. |
+| [IStreamProvider](./istreamprovider/) | Stelt de geëxporteerde streamprovider voor. |
+## Enumeratie
 
-| Opsomming | Beschrijving |
+| Enumeratie | Beschrijving |
 | --- | --- |
-| [CompositingQuality](./compositingquality/) | Specificeert het kwaliteitsniveau dat moet worden gebruikt tijdens het samenstellen. |
-| [ImageColorMode](./imagecolormode/) | Specificeert de kleurmodus voor de gegenereerde afbeeldingen van documentpagina's. |
-| [InterpolationMode](./interpolationmode/) | De InterpolationMode-opsomming specificeert het algoritme dat wordt gebruikt wanneer afbeeldingen worden geschaald of geroteerd. |
-| [PaperSizeFormat](./papersizeformat/) | Opsomming voor het opslaan van selectie van papierformaatformaat. |
-| [PdfCompliance](./pdfcompliance/) | Specificeert het PDF-nalevingsniveau voor uitvoerbestand. |
-| [PdfDigitalSignatureHashAlgorithm](./pdfdigitalsignaturehashalgorithm/) | Specificeert het digitale hash-algoritme dat wordt gebruikt door digitale handtekening. |
-| [PdfEncryptionAlgorithm](./pdfencryptionalgorithm/) | Specificeert het coderingsalgoritme dat moet worden gebruikt voor het coderen van een PDF-document. |
-| [PdfPermissions](./pdfpermissions/) | Specificeert gebruikersmachtigingen voor PDF-document. |
-| [PdfTextCompression](./pdftextcompression/) | Specificeert een type compressie dat wordt toegepast op alle inhoud in het PDF-bestand behalve afbeeldingen. |
+| [CompositingQuality](./compositingquality/) | Specificeert het kwaliteitsniveau dat tijdens compositing moet worden gebruikt. |
+| [ImageColorMode](./imagecolormode/) | Specificeert de kleermodus voor de gegenereerde afbeeldingen van documentpagina's. |
+| [InterpolationMode](./interpolationmode/) | De InterpolationMode-enumeratie specificeert het algoritme dat wordt gebruikt wanneer afbeeldingen worden geschaald of geroteerd. |
+| [PaperSizeFormat](./papersizeformat/) | Enumeratie voor het selecteren van papierformaat bij opslaan. |
+| [PdfCompliance](./pdfcompliance/) | Specificeert het PDF-conformiteitsniveau voor het uitvoerbestand. |
+| [PdfDigitalSignatureHashAlgorithm](./pdfdigitalsignaturehashalgorithm/) | Specificeert het digitale hash-algoritme dat door digitale handtekening wordt gebruikt. |
+| [PdfEncryptionAlgorithm](./pdfencryptionalgorithm/) | Specificeert het encryptie-algoritme dat moet worden gebruikt voor het versleutelen van een PDF-document. |
+| [PdfPermissions](./pdfpermissions/) | Specificeert gebruikersrechten voor PDF-document. |
+| [PdfTextCompression](./pdftextcompression/) | Specificeert een type compressie dat wordt toegepast op alle inhoud in het PDF-bestand, behalve afbeeldingen. |
 | [PixelOffsetMode](./pixeloffsetmode/) | Specificeert hoe pixels worden verschoven tijdens het renderen. |
-| [SmoothingMode](./smoothingmode/) | Specificeert of vloeiend maken (antialiasing) wordt toegepast op lijnen en curven en de randen van gevulde gebieden. |
-| [TiffCompression](./tiffcompression/) | Geeft aan welk type compressie moet worden toegepast bij het opslaan van pagina's in de TIFF-indeling. |
+| [SmoothingMode](./smoothingmode/) | Specificeert of gladstrijken (antialiasing) wordt toegepast op lijnen en curven en de randen van gevulde gebieden. |
+| [TiffCompression](./tiffcompression/) | Specificeert welk type compressie moet worden toegepast bij het opslaan van pagina's in het TIFF-formaat. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

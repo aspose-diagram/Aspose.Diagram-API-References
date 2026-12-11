@@ -1,9 +1,8 @@
 ---
-title: Remove
-second_title: Aspose.Diagram voor .NET API-referentie
-description: Verwijder het Coordinateobject uit de collectie.
+title: "CoordinateCollection.Remove"
+second_title: "Aspose.Diagram voor .NET API-referentie"
+description: "CoordinateCollection-methode. Verwijder het Coordinate-object uit de collectie"
 type: docs
-weight: 180
 url: /nl/net/aspose.diagram/coordinatecollection/remove/
 ---
 ## Remove(Coordinate) {#remove_1}
@@ -18,8 +17,8 @@ public void Remove(Coordinate item)
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -35,8 +34,8 @@ public void Remove(MoveTo item)
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -52,8 +51,8 @@ public void Remove(LineTo item)
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -69,8 +68,8 @@ public void Remove(ArcTo item)
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -86,14 +85,14 @@ public void Remove(InfiniteLine item)
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(Ellipse) {#remove_2}
 
-Verwijder het Ellipse-object uit de verzameling.
+Verwijder het Ellipse-object uit de collectie.
 
 ```csharp
 public void Remove(Ellipse item)
@@ -103,14 +102,14 @@ public void Remove(Ellipse item)
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(EllipticalArcTo) {#remove_3}
 
-Verwijder het EllipticalArcTo-object uit de verzameling.
+Verwijder het EllipticalArcTo-object uit de collectie.
 
 ```csharp
 public void Remove(EllipticalArcTo item)
@@ -120,14 +119,14 @@ public void Remove(EllipticalArcTo item)
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(SplineStart) {#remove_15}
 
-Verwijder het SplineStart-object uit de verzameling.
+Verwijder het SplineStart-object uit de collectie.
 
 ```csharp
 public void Remove(SplineStart item)
@@ -137,8 +136,8 @@ public void Remove(SplineStart item)
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -154,14 +153,14 @@ public void Remove(SplineKnot item)
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(PolylineTo) {#remove_8}
 
-Verwijder het PolylineTo-object uit de verzameling.
+Verwijder het PolylineTo-object uit de collectie.
 
 ```csharp
 public void Remove(PolylineTo item)
@@ -171,14 +170,14 @@ public void Remove(PolylineTo item)
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(NURBSTo) {#remove_7}
 
-Verwijder het NURBTo-object uit de verzameling.
+Verwijder het NURBSTo-object uit de collectie.
 
 ```csharp
 public void Remove(NURBSTo item)
@@ -188,8 +187,8 @@ public void Remove(NURBSTo item)
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -205,8 +204,8 @@ public void Remove(RelCubBezTo item)
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -222,8 +221,8 @@ public void Remove(RelQuadBezTo item)
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -239,8 +238,8 @@ public void Remove(RelMoveTo item)
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -256,14 +255,14 @@ public void Remove(RelLineTo item)
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(RelEllipticalArcTo) {#remove_10}
 
-Verwijder het object RelEllipticalArcTo uit de verzameling.
+Verwijder het RelEllipticalArcTo-object uit de collectie.
 
 ```csharp
 public void Remove(RelEllipticalArcTo item)
@@ -273,7 +272,7 @@ public void Remove(RelEllipticalArcTo item)
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* naamruimte [Aspose.Diagram](../../coordinatecollection/)
-* montage [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

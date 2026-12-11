@@ -1,40 +1,64 @@
 ---
-title: ColorEntryCollection
-second_title: Aspose.Diagram voor .NET API-referentie
-description: Bevat de kleurentabel van het document. Elk document bevat een enkele kleurentabel  die de 24 standaardkleuren vermeldt die beschikbaar zijn voor toepassing op objecten zoals vormen tekst en lagen in het document.
+title: "Klasse ColorEntryCollection"
+second_title: "Aspose.Diagram voor .NET API-referentie"
+description: "Aspose.Diagram.ColorEntryCollection klasse. Bevat de kleurentabel van het document. Elk document bevat één kleurentabel die de 24 standaardkleuren opsomt die beschikbaar zijn voor toepassing op objecten zoals vormen, tekst en lagen in het document."
 type: docs
-weight: 710
 url: /nl/net/aspose.diagram/colorentrycollection/
 ---
 ## ColorEntryCollection class
 
-Bevat de kleurentabel van het document. Elk document bevat een enkele kleurentabel, , die de 24 standaardkleuren vermeldt die beschikbaar zijn voor toepassing op objecten zoals vormen, tekst en lagen in het document.
+Bevat de kleurtabel van het document. Elk document bevat één kleurtabel, die de 24 standaardkleuren opsomt die beschikbaar zijn voor toepassing op objecten zoals vormen, tekst en lagen in het document.
 
 ```csharp
-public class ColorEntryCollection : Collection
+public class ColorEntryCollection : Collection<ColorEntry>
 ```
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Haalt het aantal elementen op dat werkelijk in de verzameling zit. |
-| [Item](../../aspose.diagram/colorentrycollection/item/) { get; } | Haalt het element op bij de opgegeven index. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Add](../../aspose.diagram/colorentrycollection/add/)(ColorEntry) | Voeg het Color-object toe aan de verzameling. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Verwijdert alle elementen uit collectie. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Ondersteunt een eenvoudige herhaling van een niet-generieke collectie. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Bestaat item in de collectie. |
+| [Add](../../aspose.diagram/colorentrycollection/add/)(ColorEntry) | Voeg het Color-object toe aan de collectie. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(ColorEntry) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(ColorEntry, IComparer&lt;ColorEntry&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, ColorEntry, IComparer&lt;ColorEntry&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(ColorEntry) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(ColorEntry[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(ColorEntry[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, ColorEntry[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;ColorEntry&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;ColorEntry&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;ColorEntry&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;ColorEntry&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;ColorEntry&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;ColorEntry&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;ColorEntry&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;ColorEntry&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;ColorEntry&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;ColorEntry&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(ColorEntry) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(ColorEntry, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(ColorEntry, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(ColorEntry) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(ColorEntry, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(ColorEntry, int, int) |  |
 | [Remove](../../aspose.diagram/colorentrycollection/remove/)(ColorEntry) | Verwijder het Color-object uit de collectie. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
 ### Zie ook
 
-* class [Collection](../collection/)
-* naamruimte [Aspose.Diagram](../../aspose.diagram/)
-* montage [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [ColorEntry](../colorentry/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
