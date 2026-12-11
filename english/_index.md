@@ -2,6 +2,8 @@
 title: Aspose.Diagram Product Family
 additionalTitle: Aspose API References
 type: docs
+layout: family
+family: diagram
 description: Aspose.Diagram provides Visio file formats conversions to images, PDF, HTML, XML and XAML formats. Popular file formats supported include VSD, VSS, VDW, VST, VSDX, VSSX, VSTX, VSDM, VSTM, and VSSM.
 weight: 10
 url: /

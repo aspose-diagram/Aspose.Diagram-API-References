@@ -2,6 +2,10 @@
 title: Aspose.Diagram 제품군
 additionalTitle: Aspose API 참조
 type: docs
+layout: family
+family: diagram
+family_translated: [net]
+family_english: ["net/aspose.diagram.digitalsignatures", "net/aspose.diagram.digitalsignatures/digitalsignature", "net/aspose.diagram.lowcode"]
 description: Aspose.Diagram은 Visio 파일 형식을 이미지, PDF, HTML, XML 및 XAML 형식으로 변환하는 기능을 제공합니다. 지원되는 일반적인 파일 형식에는 VSD, VSS, VDW, VST, VSDX, VSSX, VSTX, VSDM, VSTM 및 VSSM이 포함됩니다.
 weight: 10
 url: /ko/

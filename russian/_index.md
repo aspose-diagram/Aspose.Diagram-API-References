@@ -2,6 +2,10 @@
 title: Семейство продуктов Aspose.Diagram
 additionalTitle: Ссылки на API Aspose
 type: docs
+layout: family
+family: diagram
+family_translated: [net]
+family_english: ["net/aspose.diagram.digitalsignatures", "net/aspose.diagram.digitalsignatures/digitalsignature", "net/aspose.diagram.lowcode"]
 description: Aspose.Diagram обеспечивает преобразование форматов файлов Visio в изображения, форматы PDF, HTML, XML и XAML. Поддерживаются популярные форматы файлов, включая VSD, VSS, VDW, VST, VSDX, VSSX, VSTX, VSDM, VSTM и VSSM.
 weight: 10
 url: /ru/
