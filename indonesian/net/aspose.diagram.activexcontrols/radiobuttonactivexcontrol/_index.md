@@ -1,14 +1,13 @@
 ---
-title: RadioButtonActiveXControl
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Merupakan kontrol RadioButton ActiveX.
+title: "Class RadioButtonActiveXControl"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Aspose.Diagram.ActiveXControls.RadioButtonActiveXControl class. Mewakili kontrol ActiveX RadioButton."
 type: docs
-weight: 280
 url: /id/net/aspose.diagram.activexcontrols/radiobuttonactivexcontrol/
 ---
 ## RadioButtonActiveXControl class
 
-Merupakan kontrol RadioButton ActiveX.
+Mewakili kontrol ActiveX RadioButton.
 
 ```csharp
 public class RadioButtonActiveXControl : ToggleButtonActiveXControl
@@ -16,36 +15,36 @@ public class RadioButtonActiveXControl : ToggleButtonActiveXControl
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Accelerator](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/accelerator/) { get; set; } | Mendapatkan dan menyetel kunci akselerator untuk kontrol. |
-| [Alignment](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/alignment/) { get; set; } | Mendapat dan mengatur posisi Caption relatif terhadap kontrol. |
-| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Mendapat dan menyetel warna ole latar belakang. |
-| [Caption](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/caption/) { get; set; } | Mendapat dan menyetel teks deskriptif yang muncul di kontrol. |
-| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | Mendapat dan menyetel data biner dari kontrol. |
-| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Mendapat dan menyetel warna ole latar depan. |
-| [GroupName](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/groupname/) { get; set; } | Mendapat dan menetapkan nama grup. |
-| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Mendapat dan mengatur ketinggian kontrol dalam satuan poin. |
-| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Mendapatkan dan menyetel mode run-time default Editor Metode Input untuk kontrol saat menerima fokus. |
-| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Menunjukkan apakah kontrol akan mengubah ukuran secara otomatis untuk menampilkan seluruh isinya. |
-| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | Menunjukkan apakah kontrol dapat menerima fokus dan merespons peristiwa yang dibuat pengguna. |
-| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | Menunjukkan apakah data dalam kontrol dikunci untuk pengeditan. |
-| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | Menunjukkan apakah kontrolnya transparan. |
+| [Accelerator](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/accelerator/) { get; set; } | Mendapatkan dan mengatur tombol akselerator untuk kontrol. |
+| [Alignment](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/alignment/) { get; set; } | Mendapatkan dan mengatur posisi Caption relatif terhadap kontrol. |
+| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Mendapatkan dan mengatur warna ole latar belakang. |
+| [Caption](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/caption/) { get; set; } | Mendapatkan dan mengatur teks deskriptif yang muncul pada kontrol. |
+| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | Mendapatkan dan mengatur data biner kontrol. |
+| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Mendapatkan dan mengatur warna ole latar depan. |
+| [GroupName](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/groupname/) { get; set; } | Mendapatkan dan mengatur nama grup. |
+| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Mendapatkan dan mengatur tinggi kontrol dalam satuan poin. |
+| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Mendapatkan dan mengatur mode run-time default dari Input Method Editor untuk kontrol saat menerima fokus. |
+| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Menunjukkan apakah kontrol akan secara otomatis mengubah ukuran untuk menampilkan seluruh isinya. |
+| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | Menunjukkan apakah kontrol dapat menerima fokus dan merespons peristiwa yang dihasilkan pengguna. |
+| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | Menunjukkan apakah data dalam kontrol terkunci untuk penyuntingan. |
+| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | Menunjukkan apakah kontrol transparan. |
 | [IsTripleState](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/istriplestate/) { get; set; } | Menunjukkan bagaimana kontrol yang ditentukan akan menampilkan nilai Null. |
-| [IsWordWrapped](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/iswordwrapped/) { get; set; } | Menunjukkan apakah konten kontrol secara otomatis membungkus di akhir baris. |
-| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Mendapatkan dan menyetel ikon khusus untuk ditampilkan sebagai penunjuk tetikus untuk kontrol. |
-| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Mendapat dan menyetel jenis ikon yang ditampilkan sebagai penunjuk tetikus untuk kontrol. |
-| [Picture](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/picture/) { get; set; } | Mendapat dan mengatur data gambar. |
-| [PicturePosition](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/pictureposition/) { get; set; } | Mendapatkan dan mengatur lokasi gambar kontrol relatif terhadap keterangannya. |
-| [SpecialEffect](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/specialeffect/) { get; set; } | Mendapat dan mengatur efek khusus dari kontrol. |
-| override [Type](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/type/) { get; } | Mendapatkan jenis kontrol ActiveX. |
+| [IsWordWrapped](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/iswordwrapped/) { get; set; } | Menunjukkan apakah isi kontrol secara otomatis membungkus pada akhir baris. |
+| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Mendapatkan dan mengatur ikon khusus untuk ditampilkan sebagai penunjuk mouse untuk kontrol. |
+| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Mendapatkan dan mengatur tipe ikon yang ditampilkan sebagai penunjuk mouse untuk kontrol. |
+| [Picture](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/picture/) { get; set; } | Mendapatkan dan mengatur data gambar. |
+| [PicturePosition](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/pictureposition/) { get; set; } | Mendapatkan dan mengatur lokasi gambar kontrol relatif terhadap caption-nya. |
+| [SpecialEffect](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/specialeffect/) { get; set; } | Mendapatkan dan mengatur efek khusus dari kontrol. |
+| override [Type](../../aspose.diagram.activexcontrols/radiobuttonactivexcontrol/type/) { get; } | Mendapatkan tipe kontrol ActiveX. |
 | [Value](../../aspose.diagram.activexcontrols/togglebuttonactivexcontrol/value/) { get; set; } | Menunjukkan apakah kontrol dicentang atau tidak. |
-| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Mendapat dan mengatur lebar kontrol dalam satuan titik. |
+| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Mendapatkan dan mengatur lebar kontrol dalam satuan poin. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ToggleButtonActiveXControl](../togglebuttonactivexcontrol/)
-* ruang nama [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
-* perakitan [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

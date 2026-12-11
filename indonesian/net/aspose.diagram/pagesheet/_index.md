@@ -1,14 +1,13 @@
 ---
-title: PageSheet
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Berisi elemen yang menentukan lembar halaman untuk elemen Halaman atau Master.
+title: "Kelas PageSheet"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Kelas Aspose.Diagram.PageSheet. Berisi elemen yang mendefinisikan lembar halaman untuk elemen Page atau Master."
 type: docs
-weight: 2570
 url: /id/net/aspose.diagram/pagesheet/
 ---
 ## PageSheet class
 
-Berisi elemen yang menentukan lembar halaman untuk elemen Halaman atau Master.
+Berisi elemen-elemen yang mendefinisikan lembar halaman untuk elemen Page atau Master.
 
 ```csharp
 public class PageSheet
@@ -16,39 +15,39 @@ public class PageSheet
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [Acts](../../aspose.diagram/pagesheet/acts/) { get; } | Berisi kumpulan elemen Act. |
-| [Annotations](../../aspose.diagram/pagesheet/annotations/) { get; } | Berisi elemen yang memuat informasi tentang komentar yang disisipkan ke halaman dokumen. |
+| [Annotations](../../aspose.diagram/pagesheet/annotations/) { get; } | Berisi elemen yang berisi informasi tentang komentar yang dimasukkan ke dalam halaman dokumen. |
 | [ConnectionABCDs](../../aspose.diagram/pagesheet/connectionabcds/) { get; } | Berisi kumpulan elemen ConnectionABCD. |
 | [Connections](../../aspose.diagram/pagesheet/connections/) { get; } | Berisi kumpulan elemen Connection. |
-| [FillStyle](../../aspose.diagram/pagesheet/fillstyle/) { get; set; } | elemen StyleSheet tempat PageSheet mewarisi format isian. |
-| [Foreign](../../aspose.diagram/pagesheet/foreign/) { get; } | Berisi elemen yang menentukan lebar dan tinggi objek dari program lain yang digunakan dalam dokumen Microsoft Visio. Juga termasuk elemen yang menentukan jarak gambar objek diimbangi dalam batasnya. |
-| [ForeignData](../../aspose.diagram/pagesheet/foreigndata/) { get; } | Berisi MIME (Multipurpose Internet Mail Extensions) yang disandikan BLOB data gambar, seperti metafile Windows, bitmap, atau data OLE. |
+| [FillStyle](../../aspose.diagram/pagesheet/fillstyle/) { get; set; } | Elemen StyleSheet yang menjadi sumber pewarisan format isi oleh PageSheet. |
+| [Foreign](../../aspose.diagram/pagesheet/foreign/) { get; } | Berisi elemen yang menentukan lebar dan tinggi objek dari program lain yang digunakan dalam dokumen Microsoft Visio. Juga mencakup elemen yang menentukan jarak gambar objek dipindahkan dalam batasnya. |
+| [ForeignData](../../aspose.diagram/pagesheet/foreigndata/) { get; } | Berisi BLOB data gambar yang dienkode MIME (Multipurpose Internet Mail Extensions), seperti metafile Windows, bitmap, atau data OLE. |
 | [Hyperlinks](../../aspose.diagram/pagesheet/hyperlinks/) { get; } | Berisi kumpulan elemen Hyperlink. |
 | [Layers](../../aspose.diagram/pagesheet/layers/) { get; } | Berisi kumpulan elemen Layer. |
-| [LineStyle](../../aspose.diagram/pagesheet/linestyle/) { get; set; } | elemen StyleSheet tempat PageSheet mewarisi pemformatan garis. |
-| [PageLayout](../../aspose.diagram/pagesheet/pagelayout/) { get; } | Berisi Diagram yang mengontrol pengaturan tata letak halaman untuk bentuk dan konektor, seperti spasi antar semua bentuk di halaman, spasi antar semua konektor di halaman, dan gaya perutean untuk semua konektor di halaman. |
+| [LineStyle](../../aspose.diagram/pagesheet/linestyle/) { get; set; } | Elemen StyleSheet yang menjadi sumber pewarisan format garis oleh PageSheet. |
+| [PageLayout](../../aspose.diagram/pagesheet/pagelayout/) { get; } | Berisi Diagram yang mengontrol pengaturan tata letak halaman untuk bentuk dan penghubung, seperti jarak antar semua bentuk pada halaman, jarak antar semua penghubung pada halaman, dan gaya routing untuk semua penghubung pada halaman. |
 | [PageProps](../../aspose.diagram/pagesheet/pageprops/) { get; } | Berisi Diagram yang mengontrol atribut halaman, seperti lebar, tinggi, dan skala halaman. |
-| [PrintProps](../../aspose.diagram/pagesheet/printprops/) { get; } | Berisi elemen yang mengontrol bagaimana halaman gambar diformat (muncul) di halaman printer. |
+| [PrintProps](../../aspose.diagram/pagesheet/printprops/) { get; } | Berisi elemen yang mengontrol bagaimana halaman gambar diformat (ditampilkan) pada halaman printer. |
 | [Props](../../aspose.diagram/pagesheet/props/) { get; } | Berisi kumpulan elemen Prop. |
 | [RulerGrid](../../aspose.diagram/pagesheet/rulergrid/) { get; } | Berisi elemen yang menentukan pengaturan penggaris dan kisi halaman. |
 | [Scratchs](../../aspose.diagram/pagesheet/scratchs/) { get; } | Berisi kumpulan elemen Scratch. |
 | [SmartTagDefs](../../aspose.diagram/pagesheet/smarttagdefs/) { get; } | Berisi kumpulan elemen SmartTagDef. |
-| [TextStyle](../../aspose.diagram/pagesheet/textstyle/) { get; set; } | elemen StyleSheet tempat PageSheet mewarisi pemformatan teks. |
-| [UniqueID](../../aspose.diagram/pagesheet/uniqueid/) { get; set; } | GUID (pengidentifikasi unik global) untuk elemen. |
-| [Users](../../aspose.diagram/pagesheet/users/) { get; } | Berisi kumpulan elemen Pengguna. |
-| [XForm](../../aspose.diagram/pagesheet/xform/) { get; } | Berisi elemen yang menentukan informasi posisi umum tentang sebuah bentuk. |
+| [TextStyle](../../aspose.diagram/pagesheet/textstyle/) { get; set; } | Elemen StyleSheet yang menjadi sumber pewarisan format teks oleh PageSheet. |
+| [UniqueID](../../aspose.diagram/pagesheet/uniqueid/) { get; set; } | GUID (global unique identifier) untuk elemen tersebut. |
+| [Users](../../aspose.diagram/pagesheet/users/) { get; } | Berisi kumpulan elemen User. |
+| [XForm](../../aspose.diagram/pagesheet/xform/) { get; } | Berisi elemen yang menentukan informasi posisi umum tentang sebuah shape. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Copy](../../aspose.diagram/pagesheet/copy/)(PageSheet) | Menyalin lembar halaman dari objek sumber. |
+| [Copy](../../aspose.diagram/pagesheet/copy/)(PageSheet) | Menyalin pagesheet dari objek sumber. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Diagram](../../aspose.diagram/)
-* perakitan [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

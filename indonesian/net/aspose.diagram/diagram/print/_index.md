@@ -1,9 +1,8 @@
 ---
-title: Print
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Mencetak seluruh dokumen ke printer default.
+title: "Diagram.Print"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Metode Diagram. Mencetak seluruh dokumen ke printer default"
 type: docs
-weight: 400
 url: /id/net/aspose.diagram/diagram/print/
 ---
 ## Print(PrintSaveOptions) {#print_1}
@@ -14,16 +13,16 @@ Mencetak seluruh dokumen ke printer default.
 public void Print(PrintSaveOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Type | Deskripsi |
 | --- | --- | --- |
-| options | PrintSaveOptions | Opsi cetak. |
+| opsi | PrintSaveOptions | Opsi pencetakan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* ruang nama [Aspose.Diagram](../../diagram/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -35,198 +34,181 @@ Mencetak seluruh dokumen ke printer default.
 public void Print()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Diagram](../)
-* ruang nama [Aspose.Diagram](../../diagram/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string) {#print_6}
 
-Cetak seluruh dokumen ke printer yang ditentukan, menggunakan pengontrol cetak standar (tanpa Antarmuka Pengguna).
+Mencetak seluruh dokumen ke printer yang ditentukan, menggunakan kontrol pencetakan standar (tanpa Antarmuka Pengguna).
 
 ```csharp
 public void Print(string printerName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Type | Deskripsi |
 | --- | --- | --- |
 | printerName | String | Nama printer. Bisa Null |
 
-### Perkataan
+## Catatan
 
-Jika printerName adalah Null atau kosong akan digunakan printer default.
+Jika printerName bernilai Null atau kosong, printer default akan digunakan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Diagram](../)
-* ruang nama [Aspose.Diagram](../../diagram/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string, PrintSaveOptions) {#print_7}
 
-Cetak seluruh dokumen ke printer yang ditentukan, menggunakan pengontrol cetak standar (tanpa Antarmuka Pengguna).
+Mencetak seluruh dokumen ke printer yang ditentukan, menggunakan kontrol pencetakan standar (tanpa Antarmuka Pengguna).
 
 ```csharp
 public void Print(string printerName, PrintSaveOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Type | Deskripsi |
 | --- | --- | --- |
 | printerName | String | Nama printer. Bisa Null |
-| options | PrintSaveOptions | Opsi cetak. |
+| opsi | PrintSaveOptions | Opsi pencetakan. |
 
-### Perkataan
+## Catatan
 
-Jika printerName adalah Null atau kosong akan digunakan printer default.
+Jika printerName bernilai Null atau kosong, printer default akan digunakan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* ruang nama [Aspose.Diagram](../../diagram/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings, PrintSaveOptions) {#print_3}
 
-Mencetak dokumen sesuai dengan pengaturan printer yang ditentukan, menggunakan pengontrol cetak standar (tanpa Antarmuka Pengguna).
-
 ```csharp
 public void Print(PrinterSettings printerSettings, PrintSaveOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
-| --- | --- | --- |
-| printerSettings | PrinterSettings | Setting printer yang akan digunakan. |
-| options | PrintSaveOptions | Opsi cetak. |
+| Parameter | Deskripsi |
+| --- | --- |
+| opsi | Opsi pencetakan. |
 
-### Perkataan
-
-Objek System.Drawing.Printing.PrinterSettings memungkinkan Anda menentukan printer yang akan digunakan untuk mencetak, kisaran halaman yang akan dicetak, dan opsi lainnya.
-
-### Lihat juga
+### Lihat Juga
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* ruang nama [Aspose.Diagram](../../diagram/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings) {#print_2}
 
-Mencetak dokumen sesuai dengan pengaturan printer yang ditentukan, menggunakan pengontrol cetak standar (tanpa Antarmuka Pengguna).
-
 ```csharp
 public void Print(PrinterSettings printerSettings)
 ```
 
-| Parameter | Jenis | Keterangan |
-| --- | --- | --- |
-| printerSettings | PrinterSettings | Setting printer yang akan digunakan. |
-
-### Perkataan
-
-Objek System.Drawing.Printing.PrinterSettings memungkinkan Anda menentukan printer yang akan digunakan untuk mencetak, kisaran halaman yang akan dicetak, dan opsi lainnya.
-
-### Lihat juga
+### Lihat Juga
 
 * class [Diagram](../)
-* ruang nama [Aspose.Diagram](../../diagram/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings, string, PrintSaveOptions) {#print_5}
 
-Mencetak dokumen sesuai dengan pengaturan printer yang ditentukan, menggunakan pengontrol cetak standar (tanpa Antarmuka Pengguna) dan nama dokumen.
+Mencetak dokumen sesuai dengan pengaturan printer yang ditentukan, menggunakan kontrol pencetakan standar (tanpa Antarmuka Pengguna) dan nama dokumen.
 
 ```csharp
 public void Print(PrinterSettings printerSettings, string documentName, PrintSaveOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Type | Deskripsi |
 | --- | --- | --- |
-| printerSettings | PrinterSettings | Setting printer yang akan digunakan. |
-| documentName | String | Nama dokumen yang akan ditampilkan (misalnya, dalam kotak dialog status cetak atau antrean printer) saat mencetak dokumen. |
-| options | PrintSaveOptions | Opsi cetak. |
+| printerSettings | PrinterSettings | Pengaturan printer yang akan digunakan. |
+| documentName | String | Nama dokumen yang ditampilkan (misalnya, dalam kotak dialog status cetak atau antrian printer) saat mencetak dokumen. |
+| opsi | PrintSaveOptions | Opsi pencetakan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* ruang nama [Aspose.Diagram](../../diagram/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(PrinterSettings, string) {#print_4}
 
-Mencetak dokumen sesuai dengan pengaturan printer yang ditentukan, menggunakan pengontrol cetak standar (tanpa Antarmuka Pengguna) dan nama dokumen.
+Mencetak dokumen sesuai dengan pengaturan printer yang ditentukan, menggunakan kontrol pencetakan standar (tanpa Antarmuka Pengguna) dan nama dokumen.
 
 ```csharp
 public void Print(PrinterSettings printerSettings, string documentName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Type | Deskripsi |
 | --- | --- | --- |
-| printerSettings | PrinterSettings | Setting printer yang akan digunakan. |
-| documentName | String | Nama dokumen yang akan ditampilkan (misalnya, dalam kotak dialog status cetak atau antrean printer) saat mencetak dokumen. |
+| printerSettings | PrinterSettings | Pengaturan printer yang akan digunakan. |
+| documentName | String | Nama dokumen yang ditampilkan (misalnya, dalam kotak dialog status cetak atau antrian printer) saat mencetak dokumen. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Diagram](../)
-* ruang nama [Aspose.Diagram](../../diagram/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string, string, PrintSaveOptions) {#print_9}
 
-Mencetak dokumen, menggunakan pengontrol cetak standar (tanpa Antarmuka Pengguna) dan nama dokumen.
+Mencetak dokumen, menggunakan kontrol pencetakan standar (tanpa Antarmuka Pengguna) dan nama dokumen.
 
 ```csharp
 public void Print(string printerName, string documentName, PrintSaveOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Type | Deskripsi |
 | --- | --- | --- |
 | printerName | String | Nama printer. Bisa Null |
-| documentName | String | Nama dokumen yang akan ditampilkan (misalnya, dalam kotak dialog status cetak atau antrean printer) saat mencetak dokumen. |
-| options | PrintSaveOptions | Opsi cetak. |
+| documentName | String | Nama dokumen yang ditampilkan (misalnya, dalam kotak dialog status cetak atau antrian printer) saat mencetak dokumen. |
+| opsi | PrintSaveOptions | Opsi pencetakan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrintSaveOptions](../../../aspose.diagram.saving/printsaveoptions/)
 * class [Diagram](../)
-* ruang nama [Aspose.Diagram](../../diagram/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Print(string, string) {#print_8}
 
-Mencetak dokumen, menggunakan pengontrol cetak standar (tanpa Antarmuka Pengguna) dan nama dokumen.
+Mencetak dokumen, menggunakan kontrol pencetakan standar (tanpa Antarmuka Pengguna) dan nama dokumen.
 
 ```csharp
 public void Print(string printerName, string documentName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Type | Deskripsi |
 | --- | --- | --- |
 | printerName | String | Nama printer. Bisa Null |
-| documentName | String | Nama dokumen yang akan ditampilkan (misalnya, dalam kotak dialog status cetak atau antrean printer) saat mencetak dokumen. |
+| documentName | String | Nama dokumen yang ditampilkan (misalnya, dalam kotak dialog status cetak atau antrian printer) saat mencetak dokumen. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Diagram](../)
-* ruang nama [Aspose.Diagram](../../diagram/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../diagram/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

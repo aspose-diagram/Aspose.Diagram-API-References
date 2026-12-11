@@ -1,40 +1,64 @@
 ---
-title: ColorEntryCollection
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Berisi tabel warna dokumen. Setiap dokumen berisi satu tabel warna yang mencantumkan 24 warna standar yang tersedia untuk aplikasi ke objek seperti bentuk teks dan lapisan dalam dokumen.
+title: "Kelas ColorEntryCollection"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Kelas Aspose.Diagram.ColorEntryCollection. Berisi tabel warna dokumen. Setiap dokumen berisi satu tabel warna yang mencantumkan 24 warna standar yang tersedia untuk diterapkan pada objek seperti bentuk, teks, dan lapisan dalam dokumen."
 type: docs
-weight: 710
 url: /id/net/aspose.diagram/colorentrycollection/
 ---
 ## ColorEntryCollection class
 
-Berisi tabel warna dokumen. Setiap dokumen berisi satu tabel warna, yang mencantumkan 24 warna standar yang tersedia untuk aplikasi ke objek seperti bentuk, teks, dan lapisan dalam dokumen.
+Berisi tabel warna dokumen. Setiap dokumen berisi satu tabel warna, yang mencantumkan 24 warna standar yang tersedia untuk diterapkan pada objek seperti bentuk, teks, dan lapisan dalam dokumen.
 
 ```csharp
-public class ColorEntryCollection : Collection
+public class ColorEntryCollection : Collection<ColorEntry>
 ```
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Count](../../aspose.diagram/collection/count/) { get; } | Mendapat jumlah elemen yang benar-benar terkandung dalam koleksi. |
-| [Item](../../aspose.diagram/colorentrycollection/item/) { get; } | Mendapat elemen pada indeks yang ditentukan. |
+| [Capacity](../../aspose.diagram/collection-1/capacity/) { get; set; } |  |
+| [Count](../../aspose.diagram/collection-1/count/) { get; } |  |
+| [Item](../../aspose.diagram/collection-1/item/) { get; set; } |  |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Add](../../aspose.diagram/colorentrycollection/add/)(ColorEntry) | Tambahkan objek Warna pada koleksi. |
-| [Clear](../../aspose.diagram/collection/clear/)() | Menghapus semua elemen dari koleksi. |
-| [GetEnumerator](../../aspose.diagram/collection/getenumerator/)() | Mendukung iterasi sederhana pada koleksi nongenerik. |
-| [IsExist](../../aspose.diagram/collection/isexist/)(int) | Apakah ada item dalam koleksi. |
-| [Remove](../../aspose.diagram/colorentrycollection/remove/)(ColorEntry) | Hapus objek Warna dari koleksi. |
+| [Add](../../aspose.diagram/colorentrycollection/add/)(ColorEntry) | Tambahkan objek Color ke dalam koleksi. |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(ColorEntry) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(ColorEntry, IComparer&lt;ColorEntry&gt;) |  |
+| [BinarySearch](../../aspose.diagram/collection-1/binarysearch/)(int, int, ColorEntry, IComparer&lt;ColorEntry&gt;) |  |
+| [Clear](../../aspose.diagram/collection-1/clear/)() |  |
+| [Contains](../../aspose.diagram/collection-1/contains/)(ColorEntry) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(ColorEntry[]) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(ColorEntry[], int) |  |
+| [CopyTo](../../aspose.diagram/collection-1/copyto/)(int, ColorEntry[], int, int) |  |
+| [Exists](../../aspose.diagram/collection-1/exists/)(Predicate&lt;ColorEntry&gt;) |  |
+| [Find](../../aspose.diagram/collection-1/find/)(Predicate&lt;ColorEntry&gt;) |  |
+| [FindAll](../../aspose.diagram/collection-1/findall/)(Predicate&lt;ColorEntry&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(Predicate&lt;ColorEntry&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, Predicate&lt;ColorEntry&gt;) |  |
+| [FindIndex](../../aspose.diagram/collection-1/findindex/)(int, int, Predicate&lt;ColorEntry&gt;) |  |
+| [FindLast](../../aspose.diagram/collection-1/findlast/)(Predicate&lt;ColorEntry&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(Predicate&lt;ColorEntry&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, Predicate&lt;ColorEntry&gt;) |  |
+| [FindLastIndex](../../aspose.diagram/collection-1/findlastindex/)(int, int, Predicate&lt;ColorEntry&gt;) |  |
+| [GetEnumerator](../../aspose.diagram/collection-1/getenumerator/)() |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(ColorEntry) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(ColorEntry, int) |  |
+| [IndexOf](../../aspose.diagram/collection-1/indexof/)(ColorEntry, int, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(ColorEntry) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(ColorEntry, int) |  |
+| [LastIndexOf](../../aspose.diagram/collection-1/lastindexof/)(ColorEntry, int, int) |  |
+| [Remove](../../aspose.diagram/colorentrycollection/remove/)(ColorEntry) | Hapus objek Color dari koleksi. |
+| [RemoveAt](../../aspose.diagram/collection-1/removeat/)(int) |  |
 
-### Lihat juga
+### Lihat Juga
 
-* class [Collection](../collection/)
-* ruang nama [Aspose.Diagram](../../aspose.diagram/)
-* perakitan [Aspose.Diagram](../../)
+* class [Collection&lt;T&gt;](../collection-1/)
+* class [ColorEntry](../colorentry/)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

@@ -1,55 +1,57 @@
 ---
-title: Aspose.Diagram.Saving
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Berisi kelas untuk menyimpan opsi.
+title: "Aspose.Diagram.Saving"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Berisi kelas untuk opsi penyimpanan"
 type: docs
-weight: 60
 url: /id/net/aspose.diagram.saving/
 ---
-Berisi kelas untuk menyimpan opsi.
+Berisi kelas untuk opsi penyimpanan.
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
-| [DiagramSaveOptions](./diagramsaveoptions/) | Dapat digunakan untuk menentukan opsi tambahan saat menyimpan diagram ke dalam format Visio (VDX\VSX). |
-| [HTMLSaveOptions](./htmlsaveoptions/) | Memungkinkan untuk menentukan opsi tambahan saat merender halaman diagram ke HTML. |
-| [ImageSaveOptions](./imagesaveoptions/) | Memungkinkan untuk menentukan opsi tambahan saat merender halaman diagram menjadi gambar. |
-| [PageEndSavingArgs](./pageendsavingargs/) | Info untuk halaman mengakhiri proses penyimpanan. |
-| [PageSavingArgs](./pagesavingargs/) | Info proses penyimpanan halaman. |
+| [DiagramSaveOptions](./diagramsaveoptions/) | Dapat digunakan untuk menentukan opsi tambahan saat menyimpan diagram ke format Visio (VDX\VSX). |
+| [DrawioSaveOptions](./drawiosaveoptions/) | Mewakili opsi penyimpanan untuk format drawio. |
+| [HTMLSaveOptions](./htmlsaveoptions/) | Memungkinkan menentukan opsi tambahan saat merender halaman diagram ke HTML. |
+| [ImageSaveOptions](./imagesaveoptions/) | Memungkinkan menentukan opsi tambahan saat merender halaman diagram ke gambar. |
+| [PageEndSavingArgs](./pageendsavingargs/) | Info untuk sebuah halaman mengakhiri proses penyimpanan. |
+| [PageSavingArgs](./pagesavingargs/) | Info untuk proses penyimpanan halaman. |
 | [PageSize](./pagesize/) | Berisi informasi tentang ukuran halaman untuk gambar yang dihasilkan. |
-| [PageStartSavingArgs](./pagestartsavingargs/) | Info halaman mulai disimpan. |
-| [PdfDigitalSignatureDetails](./pdfdigitalsignaturedetails/) | Berisi detail untuk tanda tangan digital pdf. |
-| [PdfEncryptionDetails](./pdfencryptiondetails/) | Berisi detail untuk enkripsi pdf. |
-| [PdfSaveOptions](./pdfsaveoptions/) | Memungkinkan untuk menentukan opsi tambahan saat merender halaman diagram ke PDF. |
-| [PrintSaveOptions](./printsaveoptions/) | Memungkinkan untuk menentukan opsi tambahan saat mencetak diagram. |
-| [RenderingSaveOptions](./renderingsaveoptions/) | Ini adalah kelas dasar abstrak untuk kelas yang memungkinkan pengguna menentukan opsi tambahan saat menyimpan diagram ke dalam format tertentu. |
-| [SaveOptions](./saveoptions/) | Ini adalah kelas dasar abstrak untuk kelas yang memungkinkan pengguna menentukan opsi tambahan saat menyimpan diagram ke dalam format tertentu. |
-| [SVGSaveOptions](./svgsaveoptions/) | Memungkinkan untuk menentukan opsi tambahan saat merender halaman diagram ke SVG. |
-| [SWFSaveOptions](./swfsaveoptions/) | Memungkinkan untuk menentukan opsi tambahan saat merender halaman diagram ke SWF. |
-| [XAMLSaveOptions](./xamlsaveoptions/) | Memungkinkan untuk menentukan opsi tambahan saat merender halaman diagram ke XAML. |
-| [XPSSaveOptions](./xpssaveoptions/) | Memungkinkan untuk menentukan opsi tambahan saat merender halaman diagram ke XPS. |
+| [PageStartSavingArgs](./pagestartsavingargs/) | Info untuk sebuah halaman memulai proses penyimpanan. |
+| [PdfBookmarkEntry](./pdfbookmarkentry/) |  |
+| [PdfDigitalSignatureDetails](./pdfdigitalsignaturedetails/) | Berisi detail untuk tanda tangan digital PDF. |
+| [PdfEncryptionDetails](./pdfencryptiondetails/) | Berisi detail untuk enkripsi PDF. |
+| [PdfSaveOptions](./pdfsaveoptions/) | Memungkinkan menentukan opsi tambahan saat merender halaman diagram ke PDF. |
+| [PrintSaveOptions](./printsaveoptions/) | Memungkinkan menentukan opsi tambahan saat mencetak diagram. |
+| [RenderingSaveOptions](./renderingsaveoptions/) | Ini adalah kelas dasar abstrak untuk kelas yang memungkinkan pengguna menentukan opsi tambahan saat menyimpan diagram ke format tertentu. |
+| [SaveOptions](./saveoptions/) | Ini adalah kelas dasar abstrak untuk kelas yang memungkinkan pengguna menentukan opsi tambahan saat menyimpan diagram ke format tertentu. |
+| [SVGSaveOptions](./svgsaveoptions/) | Memungkinkan menentukan opsi tambahan saat merender halaman diagram ke SVG. |
+| [SWFSaveOptions](./swfsaveoptions/) | Memungkinkan menentukan opsi tambahan saat merender halaman diagram ke SWF. |
+| [TxtSaveOptions](./txtsaveoptions/) | Mewakili opsi penyimpanan untuk format csv/teks lainnya. |
+| [XAMLSaveOptions](./xamlsaveoptions/) | Memungkinkan menentukan opsi tambahan saat merender halaman diagram ke XAML. |
+| [XPSSaveOptions](./xpssaveoptions/) | Memungkinkan menentukan opsi tambahan saat merender halaman diagram ke XPS. |
 ## Antarmuka
 
-| Antarmuka | Keterangan |
+| Antarmuka | Deskripsi |
 | --- | --- |
-| [IPageSavingCallback](./ipagesavingcallback/) | Mengontrol/Menunjukkan kemajuan proses penyimpanan halaman. |
-| [IStreamProvider](./istreamprovider/) | Mewakili penyedia streaming yang diekspor. |
-## Pencacahan
+| [IPageSavingCallback](./ipagesavingcallback/) | Mengontrol/menunjukkan kemajuan proses penyimpanan halaman. |
+| [IStreamProvider](./istreamprovider/) | Mewakili penyedia aliran yang diekspor. |
+## Enumerasi
 
-| Pencacahan | Keterangan |
+| Enumerasi | Deskripsi |
 | --- | --- |
-| [CompositingQuality](./compositingquality/) | Menentukan tingkat kualitas untuk digunakan selama pengomposisian. |
-| [ImageColorMode](./imagecolormode/) | Menentukan mode warna untuk gambar halaman dokumen yang dihasilkan. |
-| [InterpolationMode](./interpolationmode/) | Pencacahan InterpolationMode menentukan algoritme yang digunakan saat gambar diskalakan atau diputar. |
-| [PaperSizeFormat](./papersizeformat/) | Pencacahan untuk menyimpan pemilihan format ukuran kertas. |
-| [PdfCompliance](./pdfcompliance/) | Menentukan tingkat kepatuhan PDF ke file keluaran. |
-| [PdfDigitalSignatureHashAlgorithm](./pdfdigitalsignaturehashalgorithm/) | Menentukan algoritme hash digital yang digunakan oleh tanda tangan digital. |
-| [PdfEncryptionAlgorithm](./pdfencryptionalgorithm/) | Menentukan algoritme enkripsi yang akan digunakan untuk mengenkripsi dokumen PDF. |
+| [CompositingQuality](./compositingquality/) | Menentukan tingkat kualitas yang digunakan selama komposit. |
+| [ImageColorMode](./imagecolormode/) | Menentukan mode warna untuk gambar yang dihasilkan dari halaman dokumen. |
+| [InterpolationMode](./interpolationmode/) | Enumerasi InterpolationMode menentukan algoritma yang digunakan ketika gambar diskalakan atau diputar. |
+| [PaperSizeFormat](./papersizeformat/) | Enumerasi untuk pemilihan format ukuran kertas saat menyimpan. |
+| [PdfCompliance](./pdfcompliance/) | Menentukan tingkat kepatuhan PDF untuk file output. |
+| [PdfDigitalSignatureHashAlgorithm](./pdfdigitalsignaturehashalgorithm/) | Menentukan algoritma hash digital yang digunakan oleh tanda tangan digital. |
+| [PdfEncryptionAlgorithm](./pdfencryptionalgorithm/) | Menentukan algoritma enkripsi yang digunakan untuk mengenkripsi dokumen PDF. |
 | [PdfPermissions](./pdfpermissions/) | Menentukan izin pengguna untuk dokumen PDF. |
-| [PdfTextCompression](./pdftextcompression/) | Menentukan jenis kompresi yang diterapkan ke semua konten dalam file PDF kecuali gambar. |
-| [PixelOffsetMode](./pixeloffsetmode/) | Menentukan bagaimana piksel diimbangi selama rendering. |
-| [SmoothingMode](./smoothingmode/) | Menentukan apakah penghalusan (antialiasing) diterapkan pada garis dan kurva serta tepi area yang terisi. |
-| [TiffCompression](./tiffcompression/) | Menentukan jenis kompresi apa yang diterapkan saat menyimpan halaman ke format TIFF. |
+| [PdfTextCompression](./pdftextcompression/) | Menentukan jenis kompresi yang diterapkan pada semua konten dalam file PDF kecuali gambar. |
+| [PixelOffsetMode](./pixeloffsetmode/) | Menentukan bagaimana piksel di-offset selama rendering. |
+| [SmoothingMode](./smoothingmode/) | Menentukan apakah smoothing (antialiasing) diterapkan pada garis dan kurva serta tepi area yang terisi. |
+| [TiffCompression](./tiffcompression/) | Menentukan jenis kompresi yang diterapkan saat menyimpan halaman ke format TIFF. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

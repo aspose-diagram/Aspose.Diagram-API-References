@@ -1,14 +1,13 @@
 ---
-title: Prop
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Berisi elemen untuk menentukan properti khusus dan elemen untuk mengaitkan data dengan bentuk.
+title: "Kelas Prop"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Aspose.Diagram.Prop class. Berisi elemen untuk mendefinisikan properti khusus dan elemen untuk mengaitkan data dengan sebuah bentuk"
 type: docs
-weight: 2850
 url: /id/net/aspose.diagram/prop/
 ---
 ## Prop class
 
-Berisi elemen untuk menentukan properti khusus dan elemen untuk mengaitkan data dengan bentuk.
+Berisi elemen untuk mendefinisikan properti khusus dan elemen untuk mengaitkan data dengan sebuah bentuk.
 
 ```csharp
 public class Prop
@@ -16,39 +15,39 @@ public class Prop
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Prop](prop/)() | Pembuat. |
+| [Prop](prop/)() | Konstruktor. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Calendar](../../aspose.diagram/prop/calendar/) { get; } | Menentukan kalender yang digunakan untuk properti kustom, kolom teks, dan formula elemen. |
-| [Del](../../aspose.diagram/prop/del/) { get; set; } | Bendera yang menunjukkan apakah elemen telah dihapus secara lokal. Nilai 1 menunjukkan bahwa elemen telah dihapus secara lokal. |
-| [Format](../../aspose.diagram/prop/format/) { get; } | Elemen format menentukan pemformatan properti khusus yang berupa string, daftar tetap, angka, daftar variabel, tanggal atau waktu, durasi, atau mata uang. Jenis properti khusus ditentukan dalam elemen Jenis yang sesuai. |
-| [ID](../../aspose.diagram/prop/id/) { get; set; } | ID unik elemen di dalam elemen induknya. |
-| [Invisible](../../aspose.diagram/prop/invisible/) { get; } | Elemen tak terlihat menentukan apakah properti kustom terlihat di kotak dialog Properti Kustom di Microsoft Visio. |
-| [IX](../../aspose.diagram/prop/ix/) { get; set; } | Indeks elemen berbasis nol di dalam elemen induknya. |
-| [Label](../../aspose.diagram/prop/label/) { get; } | Menentukan label yang ditampilkan kepada pengguna di kotak dialog Properti Khusus. |
-| [LangID](../../aspose.diagram/prop/langid/) { get; } | Menunjukkan ID lokal (LCID) bahasa tempat rumus sel, teks, properti khusus, atau komentar dimasukkan. |
+| [Calendar](../../aspose.diagram/prop/calendar/) { get; } | Menentukan kalender yang digunakan untuk properti khusus, bidang teks, dan formula elemen. |
+| [Del](../../aspose.diagram/prop/del/) { get; set; } | Bendera yang menunjukkan apakah elemen telah dihapus secara lokal. Nilai 1 menunjukkan bahwa elemen tersebut dihapus secara lokal. |
+| [Format](../../aspose.diagram/prop/format/) { get; } | Elemen Format menentukan pemformatan properti khusus yang berupa string, daftar tetap, angka, daftar variabel, tanggal atau waktu, durasi, atau mata uang. Tipe properti khusus ditentukan dalam elemen Type yang bersangkutan. |
+| [ID](../../aspose.diagram/prop/id/) { get; set; } | ID unik elemen dalam elemen induknya. |
+| [Invisible](../../aspose.diagram/prop/invisible/) { get; } | Elemen Invisible menentukan apakah properti khusus terlihat di kotak dialog Custom Properties di Microsoft Visio. |
+| [IX](../../aspose.diagram/prop/ix/) { get; set; } | Indeks berbasis nol dari elemen di dalam elemen induknya. |
+| [Label](../../aspose.diagram/prop/label/) { get; } | Menentukan label yang muncul kepada pengguna di kotak dialog Custom Properties. |
+| [LangID](../../aspose.diagram/prop/langid/) { get; } | Menunjukkan ID lokal (LCID) bahasa di mana formula sel, teks, properti khusus, atau komentar dimasukkan. |
 | [Name](../../aspose.diagram/prop/name/) { get; set; } | Nama elemen. |
 | [NameU](../../aspose.diagram/prop/nameu/) { get; set; } | Nama universal elemen. |
-| [Prompt](../../aspose.diagram/prop/prompt/) { get; } | Elemen prompt menentukan teks deskriptif atau instruksional yang ditampilkan kepada pengguna di kotak dialog Properti Khusus saat properti dipilih. Teks ini juga muncul sebagai tip alat saat penunjuk tetikus dijeda di atas properti di jendela Properti Kustom. |
-| [SortKey](../../aspose.diagram/prop/sortkey/) { get; } | Menentukan kunci yang menentukan urutan daftar properti khusus di antarmuka pengguna aplikasi. |
-| [Type](../../aspose.diagram/prop/type/) { get; } | Type menentukan tipe data untuk nilai properti kustom. |
-| [Value](../../aspose.diagram/prop/value/) { get; } | Berisi data XML yang dibentuk dengan baik dan khusus solusi yang diawali dengan namespace eksplisit dan disimpan dengan dokumen. |
-| [Verify](../../aspose.diagram/prop/verify/) { get; } | Menentukan apakah pengguna diminta untuk memasukkan informasi properti khusus untuk bentuk saat instance dibuat atau bentuk digandakan atau disalin. |
+| [Prompt](../../aspose.diagram/prop/prompt/) { get; } | Elemen Prompt menentukan teks deskriptif atau instruksional yang muncul kepada pengguna di kotak dialog Custom Properties ketika properti dipilih. Teks ini juga muncul sebagai tip alat ketika penunjuk mouse dihentikan di atas properti di jendela Custom Properties. |
+| [SortKey](../../aspose.diagram/prop/sortkey/) { get; } | Ini menentukan kunci yang menentukan urutan properti khusus yang terdaftar di antarmuka pengguna aplikasi. |
+| [Type](../../aspose.diagram/prop/type/) { get; } | Tipe menentukan jenis data untuk nilai properti khusus. |
+| [Value](../../aspose.diagram/prop/value/) { get; } | Berisi data XML yang terbentuk dengan baik dan spesifik solusi, yang memiliki prefiks dalam namespace eksplisit dan disimpan bersama dokumen. |
+| [Verify](../../aspose.diagram/prop/verify/) { get; } | Menentukan apakah pengguna diminta untuk memasukkan informasi properti khusus untuk sebuah bentuk ketika sebuah instance dibuat atau bentuk tersebut diduplikasi atau disalin. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Clone](../../aspose.diagram/prop/clone/)() | Membuat salinan mendalam dari instance ini. |
+| [Clone](../../aspose.diagram/prop/clone/)() | Membuat salinan dalam dari instance ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Diagram](../../aspose.diagram/)
-* perakitan [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

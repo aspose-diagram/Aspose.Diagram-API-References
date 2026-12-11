@@ -1,14 +1,13 @@
 ---
-title: SpinButtonActiveXControl
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Merupakan kontrol SpinButton.
+title: "Kelas SpinButtonActiveXControl"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Aspose.Diagram.ActiveXControls.SpinButtonActiveXControl kelas. Mewakili kontrol SpinButton."
 type: docs
-weight: 310
 url: /id/net/aspose.diagram.activexcontrols/spinbuttonactivexcontrol/
 ---
 ## SpinButtonActiveXControl class
 
-Merupakan kontrol SpinButton.
+Mewakili kontrol SpinButton.
 
 ```csharp
 public class SpinButtonActiveXControl : ActiveXControl
@@ -16,31 +15,31 @@ public class SpinButtonActiveXControl : ActiveXControl
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Mendapat dan menyetel warna ole latar belakang. |
-| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | Mendapat dan menyetel data biner dari kontrol. |
-| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Mendapat dan menyetel warna ole latar depan. |
-| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Mendapat dan mengatur ketinggian kontrol dalam satuan poin. |
-| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Mendapatkan dan menyetel mode run-time default Editor Metode Input untuk kontrol saat menerima fokus. |
-| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Menunjukkan apakah kontrol akan mengubah ukuran secara otomatis untuk menampilkan seluruh isinya. |
-| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | Menunjukkan apakah kontrol dapat menerima fokus dan merespons peristiwa yang dibuat pengguna. |
-| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | Menunjukkan apakah data dalam kontrol dikunci untuk pengeditan. |
-| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | Menunjukkan apakah kontrolnya transparan. |
-| [Max](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/max/) { get; set; } | Mendapat dan menetapkan nilai maksimum yang dapat diterima. |
-| [Min](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/min/) { get; set; } | Mendapat dan menetapkan nilai minimum yang dapat diterima. |
-| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Mendapatkan dan menyetel ikon khusus untuk ditampilkan sebagai penunjuk tetikus untuk kontrol. |
-| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Mendapat dan menyetel jenis ikon yang ditampilkan sebagai penunjuk tetikus untuk kontrol. |
-| [Orientation](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/orientation/) { get; set; } | Mendapat dan mengatur apakah SpinButton atau ScrollBar diorientasikan secara vertikal atau horizontal. |
-| [Position](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/position/) { get; set; } | Mendapat dan menetapkan nilai. |
-| [SmallChange](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/smallchange/) { get; set; } | Mendapat dan menetapkan jumlah perubahan properti Posisi |
-| override [Type](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/type/) { get; } | Mendapatkan jenis kontrol ActiveX. |
-| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Mendapat dan mengatur lebar kontrol dalam satuan titik. |
+| [BackOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/backolecolor/) { get; set; } | Mendapatkan dan mengatur warna ole latar belakang. |
+| override [Data](../../aspose.diagram.activexcontrols/activexcontrol/data/) { get; } | Mendapatkan dan mengatur data biner kontrol. |
+| virtual [ForeOleColor](../../aspose.diagram.activexcontrols/activexcontrolbase/foreolecolor/) { get; set; } | Mendapatkan dan mengatur warna ole latar depan. |
+| virtual [Height](../../aspose.diagram.activexcontrols/activexcontrolbase/height/) { get; set; } | Mendapatkan dan mengatur tinggi kontrol dalam satuan poin. |
+| [IMEMode](../../aspose.diagram.activexcontrols/activexcontrol/imemode/) { get; set; } | Mendapatkan dan mengatur mode run-time default dari Input Method Editor untuk kontrol saat menerima fokus. |
+| virtual [IsAutoSize](../../aspose.diagram.activexcontrols/activexcontrol/isautosize/) { get; set; } | Menunjukkan apakah kontrol akan secara otomatis mengubah ukuran untuk menampilkan seluruh isinya. |
+| [IsEnabled](../../aspose.diagram.activexcontrols/activexcontrol/isenabled/) { get; set; } | Menunjukkan apakah kontrol dapat menerima fokus dan merespons peristiwa yang dihasilkan pengguna. |
+| [IsLocked](../../aspose.diagram.activexcontrols/activexcontrol/islocked/) { get; set; } | Menunjukkan apakah data dalam kontrol terkunci untuk penyuntingan. |
+| [IsTransparent](../../aspose.diagram.activexcontrols/activexcontrol/istransparent/) { get; set; } | Menunjukkan apakah kontrol transparan. |
+| [Max](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/max/) { get; set; } | Mendapatkan dan mengatur nilai maksimum yang dapat diterima. |
+| [Min](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/min/) { get; set; } | Mendapatkan dan mengatur nilai minimum yang dapat diterima. |
+| [MouseIcon](../../aspose.diagram.activexcontrols/activexcontrolbase/mouseicon/) { get; set; } | Mendapatkan dan mengatur ikon khusus untuk ditampilkan sebagai penunjuk mouse untuk kontrol. |
+| [MousePointer](../../aspose.diagram.activexcontrols/activexcontrolbase/mousepointer/) { get; set; } | Mendapatkan dan mengatur tipe ikon yang ditampilkan sebagai penunjuk mouse untuk kontrol. |
+| [Orientation](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/orientation/) { get; set; } | Mendapatkan dan mengatur apakah SpinButton atau ScrollBar berorientasi vertikal atau horizontal. |
+| [Position](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/position/) { get; set; } | Mendapatkan dan mengatur nilai. |
+| [SmallChange](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/smallchange/) { get; set; } | Mendapatkan dan mengatur jumlah perubahan properti Position |
+| override [Type](../../aspose.diagram.activexcontrols/spinbuttonactivexcontrol/type/) { get; } | Mendapatkan tipe kontrol ActiveX. |
+| virtual [Width](../../aspose.diagram.activexcontrols/activexcontrolbase/width/) { get; set; } | Mendapatkan dan mengatur lebar kontrol dalam satuan poin. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ActiveXControl](../activexcontrol/)
-* ruang nama [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
-* perakitan [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram.ActiveXControls](../../aspose.diagram.activexcontrols/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

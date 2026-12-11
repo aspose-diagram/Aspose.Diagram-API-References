@@ -1,14 +1,13 @@
 ---
-title: Line
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Berisi elemen yang menentukan informasi posisi umum tentang sebuah bentuk.
+title: "Kelas Line"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Kelas Aspose.Diagram.Line. Berisi elemen yang menentukan informasi posisi umum tentang sebuah bentuk"
 type: docs
-weight: 2080
 url: /id/net/aspose.diagram/line/
 ---
 ## Line class
 
-Berisi elemen yang menentukan informasi posisi umum tentang sebuah bentuk.
+Berisi elemen yang menentukan informasi posisi umum tentang sebuah shape.
 
 ```csharp
 public class Line : ICloneable
@@ -16,31 +15,31 @@ public class Line : ICloneable
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BeginArrow](../../aspose.diagram/line/beginarrow/) { get; set; } | Menunjukkan apakah sebuah garis memiliki mata panah atau format ujung garis lainnya pada simpul pertamanya. Masukkan angka dari 0 hingga 45 atau fungsi USE dengan nama ujung baris khusus. |
-| [BeginArrowSize](../../aspose.diagram/line/beginarrowsize/) { get; set; } | Menentukan ukuran mata panah di awal baris. Masukkan angka dari 0 hingga 6. |
-| [CompoundType](../../aspose.diagram/line/compoundtype/) { get; set; } | Menentukan baris CompoundType dari bentuk. |
-| [Del](../../aspose.diagram/line/del/) { get; set; } | Bendera yang menunjukkan apakah elemen telah dihapus secara lokal. Nilai 1 menunjukkan bahwa elemen telah dihapus secara lokal. |
-| [EndArrow](../../aspose.diagram/line/endarrow/) { get; set; } | Menunjukkan apakah suatu garis memiliki mata panah atau format ujung garis lainnya pada simpul terakhirnya. |
-| [EndArrowSize](../../aspose.diagram/line/endarrowsize/) { get; set; } | Menentukan ukuran mata panah di akhir baris. |
-| [GradientLine](../../aspose.diagram/line/gradientline/) { get; } | Berisi nilai pemformatan garis gradien saat ini untuk bentuk |
-| [LineCap](../../aspose.diagram/line/linecap/) { get; set; } | Menentukan apakah sebuah garis memiliki ujung bulat atau persegi. |
+| [BeginArrow](../../aspose.diagram/line/beginarrow/) { get; set; } | Menunjukkan apakah sebuah garis memiliki ujung panah atau format akhir garis lainnya pada vertex pertama. Masukkan angka dari 0 hingga 45 atau fungsi USE dengan nama akhir garis khusus. |
+| [BeginArrowSize](../../aspose.diagram/line/beginarrowsize/) { get; set; } | Menentukan ukuran ujung panah di awal garis. Masukkan angka dari 0 hingga 6. |
+| [CompoundType](../../aspose.diagram/line/compoundtype/) { get; set; } | Menentukan CompoundType garis dari bentuk. |
+| [Del](../../aspose.diagram/line/del/) { get; set; } | Bendera yang menunjukkan apakah elemen telah dihapus secara lokal. Nilai 1 menunjukkan bahwa elemen tersebut dihapus secara lokal. |
+| [EndArrow](../../aspose.diagram/line/endarrow/) { get; set; } | Menunjukkan apakah sebuah garis memiliki ujung panah atau format akhir garis lainnya pada vertex terakhir. |
+| [EndArrowSize](../../aspose.diagram/line/endarrowsize/) { get; set; } | Menentukan ukuran ujung panah di akhir garis. |
+| [GradientLine](../../aspose.diagram/line/gradientline/) { get; } | Berisi nilai format garis gradien saat ini untuk bentuk |
+| [LineCap](../../aspose.diagram/line/linecap/) { get; set; } | Menentukan apakah garis memiliki ujung melengkung atau persegi. |
 | [LineColor](../../aspose.diagram/line/linecolor/) { get; set; } | Menentukan warna garis bentuk. |
-| [LineColorTrans](../../aspose.diagram/line/linecolortrans/) { get; set; } | Menentukan tingkat transparansi warna garis bentuk, dari 0 (buram) hingga 1 (sepenuhnya transparan). Standarnya adalah 0. |
+| [LineColorTrans](../../aspose.diagram/line/linecolortrans/) { get; set; } | Menentukan tingkat transparansi warna garis bentuk, dari 0 (tidak tembus) hingga 1 (sepenuhnya transparan). Nilai default adalah 0. |
 | [LinePattern](../../aspose.diagram/line/linepattern/) { get; set; } | Menentukan pola garis bentuk |
-| [LineWeight](../../aspose.diagram/line/lineweight/) { get; set; } | Menentukan bobot garis suatu bentuk. Berat garis tidak tergantung pada skala gambar. Jika gambar diskalakan, bobot garis tetap sama. |
-| [Rounding](../../aspose.diagram/line/rounding/) { get; set; } | Menentukan radius busur pembulatan yang diterapkan saat dua segmen jalur yang bersebelahan bertemu. Misalnya, pembulatan dapat digunakan untuk memberikan sudut membulat pada persegi panjang. |
+| [LineWeight](../../aspose.diagram/line/lineweight/) { get; set; } | Menentukan ketebalan garis bentuk. Ketebalan garis tidak tergantung pada skala gambar. Jika gambar diubah skala, ketebalan garis tetap sama. |
+| [Rounding](../../aspose.diagram/line/rounding/) { get; set; } | Menentukan radius busur pembulatan yang diterapkan di tempat dua segmen berurutan dari sebuah jalur bertemu. Misalnya, pembulatan dapat digunakan untuk memberi sudut melengkung pada persegi panjang |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Clone](../../aspose.diagram/line/clone/)() | Membuat salinan mendalam dari instance ini. |
+| [Clone](../../aspose.diagram/line/clone/)() | Membuat salinan dalam dari instance ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Diagram](../../aspose.diagram/)
-* perakitan [Aspose.Diagram](../../)
+* namespace [Aspose.Diagram](../../aspose.diagram/)
+* assembly [Aspose.Diagram](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

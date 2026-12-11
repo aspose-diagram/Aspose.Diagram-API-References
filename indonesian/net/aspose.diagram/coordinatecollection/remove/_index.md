@@ -1,25 +1,24 @@
 ---
-title: Remove
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Hapus objek Koordinasi dari koleksi.
+title: "CoordinateCollection.Remove"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Metode CoordinateCollection. Hapus objek Coordinate dari koleksi"
 type: docs
-weight: 180
 url: /id/net/aspose.diagram/coordinatecollection/remove/
 ---
 ## Remove(Coordinate) {#remove_1}
 
-Hapus objek Koordinasi dari koleksi.
+Hapus objek Coordinate dari koleksi.
 
 ```csharp
 public void Remove(Coordinate item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -31,12 +30,12 @@ Hapus objek MoveTo dari koleksi.
 public void Remove(MoveTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -48,12 +47,12 @@ Hapus objek LineTo dari koleksi.
 public void Remove(LineTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -65,12 +64,12 @@ Hapus objek ArcTo dari koleksi.
 public void Remove(ArcTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -82,12 +81,12 @@ Hapus objek InfiniteLine dari koleksi.
 public void Remove(InfiniteLine item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -99,12 +98,12 @@ Hapus objek Ellipse dari koleksi.
 public void Remove(Ellipse item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -116,12 +115,12 @@ Hapus objek EllipticalArcTo dari koleksi.
 public void Remove(EllipticalArcTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -133,12 +132,12 @@ Hapus objek SplineStart dari koleksi.
 public void Remove(SplineStart item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -150,12 +149,12 @@ Hapus objek SplineKnot dari koleksi.
 public void Remove(SplineKnot item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -167,29 +166,29 @@ Hapus objek PolylineTo dari koleksi.
 public void Remove(PolylineTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(NURBSTo) {#remove_7}
 
-Hapus objek NURBTo dari koleksi.
+Hapus objek NURBSTo dari koleksi.
 
 ```csharp
 public void Remove(NURBSTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -201,12 +200,12 @@ Hapus objek RelCubBezTo dari koleksi.
 public void Remove(RelCubBezTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -218,29 +217,29 @@ Hapus objek RelQuadBezTo dari koleksi.
 public void Remove(RelQuadBezTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Remove(RelMoveTo) {#remove_12}
 
-Menghapus objek RelMoveTo dari koleksi.
+Hapus objek RelMoveTo dari koleksi.
 
 ```csharp
 public void Remove(RelMoveTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -252,12 +251,12 @@ Hapus objek RelLineTo dari koleksi.
 public void Remove(RelLineTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -269,11 +268,11 @@ Hapus objek RelEllipticalArcTo dari koleksi.
 public void Remove(RelEllipticalArcTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+

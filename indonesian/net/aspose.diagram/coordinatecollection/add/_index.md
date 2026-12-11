@@ -1,42 +1,41 @@
 ---
-title: Add
-second_title: Aspose.Diagram untuk Referensi .NET API
-description: Tambahkan objek Koordinasi di koleksi.
+title: "CoordinateCollection.Add"
+second_title: "Referensi API Aspose.Diagram untuk .NET"
+description: "Metode CoordinateCollection. Tambahkan objek Coordinate ke dalam koleksi"
 type: docs
-weight: 170
 url: /id/net/aspose.diagram/coordinatecollection/add/
 ---
 ## Add(Coordinate) {#add_1}
 
-Tambahkan objek Koordinasi di koleksi.
+Tambahkan objek Coordinate ke dalam koleksi.
 
 ```csharp
 public int Add(Coordinate item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Coordinate](../../coordinate/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(MoveTo) {#add_6}
 
-Tambahkan objek MoveTo di koleksi.
+Tambahkan objek MoveTo ke dalam koleksi.
 
 ```csharp
 public int Add(MoveTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MoveTo](../../moveto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -48,12 +47,12 @@ Tambahkan objek LineTo ke dalam koleksi.
 public int Add(LineTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineTo](../../lineto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -65,29 +64,29 @@ Tambahkan objek ArcTo ke dalam koleksi.
 public int Add(ArcTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ArcTo](../../arcto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(InfiniteLine) {#add_4}
 
-Tambahkan objek InfiniteLine di koleksi.
+Tambahkan objek InfiniteLine ke dalam koleksi.
 
 ```csharp
 public int Add(InfiniteLine item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [InfiniteLine](../../infiniteline/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -99,12 +98,12 @@ Tambahkan objek Ellipse ke dalam koleksi.
 public int Add(Ellipse item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Ellipse](../../ellipse/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -116,29 +115,29 @@ Tambahkan objek EllipticalArcTo ke dalam koleksi.
 public int Add(EllipticalArcTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [EllipticalArcTo](../../ellipticalarcto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(SplineStart) {#add_15}
 
-Tambahkan objek SplineStart dalam koleksi.
+Tambahkan objek SplineStart ke dalam koleksi.
 
 ```csharp
 public int Add(SplineStart item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SplineStart](../../splinestart/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -150,46 +149,46 @@ Tambahkan objek SplineKnot ke dalam koleksi.
 public int Add(SplineKnot item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SplineKnot](../../splineknot/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(PolylineTo) {#add_8}
 
-Tambahkan objek PolylineTo dalam koleksi.
+Tambahkan objek PolylineTo ke dalam koleksi.
 
 ```csharp
 public int Add(PolylineTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PolylineTo](../../polylineto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(NURBSTo) {#add_7}
 
-Tambahkan objek NURBTo dalam koleksi.
+Tambahkan objek NURBSTo ke dalam koleksi.
 
 ```csharp
 public int Add(NURBSTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [NURBSTo](../../nurbsto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -201,12 +200,12 @@ Tambahkan objek RelCubBezTo ke dalam koleksi.
 public int Add(RelCubBezTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RelCubBezTo](../../relcubbezto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
@@ -218,62 +217,62 @@ Tambahkan objek RelQuadBezTo ke dalam koleksi.
 public int Add(RelQuadBezTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RelQuadBezTo](../../relquadbezto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelMoveTo) {#add_12}
 
-Tambahkan objek RelMoveTo di koleksi.
+Tambahkan objek RelMoveTo ke dalam koleksi.
 
 ```csharp
 public int Add(RelMoveTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RelMoveTo](../../relmoveto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelLineTo) {#add_11}
 
-Tambahkan objek RelLineTo di koleksi.
+Tambahkan objek RelLineTo ke dalam koleksi.
 
 ```csharp
 public int Add(RelLineTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RelLineTo](../../rellineto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
 ---
 
 ## Add(RelEllipticalArcTo) {#add_10}
 
-Tambahkan objek RelEllipticalArcTo di koleksi.
+Tambahkan objek RelEllipticalArcTo ke dalam koleksi.
 
 ```csharp
 public int Add(RelEllipticalArcTo item)
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RelEllipticalArcTo](../../relellipticalarcto/)
 * class [CoordinateCollection](../)
-* ruang nama [Aspose.Diagram](../../coordinatecollection/)
-* perakitan [Aspose.Diagram](../../../)
+* namespace [Aspose.Diagram](../../coordinatecollection/)
+* assembly [Aspose.Diagram](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Diagram.dll -->
+
