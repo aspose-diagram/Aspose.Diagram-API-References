@@ -1,0 +1,18 @@
+﻿---
+title: ufe property
+second_title: Aspose.Diagram for Python via .NET API References
+description: 
+type: docs
+weight: 30
+url: /it/python-net/aspose.diagram/beveltype/ufe/
+is_root: false
+---
+
+## ufe property
+
+
+Specifies attributes of an element.
+
+### See Also
+* module [aspose.diagram](../../)
+* class [BevelType](/diagram/python-net/aspose.diagram/beveltype)
