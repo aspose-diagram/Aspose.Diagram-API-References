@@ -115,6 +115,7 @@ url: /java/com.aspose.diagram/
 | [CustomProp](../com.aspose.diagram/customprop) | CustomProp structure. |
 | [CustomPropCollection](../com.aspose.diagram/custompropcollection) | CustomProps collection. |
 | [CustomValue](../com.aspose.diagram/customvalue) | Value of property. |
+| [DXFSaveOptions](../com.aspose.diagram/dxfsaveoptions) | Allows to specify additional options when rendering diagram pages to DXF. |
 | [DataColumn](../com.aspose.diagram/datacolumn) | Defines how a data column appears in the External Data window in the Visio user interface and qualifies the data in the column by defining its data type and formatting. |
 | [DataColumnCollection](../com.aspose.diagram/datacolumncollection) | DataColumn collection. |
 | [DataConnection](../com.aspose.diagram/dataconnection) | Abstracts communication between one or more DataRecordset elements and a non-XML data source. |

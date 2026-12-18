@@ -23,7 +23,7 @@ Connection collection.
 | [clear()](#clear--) |  |
 | [contains(Object o)](#contains-java.lang.Object-) |  |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [get(int index)](#get-int-) | Gets the element at the specified index. |
+| [get(int index)](#get-int-) |  |
 | [getClass()](#getClass--) |  |
 | [getCount()](#getCount--) |  |
 | [getInnerList()](#getInnerList--) |  |
@@ -109,11 +109,11 @@ public boolean equals(Object arg0)
 boolean
 ### get(int index) {#get-int-}
 ```
-public Connection get(int index)
+public T get(int index)
 ```
 
 
-Gets the element at the specified index.
+
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -121,7 +121,7 @@ Gets the element at the specified index.
 | index | int |  |
 
 **Returns:**
-[Connection](../../com.aspose.diagram/connection) - 
+T
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()

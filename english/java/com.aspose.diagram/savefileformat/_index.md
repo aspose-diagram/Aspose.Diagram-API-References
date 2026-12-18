@@ -21,7 +21,7 @@ Enumeration for saving diagram format selection.
 | [BMP](#BMP) | Bmp image format. |
 | [CSV](#CSV) | Comma-Separated Values(CSV) text file. |
 | [DRAWIO](#DRAWIO) | Drawio format. |
-| [DXF](#DXF) |  |
+| [DXF](#DXF) | Dxf format |
 | [EMF](#EMF) | EMF image format. |
 | [GIF](#GIF) | Gif format. |
 | [HTML](#HTML) | Html format. |
@@ -86,6 +86,8 @@ Drawio format.
 public static final int DXF
 ```
 
+
+Dxf format
 
 ### EMF {#EMF}
 ```
